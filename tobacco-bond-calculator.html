@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112c25">
+<link rel="icon" href="/icon-512.png" type="image/png">
+<link rel="stylesheet" href="./styles.css">
+<title>Tobacco Bond Calculator: TTB Bond Amount Under 27 CFR 40.133 | LeafLedger</title>
+<meta name="description" content="Free calculator for the TTB bond amount of a manufacturer of tobacco products under 27 CFR 40.133 and 40.134: monthly tax liability, the $1,000 minimum, the $150,000 and $250,000 limits, and blanket bonds.">
+<link rel="canonical" href="https://getleafledger.com/tobacco-bond-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LeafLedger"><meta property="og:title" content="Tobacco Bond Calculator: TTB Bond Amount Under 27 CFR 40.133 | LeafLedger"><meta property="og:description" content="Free calculator for the TTB bond amount of a manufacturer of tobacco products under 27 CFR 40.133 and 40.134: monthly tax liability, the $1,000 minimum, the $150,000 and $250,000 limits, and blanket bonds."><meta property="og:url" content="https://getleafledger.com/tobacco-bond-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g .toc{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;margin:10px 0 0;letter-spacing:.02em}.g .toc a{text-decoration:none;opacity:.8}.g .toc a:hover{opacity:1;text-decoration:underline}
+  .g .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 6px}
+  .g .cards div{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:14px 16px;background:rgba(255,255,255,.55)}
+  .g .cards .k{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.g .cards .v{margin-top:6px;font-size:15px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .check{list-style:none;padding:0;max-width:720px}.g .check li{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,.18)}.g .check li::before{content:"";width:15px;height:15px;border:1.5px solid currentColor;border-radius:3px;margin-top:5px;opacity:.7}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .caution{background:rgba(160,40,40,.07);border-left-color:#7a2626}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta,.g .toc{display:none}.g{padding:0}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:14px;min-height:150px}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<style>.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool fieldset{border:0;padding:0;margin:0}.tool legend{font-size:14px;font-weight:600;margin:0 0 4px;padding:0}
+  .tool .cb{display:flex;gap:8px;align-items:center;font-weight:400;margin:4px 0}.tool .cb input{width:auto;margin:0}
+  .tool [hidden]{display:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tobacco bond calculator for manufacturers of tobacco products", "url": "https://getleafledger.com/tobacco-bond-calculator.html", "description": "Free calculator for the TTB bond amount of a manufacturer of tobacco products under 27 CFR 40.133 and 40.134: monthly tax liability, the $1,000 minimum, the $150,000 and $250,000 limits, and blanket bonds.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much bond does a manufacturer of tobacco products need?", "acceptedAnswer": {"@type": "Answer", "text": "Under 27 CFR 40.133 the bond must be not less than the total tax liability on all tobacco products manufactured in the factory, received in bond from other factories and export warehouses, and released to the manufacturer in bond from customs custody, during any calendar month. It is never less than $1,000, and it need not exceed $150,000 for a manufacturer of only cigars, smokeless tobacco, pipe tobacco or roll-your-own tobacco, or $250,000 for cigarettes or any combination of tobacco products."}}, {"@type": "Question", "name": "Can a small tobacco manufacturer skip the bond?", "acceptedAnswer": {"@type": "Answer", "text": "Not under the current rules. 26 U.S.C. 5711 requires every manufacturer of tobacco products to file a bond before starting business, and 27 CFR 40.133 sets a $1,000 minimum. The bond removal added to 26 U.S.C. 5551(d) in 2015 covers distilled spirits, wine and beer, not tobacco products."}}, {"@type": "Question", "name": "Which form is used for a tobacco bond?", "acceptedAnswer": {"@type": "Answer", "text": "27 CFR 40.66 names TTB F 5200.29 (or TTB F 5200.25 or 5200.26). TTB's bond forms page lists TTB F 5200.29 as the Tobacco Bond, with 5200.25 for collateral and 5200.26 for surety. The current TTB F 5200.29 is dated 09/2025."}}, {"@type": "Question", "name": "What happens if my monthly tax liability grows past my bond?", "acceptedAnswer": {"@type": "Answer", "text": "If the bond is no longer sufficient and is below the maximum, 27 CFR 40.133 and 40.135 say the manufacturer must immediately file a strengthening bond with the same surety, or a superseding bond under 40.136. If a required superseding bond is not filed, the operations it relates to must stop."}}, {"@type": "Question", "name": "How is a blanket bond for several factories figured?", "acceptedAnswer": {"@type": "Answer", "text": "Under 27 CFR 40.134, add the individual bonds each factory would need. Up to $250,000, the blanket bond is that total. Above $250,000 up to $500,000, it is $250,000 plus 50 percent of the excess over $250,000. Above $500,000, it is $375,000 plus 25 percent of the excess over $500,000."}}]}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+</head>
+<body><div id="ppg-home-strip" style="background:#0b211b;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#0b211b;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&amp;cid=ll-strip-tobacco-bond-calculator" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<div class="dark-opening"><header class="header wrap"><a class="brand" href="./" aria-label="LeafLedger home"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a></header></div>
+<main class="g" id="main">
+  <p class="eyebrow">LEAFLEDGER · FREE TOOL</p>
+  <h1>Tobacco bond calculator for manufacturers of tobacco products.</h1>
+  <p class="lede">Work out the minimum TTB bond amount for a tobacco products factory under 27 CFR 40.133, or a blanket bond for several factories under 40.134. Enter your highest expected monthly tax liability. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+  <div class="tool">
+    <div class="grid">
+<div><label for="mode">Bond type</label><select id="mode">
+<option value="ind">Individual bond (one factory)</option>
+<option value="blk">Blanket bond (more than one factory)</option>
+</select><small>A blanket bond is only for a manufacturer with more than one factory (27 CFR 40.67).</small></div>
+<div id="indA"><label for="liab">Highest tax liability in any calendar month ($)</label><input id="liab" inputmode="decimal" autocomplete="off"><small>Tax on products manufactured, received in bond from other factories and export warehouses, and released to you in bond from customs custody.</small></div>
+<div id="indB"><fieldset><legend>Products manufactured or received in bond</legend>
+<label class="cb"><input type="checkbox" id="c_cig"> Cigarettes</label>
+<label class="cb"><input type="checkbox" id="c_cigar"> Cigars</label>
+<label class="cb"><input type="checkbox" id="c_smk"> Smokeless tobacco (chewing tobacco, snuff)</label>
+<label class="cb"><input type="checkbox" id="c_pipe"> Pipe tobacco</label>
+<label class="cb"><input type="checkbox" id="c_ryo"> Roll-your-own tobacco</label>
+</fieldset><small>Sets the most the bond needs to be: $150,000 or $250,000.</small></div>
+<div id="blkA" hidden><label for="list">Individual bond each factory would need ($), one per line</label><textarea id="list" autocomplete="off" placeholder="200000&#10;150000"></textarea><small>Work each one out first with the individual bond option, then list them here.</small></div>
+<div><label for="cur">Current bond amount ($, optional)</label><input id="cur" inputmode="decimal" autocomplete="off"><small>Total of your bond and any strengthening bonds. Leave blank to skip the check.</small></div>
+    </div>
+    <button type="button" id="run">Calculate bond</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note caution">This is an estimate and an arithmetic aid, not legal or tax advice. The rules are from <a href="https://www.ecfr.gov/current/title-27/section-40.133" rel="noopener">27 CFR 40.133</a> and <a href="https://www.ecfr.gov/current/title-27/section-40.134" rel="noopener">40.134</a> and the instructions on <a href="https://www.ttb.gov/images/pdfs/forms/f520029.pdf" rel="noopener">TTB F 5200.29</a>; confirm them there before you file. TTB approves the bond, and the manufacturer remains responsible for it.</div>
+
+  <h2>The rules used</h2>
+  <div class="scroll"><table><tbody>
+<tr><th>Rule</th><th>What it says</th><th>Source</th></tr>
+<tr><td>Bond amount</td><td>Not less than the total tax liability on all tobacco products manufactured in the factory, received in bond from other factories and from export warehouses, and released in bond from customs custody, during any calendar month.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.133" rel="noopener">27 CFR 40.133</a></td></tr>
+<tr><td>Minimum</td><td>$1,000 in every case.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.133" rel="noopener">27 CFR 40.133</a></td></tr>
+<tr><td>Most required: one class</td><td>$150,000 for a manufacturer producing or receiving cigars, smokeless tobacco, pipe tobacco or roll-your-own tobacco in bond. Form 5200.29 words this as only one type of tobacco product other than cigarettes.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.133" rel="noopener">27 CFR 40.133</a>, <a href="https://www.ttb.gov/images/pdfs/forms/f520029.pdf" rel="noopener">TTB F 5200.29</a></td></tr>
+<tr><td>Most required: cigarettes or a mix</td><td>$250,000 for cigarettes, or for any combination of tobacco products.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.133" rel="noopener">27 CFR 40.133</a></td></tr>
+<tr><td>Blanket bond</td><td>Total of the individual bonds up to $250,000; then $250,000 plus 50% of the excess up to $500,000; then $375,000 plus 25% of the excess over $500,000.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.134" rel="noopener">27 CFR 40.134</a></td></tr>
+  </tbody></table></div>
+
+  <h2>How the bond works</h2>
+  <ul>
+    <li><b>Every manufacturer needs one.</b> <a href="https://www.law.cornell.edu/uscode/text/26/5711" rel="noopener">26 U.S.C. 5711</a> requires every manufacturer of tobacco products to file a bond before starting business, and no one may start until TTB approves it. <a href="https://www.ecfr.gov/current/title-27/section-40.66" rel="noopener">27 CFR 40.66</a> says the bond is filed with the permit application.</li>
+    <li><b>No small-taxpayer exemption for tobacco.</b> The bond removal added to <a href="https://www.law.cornell.edu/uscode/text/26/5551" rel="noopener">26 U.S.C. 5551(d)</a> in 2015 covers distilled spirits, wine and beer. Neither 26 U.S.C. 5711 nor 27 CFR 40.133 has a similar exemption, and the $1,000 minimum still applies.</li>
+    <li><b>Size it to your busiest month.</b> The test is the tax liability during any calendar month, so use your highest month, not the average. The <a href="pipe-tobacco-tax-calculator.html">pipe tobacco tax calculator</a> and the <a href="federal-cigar-tax-calculator.html">federal cigar tax calculator</a> can help estimate it.</li>
+    <li><b>Surety or collateral.</b> The bond can be given by a corporate surety holding a Treasury certificate of authority (listed in Treasury Department Circular 570), or backed by pledged U.S. securities instead, under <a href="https://www.ecfr.gov/current/title-27/section-40.131" rel="noopener">27 CFR 40.131</a> and <a href="https://www.ecfr.gov/current/title-27/section-40.132" rel="noopener">40.132</a>.</li>
+    <li><b>When liability grows.</b> If the bond is no longer enough and is below the maximum, file a strengthening bond with the same surety at once (<a href="https://www.ecfr.gov/current/title-27/section-40.135" rel="noopener">40.135</a>), or a superseding bond (<a href="https://www.ecfr.gov/current/title-27/section-40.136" rel="noopener">40.136</a>). If a required superseding bond is not filed, the operations it covers must stop.</li>
+    <li><b>Cents.</b> The bond must be not less than the liability, so if the figure has cents, rounding up to the next whole dollar keeps it at or above the rule.</li>
+  </ul>
+
+  <h2>The form</h2>
+  <p><a href="https://www.ecfr.gov/current/title-27/section-40.66" rel="noopener">27 CFR 40.66</a> names TTB F 5200.29 (or TTB F 5200.25 or 5200.26). TTB's <a href="https://www.ttb.gov/public-information/forms/bond-forms" rel="noopener">bond forms page</a> lists <a href="https://www.ttb.gov/images/pdfs/forms/f520029.pdf" rel="noopener">TTB F 5200.29, Tobacco Bond</a>, along with 5200.25 (collateral) and 5200.26 (surety). The current 5200.29 is dated 09/2025, and the same form is used for an original, strengthening or superseding bond. An extension of coverage of a bond goes on TTB F 5000.18 under <a href="https://www.ecfr.gov/current/title-27/section-40.137" rel="noopener">27 CFR 40.137</a>.</p>
+
+  <h2>Worked examples</h2>
+  <ul>
+    <li>Pipe tobacco only, busiest month $38,400 of tax: bond of at least <b>$38,400</b>.</li>
+    <li>Cigars only, busiest month $210,000: the rule caps the requirement at <b>$150,000</b>.</li>
+    <li>Cigars and pipe tobacco, busiest month $310,000: a combination, so <b>$250,000</b>.</li>
+    <li>Roll-your-own only, busiest month $640: the minimum applies, so <b>$1,000</b>.</li>
+    <li>Blanket bond, factories needing $200,000 and $150,000: total $350,000, so $250,000 + 50% × $100,000 = <b>$300,000</b>.</li>
+  </ul>
+
+  <h2>What this doesn't cover</h2>
+  <ul>
+    <li>Importers. Importer permits are under <a href="https://www.ecfr.gov/current/title-27/part-41" rel="noopener">27 CFR part 41</a>, and this calculator follows the manufacturer rule in part 40. Customs bonds are separate.</li>
+    <li>Export warehouse proprietors, manufacturers of cigarette papers and tubes, drawback bonds, and the Puerto Rico deferral bond (TTB F 5210.12), which have their own amounts.</li>
+    <li>Choosing a surety, premiums, collateral, or whether TTB will ask for more under its authority to require a new or additional bond.</li>
+    <li>Legal or tax advice.</li>
+  </ul>
+  <p>More answers are in the <a href="tobacco-tax-report-questions.html">tobacco tax reporting questions</a> and the <a href="ttb-tobacco-permit-guide.html">TTB tobacco permit guide</a>.</p>
+
+  <h2>Questions</h2>
+  <h3>How much bond does a manufacturer of tobacco products need?</h3><p>Under 27 CFR 40.133 the bond must be not less than the total tax liability on all tobacco products manufactured in the factory, received in bond from other factories and export warehouses, and released to the manufacturer in bond from customs custody, during any calendar month. It is never less than $1,000, and it need not exceed $150,000 for a manufacturer of only cigars, smokeless tobacco, pipe tobacco or roll-your-own tobacco, or $250,000 for cigarettes or any combination of tobacco products.</p>
+  <h3>Can a small tobacco manufacturer skip the bond?</h3><p>Not under the current rules. 26 U.S.C. 5711 requires every manufacturer of tobacco products to file a bond before starting business, and 27 CFR 40.133 sets a $1,000 minimum. The bond removal added to 26 U.S.C. 5551(d) in 2015 covers distilled spirits, wine and beer, not tobacco products.</p>
+  <h3>Which form is used for a tobacco bond?</h3><p>27 CFR 40.66 names TTB F 5200.29 (or TTB F 5200.25 or 5200.26). TTB's bond forms page lists TTB F 5200.29 as the Tobacco Bond, with 5200.25 for collateral and 5200.26 for surety. The current TTB F 5200.29 is dated 09/2025.</p>
+  <h3>What happens if my monthly tax liability grows past my bond?</h3><p>If the bond is no longer sufficient and is below the maximum, 27 CFR 40.133 and 40.135 say the manufacturer must immediately file a strengthening bond with the same surety, or a superseding bond under 40.136. If a required superseding bond is not filed, the operations it relates to must stop.</p>
+  <h3>How is a blanket bond for several factories figured?</h3><p>Under 27 CFR 40.134, add the individual bonds each factory would need. Up to $250,000, the blanket bond is that total. Above $250,000 up to $500,000, it is $250,000 plus 50 percent of the excess over $250,000. Above $500,000, it is $375,000 plus 25 percent of the excess over $500,000.</p>
+
+  <div class="cta">
+    <p class="eyebrow">KNOW YOUR BUSIEST MONTH</p>
+    <h2>LeafLedger keeps the monthly numbers your bond is sized from.</h2>
+    <p>It prepares TTB 5210.5, TTB 5220.6 and FDA 3852 drafts from your own records for you to review, on your own Windows computer. $199.00/month, 30-day no-card trial.</p>
+    <a class="btn" href="https://license.getleafledger.com/trial">Start free trial ↗</a>
+  </div>
+<aside class="ms-store-cta" style="margin:40px 0 8px;padding:20px 22px;border:1px solid rgba(127,127,127,.35);border-radius:10px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-tobacco-bond-calculator" rel="noopener"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get LeafLedger from the Microsoft Store"></a><p style="margin:0;flex:1 1 260px">LeafLedger is in the Microsoft Store. Microsoft checks and signs Store apps, so Windows installs it without an unknown-publisher warning.</p></aside></main>
+<script>
+(function(){
+// Exact arithmetic in cents (BigInt).
+var MIN=100000n, CAP1=15000000n, CAP2=25000000n, B250=25000000n, B500=50000000n;
+function cents(s){s=String(s==null?'':s).replace(/[$,\s]/g,'');if(s===''||s==='.')return null;if(!/^\d*\.?\d*$/.test(s))return null;var p=s.split('.'),f=p[1]||'';if(f.length>2)return null;return BigInt(p[0]||'0')*100n+BigInt((f+'00').slice(0,2))}
+function grp(i){return i.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function usd(c){var d=c/100n,r=c%100n;return '$'+grp(d)+(r===0n?'':'.'+r.toString().padStart(2,'0'))}
+// classes: array of keys among cig,cigar,smk,pipe,ryo
+function individual(liab,classes){
+  var oneNonCig=classes.length===1&&classes[0]!=='cig';
+  var cap=oneNonCig?CAP1:CAP2, amt=liab<cap?liab:cap, capped=liab>cap;
+  var floored=amt<MIN; if(floored)amt=MIN;
+  return {cap:cap,amount:amt,capped:capped,floored:floored};
+}
+function ceilHalf(n){return (n+1n)/2n} function ceilQuarter(n){return (n+3n)/4n}
+function blanket(total){ // cents; rounds any fraction of a cent up so the result is never less than the rule
+  if(total<=B250)return {amount:total,band:1};
+  if(total<=B500)return {amount:B250+ceilHalf(total-B250),band:2};
+  return {amount:37500000n+ceilQuarter(total-B500),band:3};
+}
+if(typeof module!=='undefined'){module.exports={cents:cents,usd:usd,individual:individual,blanket:blanket};return}
+var $=function(id){return document.getElementById(id)};
+var names={cig:'Cigarettes',cigar:'Cigars',smk:'Smokeless tobacco',pipe:'Pipe tobacco',ryo:'Roll-your-own tobacco'};
+var C40133='<a href="https://www.ecfr.gov/current/title-27/section-40.133" rel="noopener">27 CFR 40.133</a>',C40134='<a href="https://www.ecfr.gov/current/title-27/section-40.134" rel="noopener">27 CFR 40.134</a>';
+function sync(){var b=$('mode').value==='blk';$('indA').hidden=b;$('indB').hidden=b;$('blkA').hidden=!b;$('out').innerHTML=''}
+$('mode').addEventListener('change',sync);sync();
+function curCheck(req){
+  var s=String($('cur').value||'').trim();if(s==='')return '';
+  var c=cents(s);if(c===null)return 'bad';
+  if(c>=req)return '<tr><td>Your current bond</td><td><span class="ok">'+usd(c)+' covers the '+usd(req)+' figure.</span></td></tr>';
+  return '<tr><td>Your current bond</td><td><span class="bad">'+usd(c)+' is '+usd(req-c)+' short.</span> Under 27 CFR 40.135 and 40.136 a strengthening bond (same surety) or a superseding bond is required at once.</td></tr>';
+}
+$('run').addEventListener('click',function(){
+  var out=$('out'),h='<div class="scroll"><table><tbody><tr><th>Step</th><th>Figure</th></tr>',req,cc;
+  if($('mode').value==='ind'){
+    var l=cents($('liab').value);
+    if(l===null){out.innerHTML='<p class="bad">Enter the monthly tax liability in dollars, with up to two decimals.</p>';return}
+    var cls=['cig','cigar','smk','pipe','ryo'].filter(function(k){return $('c_'+k).checked});
+    if(!cls.length){out.innerHTML='<p class="bad">Tick at least one product class.</p>';return}
+    var r=individual(l,cls);req=r.amount;
+    h+='<tr><td>Products</td><td>'+cls.map(function(k){return names[k]}).join(', ')+'</td></tr>';
+    h+='<tr><td>Most the rule requires</td><td>'+usd(r.cap)+(r.cap===CAP1?' (one class other than cigarettes)':' (cigarettes or a combination)')+', '+C40133+'</td></tr>';
+    h+='<tr><td>Highest monthly tax liability</td><td>'+usd(l)+'</td></tr>';
+    var why=r.floored?'the $1,000 minimum applies':(r.capped?'liability is above the '+usd(r.cap)+' limit, so the limit applies':'equal to the monthly liability');
+    h+='<tr><td>Minimum individual bond</td><td><b>'+usd(req)+'</b> ('+why+')</td></tr>';
+  } else {
+    var lines=String($('list').value||'').split(/\r?\n/).map(function(x){return x.trim()}).filter(function(x){return x!==''});
+    if(lines.length<2){out.innerHTML='<p class="bad">Enter at least two factory amounts, one per line. A blanket bond is only for more than one factory.</p>';return}
+    var tot=0n,parts=[];
+    for(var i=0;i<lines.length;i++){var v=cents(lines[i]);if(v===null){out.innerHTML='<p class="bad">Line '+(i+1)+' is not a dollar amount with up to two decimals.</p>';return}
+      if(v<MIN){out.innerHTML='<p class="bad">Line '+(i+1)+' is below $1,000. Each individual bond is at least $1,000 under 27 CFR 40.133.</p>';return}
+      tot+=v;parts.push(usd(v))}
+    var b=blanket(tot);req=b.amount;
+    h+='<tr><td>Total of individual bonds</td><td>'+parts.join(' + ')+' = '+usd(tot)+'</td></tr>';
+    var m=b.band===1?usd(tot)+' (total is $250,000 or less)':(b.band===2?'$250,000 + 50% × ('+usd(tot)+' − $250,000)':'$375,000 + 25% × ('+usd(tot)+' − $500,000)');
+    h+='<tr><td>Math, '+C40134+'</td><td>'+m+'</td></tr>';
+    h+='<tr><td>Minimum blanket bond</td><td><b>'+usd(req)+'</b></td></tr>';
+  }
+  cc=curCheck(req);
+  if(cc==='bad'){out.innerHTML='<p class="bad">Enter the current bond amount in dollars, or leave it blank.</p>';return}
+  out.innerHTML=h+cc+'</tbody></table></div><p><small>An estimate, not legal or tax advice. TTB approves the bond amount; confirm it with TTB before you file.</small></p>';
+  try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}
+});
+})();
+</script>
+<footer class="wrap footer" style="flex-wrap:wrap"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a><nav style="display:flex;flex-wrap:wrap;gap:14px"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="mailto:support@getleafledger.com">Contact</a></nav></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#1d3b2a;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>Draft your monthly TTB and FDA tobacco reports from your own records.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#1d3b2a;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-tool-bar" style="color:#fff">or get LeafLedger from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
