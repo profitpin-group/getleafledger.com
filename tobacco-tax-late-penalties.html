@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112c25">
+<link rel="icon" href="/icon-512.png" type="image/png">
+<link rel="stylesheet" href="./styles.css">
+<title>Late Tobacco Excise Tax Return Penalties: TTB F 5000.24 Calculator | LeafLedger</title>
+<meta name="description" content="What happens when a TTB F 5000.24 tobacco excise tax return or payment is late: the 26 U.S.C. 6651 failure-to-file and failure-to-pay additions, interest, the failure-to-deposit penalty for EFT payers, and 26 U.S.C. 5761 and 5762. Free calculator.">
+<link rel="canonical" href="https://getleafledger.com/tobacco-tax-late-penalties.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LeafLedger"><meta property="og:title" content="Late Tobacco Excise Tax Return Penalties: TTB F 5000.24 Calculator | LeafLedger"><meta property="og:description" content="What happens when a TTB F 5000.24 tobacco excise tax return or payment is late: the 26 U.S.C. 6651 failure-to-file and failure-to-pay additions, interest, the failure-to-deposit penalty for EFT payers, and 26 U.S.C. 5761 and 5762. Free calculator."><meta property="og:url" content="https://getleafledger.com/tobacco-tax-late-penalties.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g .toc{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;margin:10px 0 0;letter-spacing:.02em}.g .toc a{text-decoration:none;opacity:.8}.g .toc a:hover{opacity:1;text-decoration:underline}
+  .g .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 6px}
+  .g .cards div{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:14px 16px;background:rgba(255,255,255,.55)}
+  .g .cards .k{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.g .cards .v{margin-top:6px;font-size:15px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .check{list-style:none;padding:0;max-width:720px}.g .check li{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,.18)}.g .check li::before{content:"";width:15px;height:15px;border:1.5px solid currentColor;border-radius:3px;margin-top:5px;opacity:.7}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .caution{background:rgba(160,40,40,.07);border-left-color:#7a2626}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta,.g .toc{display:none}.g{padding:0}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:14px;min-height:150px}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<style>.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool fieldset{border:0;padding:0;margin:0}.tool legend{font-size:14px;font-weight:600;margin:0 0 4px;padding:0}
+  .tool .cb{display:flex;gap:8px;align-items:center;font-weight:400;margin:4px 0}.tool .cb input{width:auto;margin:0}
+  .tool [hidden]{display:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Late tobacco excise tax return penalty calculator", "url": "https://getleafledger.com/tobacco-tax-late-penalties.html", "description": "Free calculator for the 26 U.S.C. 6651 failure-to-file and failure-to-pay additions on a late TTB F 5000.24 tobacco excise tax return, with the month count, overlap reduction, 25% caps, an optional failure-to-deposit line for EFT payers and an interest estimate.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much is the penalty for filing a TTB F 5000.24 late?", "acceptedAnswer": {"@type": "Answer", "text": "Under 26 U.S.C. 6651(a)(1), unless the late filing was due to reasonable cause and not willful neglect, 5 percent of the net tax due is added for each month or fraction of a month the return is late, up to 25 percent. The net tax is the tax on the return less anything paid and credits claimed by the due date (26 U.S.C. 6651(b)(1)). For any month in which the failure-to-pay addition also applies, the failure-to-file addition is reduced by the failure-to-pay addition (26 U.S.C. 6651(c)(1))."}}, {"@type": "Question", "name": "What if I filed on time but paid late?", "acceptedAnswer": {"@type": "Answer", "text": "Under 26 U.S.C. 6651(a)(2), 0.5 percent of the unpaid tax shown on the return is added for each month or fraction of a month the payment is late, up to 25 percent. Interest also runs from the due date to the date paid at the underpayment rate set under 26 U.S.C. 6621 (26 U.S.C. 6601(a)), compounded daily (26 U.S.C. 6622)."}}, {"@type": "Question", "name": "Do I have to file a return for a period with no tax due?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, unless TTB has given you specific written authorization not to. 27 CFR 40.162 requires a manufacturer to file the semimonthly return for each period whether or not tobacco products were removed or tax is due. The 6651(a)(1) addition is a percentage of the net tax, so on a return with no tax it comes to zero, but 26 U.S.C. 5761 and 5762 provide other penalties for failing to do what chapter 52 and its regulations require."}}, {"@type": "Question", "name": "Does the failure-to-deposit penalty apply to small tobacco manufacturers?", "acceptedAnswer": {"@type": "Answer", "text": "TTB's penalty page says TTB assesses the 26 U.S.C. 6656 failure-to-deposit penalty when a taxpayer is required to pay by electronic fund transfer and does not do so on time. Under 27 CFR 40.165a, EFT is required for a taxpayer liable for $5 million or more in tobacco products, cigarette papers and tubes taxes in the previous calendar year. A manufacturer below that level who pays with the return is not in that group."}}, {"@type": "Question", "name": "Can TTB remove a late penalty?", "acceptedAnswer": {"@type": "Answer", "text": "TTB says you can ask it to waive or abate late penalties if the failure was due to reasonable cause and not willful neglect. The request goes in writing on company letterhead, signed under penalties of perjury, with supporting documents. TTB also says there is no provision in the law that lets it waive the tax or the interest."}}, {"@type": "Question", "name": "What interest rate applies to late tobacco tax?", "acceptedAnswer": {"@type": "Answer", "text": "The underpayment rate under 26 U.S.C. 6621 is the federal short-term rate plus 3 percentage points, set each quarter. TTB points to the IRS for the rate. The IRS quarterly interest rates page, last reviewed September 10, 2026, lists 7 percent for underpayments in October to December 2026. Check that page for the quarter you need."}}]}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+</head>
+<body><div id="ppg-home-strip" style="background:#0b211b;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#0b211b;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&amp;cid=ll-strip-tobacco-tax-late-penalties" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<div class="dark-opening"><header class="header wrap"><a class="brand" href="./" aria-label="LeafLedger home"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a></header></div>
+<main class="g" id="main">
+  <p class="eyebrow">LEAFLEDGER · FREE TOOL</p>
+  <h1>Late tobacco excise tax return or payment: penalties, interest and a calculator.</h1>
+  <p class="lede">What happens when a TTB F 5000.24 return or its payment is late, or a required report is not filed, with each rule linked to the law. The calculator works out the 26 U.S.C. 6651 failure-to-file and failure-to-pay additions step by step. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+  <nav class="toc" aria-label="On this page"><a href="#calc">Calculator</a><a href="#rules">Rules used</a><a href="#file-pay">Late filing and payment</a><a href="#interest">Interest</a><a href="#deposit">Failure to deposit</a><a href="#tobacco">Tobacco penalties</a><a href="#reports">Missing reports</a><a href="#relief">Asking for relief</a><a href="#example">Worked example</a><a href="#faq">Questions</a></nav>
+  <div class="tool" id="calc">
+    <div class="grid">
+<div><label for="tax">Tax due on the return ($)</label><input id="tax" inputmode="decimal" autocomplete="off"><small>The tax for the return period, as shown on TTB F 5000.24.</small></div>
+<div><label for="early">Paid on or before the due date ($, optional)</label><input id="early" inputmode="decimal" autocomplete="off"><small>Any part paid on time. The additions are figured on the rest (26 U.S.C. 6651(b)).</small></div>
+<div><label for="due">Due date</label><input id="due" type="date"><small>The 14th day after the period ends, moved to the business day before if it falls on a weekend or holiday (27 CFR 40.165). September has special dates (40.164).</small></div>
+<div><label for="filed">Date the return was filed</label><input id="filed" type="date"><small>For a mailed return, the postmark date counts (27 CFR 40.165(b)).</small></div>
+<div><label for="paid">Date the rest of the tax was paid in full</label><input id="paid" type="date"><small>This calculator assumes one payment of everything still owed.</small></div>
+<div><label for="rate">Underpayment interest rate (% a year, optional)</label><input id="rate" inputmode="decimal" autocomplete="off"><small>Copy it from the <a href="https://www.irs.gov/payments/quarterly-interest-rates" rel="noopener">IRS quarterly interest rates</a> page for the quarter. Leave blank to skip interest.</small></div>
+<div><label class="cb"><input type="checkbox" id="eft"> I was required to pay this tax by electronic fund transfer (EFT)</label><small>Only taxpayers liable for $5 million or more in these taxes in the previous calendar year (27 CFR 40.165a). Adds the 26 U.S.C. 6656 failure-to-deposit penalty.</small></div>
+    </div>
+    <button type="button" id="run">Calculate</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note caution">This is an estimate and an arithmetic aid, not legal or tax advice. TTB assesses penalties and interest and decides whether reasonable cause applies; its <a href="https://www.ttb.gov/taxes/alcohol/tax-penalties-and-interest/" rel="noopener">penalties and interest page</a> says to contact TTB for official calculations. LeafLedger does not file returns, pay tax, or certify or guarantee any figure.</div>
+
+  <h2 id="rules">The rules used</h2>
+  <div class="scroll"><table><tbody>
+<tr><th>Rule</th><th>What it says</th><th>Source</th></tr>
+<tr><td>Failure to file</td><td>5% of the tax for the first month or fraction of a month late, plus 5% for each further month or fraction, not more than 25% in total. The law names returns under chapter 52 (tobacco) directly. No addition if the failure was due to reasonable cause and not willful neglect.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/6651" rel="noopener">26 U.S.C. 6651(a)(1)</a>, <a href="https://www.ecfr.gov/current/title-27/section-70.96" rel="noopener">27 CFR 70.96(a)(1)</a></td></tr>
+<tr><td>Failure to pay</td><td>0.5% of the tax shown on the return for each month or fraction of a month the payment is late, not more than 25% in total.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/6651" rel="noopener">26 U.S.C. 6651(a)(2)</a>, <a href="https://www.ecfr.gov/current/title-27/section-70.96" rel="noopener">27 CFR 70.96(a)(2)</a></td></tr>
+<tr><td>Net amount</td><td>The failure-to-file base is reduced by tax paid on or before the due date and credits claimed on the return. The failure-to-pay base for each month is reduced by tax paid before that month begins.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/6651" rel="noopener">26 U.S.C. 6651(b)</a></td></tr>
+<tr><td>Both apply</td><td>For any month (or fraction) in which both additions apply, the failure-to-file addition is reduced by the failure-to-pay addition.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/6651" rel="noopener">26 U.S.C. 6651(c)(1)</a></td></tr>
+<tr><td>What counts as a month</td><td>If the due date is the last day of a month, each following calendar month or part of one is a month. Otherwise a month ends on the same day number in the next month; if February has no such day, that month ends on the last day of February. A weekend or holiday on one of these dates does not change the count.</td><td><a href="https://www.ecfr.gov/current/title-27/section-70.96" rel="noopener">27 CFR 70.96(b)</a></td></tr>
+<tr><td>Interest</td><td>Tax not paid by the last date for payment bears interest at the underpayment rate from that date to the date paid. The rate is the federal short-term rate plus 3 percentage points, set each quarter. Interest is compounded daily.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/6601" rel="noopener">26 U.S.C. 6601(a)</a>, <a href="https://www.law.cornell.edu/uscode/text/26/6621" rel="noopener">6621(a)(2), (b)</a>, <a href="https://www.law.cornell.edu/uscode/text/26/6622" rel="noopener">6622(a)</a></td></tr>
+<tr><td>Failure to deposit (EFT payers)</td><td>2% of the underpayment if not more than 5 days late, 5% if 6 to 15 days, 10% if more than 15 days, and 15% if still not deposited 10 days after the first delinquency notice or when immediate payment is demanded.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/6656" rel="noopener">26 U.S.C. 6656</a>, <a href="https://www.ecfr.gov/current/title-27/section-70.98" rel="noopener">27 CFR 70.98</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.165a" rel="noopener">27 CFR 40.165a(d)</a></td></tr>
+<tr><td>Tobacco failure to pay</td><td>Whoever fails to pay chapter 52 tax when due is liable to a penalty of 5% of the tax due but unpaid, in addition to any other penalty.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5761" rel="noopener">26 U.S.C. 5761(b)</a>, <a href="https://www.ecfr.gov/current/title-27/section-70.103" rel="noopener">27 CFR 70.103</a></td></tr>
+  </tbody></table></div>
+
+  <h2 id="file-pay">Late filing and late payment</h2>
+  <ul>
+    <li><b>When the return and payment are due.</b> A manufacturer files TTB F 5000.24 for each semimonthly period (the 1st to the 15th, and the 16th to the end of the month) no later than the 14th day after the period ends. If that day is a Saturday, Sunday or legal holiday, the return and remittance are due the business day before (<a href="https://www.ecfr.gov/current/title-27/section-40.163" rel="noopener">27 CFR 40.163</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.165" rel="noopener">40.165</a>). September is split, with earlier dates (<a href="https://www.ecfr.gov/current/title-27/section-40.164" rel="noopener">40.164</a>). See the <a href="ttb-5000-24-tobacco-excise-tax-return.html">TTB F 5000.24 guide</a> for the form itself.</li>
+    <li><b>Filing late.</b> <a href="https://www.law.cornell.edu/uscode/text/26/6651" rel="noopener">26 U.S.C. 6651(a)(1)</a> adds 5% of the net tax for each month or part of a month, up to 25%. One day late counts as a full month. TTB states the same rule on its <a href="https://www.ttb.gov/taxes/alcohol/tax-penalties-and-interest/" rel="noopener">penalties and interest page</a>, and adds that paying by EFT does not excuse filing the return on time.</li>
+    <li><b>Paying late.</b> <a href="https://www.law.cornell.edu/uscode/text/26/6651" rel="noopener">26 U.S.C. 6651(a)(2)</a> adds 0.5% of the unpaid tax for each month or part of a month, up to 25%. Under 6651(d) the rate rises to 1% a month for months that begin after certain notices of intent to levy or demands for immediate payment.</li>
+    <li><b>Both late.</b> For each month both apply, the 5% is reduced by the 0.5%, so the combined charge is 5% a month for the first five months (<a href="https://www.law.cornell.edu/uscode/text/26/6651" rel="noopener">6651(c)(1)</a>). The failure-to-file addition stops at 25% before the reduction, which is 22.5% after five months of overlap. The failure-to-pay addition keeps running up to its own 25%.</li>
+    <li><b>Fraud.</b> If a failure to file is fraudulent, the failure-to-file rates become 15% a month and up to 75% (<a href="https://www.law.cornell.edu/uscode/text/26/6651" rel="noopener">6651(f)</a>). This calculator does not cover fraud.</li>
+    <li><b>The minimum penalty is not for this return.</b> The minimum failure-to-file amount in the last sentence of 6651(a) applies only to returns of tax imposed by chapter 1 (income tax), not to chapter 52 tobacco tax.</li>
+    <li><b>Default and prepayment.</b> If a manufacturer fails to remit the full tax with the return, or a check is not paid, it may not remove tobacco products subject to tax until the tax on them has first been paid, until TTB finds the revenue will not be put at risk (<a href="https://www.ecfr.gov/current/title-27/section-40.166" rel="noopener">27 CFR 40.166</a>).</li>
+    <li><b>Assessment.</b> TTB assesses unpaid tax in addition to the penalties for not paying it. Except where delay may put collection at risk, or the amount is nominal or an evident math error, you get notice and 45 days to show cause in writing before it is assessed (<a href="https://www.ecfr.gov/current/title-27/section-40.27" rel="noopener">27 CFR 40.27</a>).</li>
+  </ul>
+
+  <h2 id="interest">Interest</h2>
+  <p>Interest is not a penalty and is not reduced for reasonable cause. Under <a href="https://www.law.cornell.edu/uscode/text/26/6601" rel="noopener">26 U.S.C. 6601(a)</a>, tax not paid by the last date prescribed for payment bears interest at the underpayment rate under <a href="https://www.law.cornell.edu/uscode/text/26/6621" rel="noopener">26 U.S.C. 6621</a> from that date until it is paid. The underpayment rate is the federal short-term rate plus 3 percentage points, set for each calendar quarter, and <a href="https://www.law.cornell.edu/uscode/text/26/6622" rel="noopener">26 U.S.C. 6622</a> compounds it daily. TTB says interest, compounded daily, is charged on any unpaid tax or penalty, and points to the IRS for the rate (<a href="https://www.ttb.gov/taxes/alcohol/tax-penalties-and-interest/" rel="noopener">TTB penalties and interest</a>, <a href="https://apps.irs.gov/app/picklist/list/federalRates.html" rel="noopener">IRS index of Applicable Federal Rates rulings</a>).</p>
+  <p>The IRS lists each quarter&#39;s rate on its <a href="https://www.irs.gov/payments/quarterly-interest-rates" rel="noopener">quarterly interest rates</a> page. That page, last reviewed September 10, 2026, shows an underpayment rate of 7% for October to December 2026, 7% for July to September 2026, 6% for April to June 2026 and 7% for January to March 2026. The calculator takes one rate, so if a late period crosses quarters with different rates, treat the interest line as a rough estimate. It does not include interest on the penalties themselves.</p>
+
+  <h2 id="deposit">The failure-to-deposit penalty</h2>
+  <p><a href="https://www.law.cornell.edu/uscode/text/26/6656" rel="noopener">26 U.S.C. 6656</a> applies to tax that must be deposited in an authorized government depository and is not deposited on time: 2% if not more than 5 days late, 5% if more than 5 and not more than 15 days, 10% if more than 15 days, and 15% if still not deposited 10 days after the first delinquency notice or on a demand for immediate payment. For tobacco, <a href="https://www.ecfr.gov/current/title-27/section-40.165a" rel="noopener">27 CFR 40.165a(d)</a> says a taxpayer who fails to pay by EFT on or before the close of business on the last day for filing is subject to a penalty under 26 U.S.C. 5761, 6651 or 6656, as applicable. TTB&#39;s <a href="https://www.ttb.gov/taxes/alcohol/tax-penalties-and-interest/" rel="noopener">penalty page</a> says it assesses the failure-to-deposit penalty when a taxpayer is required to use EFT and does not do so on time. EFT is required for a taxpayer liable for $5 million or more in tobacco products, cigarette papers and tubes taxes in the previous calendar year (<a href="https://www.ecfr.gov/current/title-27/section-40.165a" rel="noopener">40.165a(a)</a>). A small manufacturer below that level is not in that group. The calculator figures the 2%, 5% and 10% tiers by days late; it does not apply the 15% tier, which depends on notices.</p>
+
+  <h2 id="tobacco">Penalties in the tobacco chapter</h2>
+  <ul>
+    <li><b>5% for unpaid tobacco tax.</b> <a href="https://www.law.cornell.edu/uscode/text/26/5761" rel="noopener">26 U.S.C. 5761(b)</a> makes whoever fails to pay chapter 52 tax at the time prescribed liable to a penalty of 5% of the tax due but unpaid, in addition to any other penalty. <a href="https://www.ecfr.gov/current/title-27/section-70.103" rel="noopener">27 CFR 70.103</a> repeats it. It is assessed and collected like tax (<a href="https://www.law.cornell.edu/uscode/text/26/5761" rel="noopener">5761(e)</a>, <a href="https://www.law.cornell.edu/uscode/text/26/6665" rel="noopener">6665(a)</a>). TTB&#39;s penalty overview page does not list it, so the calculator shows it on its own line and leaves it out of the total.</li>
+    <li><b>$1,000 for willful failures.</b> <a href="https://www.law.cornell.edu/uscode/text/26/5761" rel="noopener">26 U.S.C. 5761(a)</a> sets a $1,000 penalty, recovered in a civil action, on whoever willfully omits, neglects or refuses to do what chapter 52 requires or does what it prohibits. It does not apply where a penalty under 5761(b) or (c), 6651, 6653 or part II of subchapter A of chapter 68 can be collected by assessment. The amount has no inflation adjustment; the federal civil penalty inflation law excludes penalties in the Internal Revenue Code, as TTB notes on its <a href="https://www.ttb.gov/laws-regulations-and-public-guidance/other/penalties/" rel="noopener">penalties page</a>.</li>
+    <li><b>Criminal penalties.</b> As written in <a href="https://www.law.cornell.edu/uscode/text/26/5762" rel="noopener">26 U.S.C. 5762</a>, a person who, with intent to defraud the United States, fails to keep or make a required record, return, report or inventory, keeps a false one, refuses to pay or tries to evade the tax, or removes products unlawfully, can be fined not more than $10,000, imprisoned not more than 5 years, or both, for each offense (5762(a)). Any other violation of chapter 52 or its regulations carries a fine of not more than $1,000, imprisonment of not more than 1 year, or both, for each offense (5762(b)).</li>
+    <li><b>Part 40 points to these.</b> <a href="https://www.ecfr.gov/current/title-27/section-40.48" rel="noopener">27 CFR 40.48</a> says anyone who fails to comply with part 40 is liable to the civil and criminal penalties and forfeitures provided by law, citing 26 U.S.C. 5761, 5762 and 5763. TTB&#39;s penalty rules for the taxes it administers are in <a href="https://www.ecfr.gov/current/title-27/part-70/subpart-D" rel="noopener">27 CFR part 70, subpart D</a> (70.95 to 70.107).</li>
+  </ul>
+
+  <h2 id="reports">When a required report is not filed</h2>
+  <p>The 6651(a)(1) addition is tied to tax returns. A manufacturer must still file the semimonthly return for each period even when no tax is due, unless TTB has given specific written authorization not to (<a href="https://www.ecfr.gov/current/title-27/section-40.162" rel="noopener">27 CFR 40.162</a>); on a no-tax return the percentage addition works out to zero. Other required records and reports, such as the monthly operations report, fall under the general penalties: <a href="https://www.law.cornell.edu/uscode/text/26/5761" rel="noopener">5761(a)</a> for willful failures, <a href="https://www.law.cornell.edu/uscode/text/26/5762" rel="noopener">5762(a)(2)</a> where there is intent to defraud, and <a href="https://www.law.cornell.edu/uscode/text/26/5762" rel="noopener">5762(b)</a> for other violations. The <a href="tobacco-recordkeeping-requirements.html">tobacco recordkeeping requirements</a> page lists what has to be kept and filed.</p>
+
+  <h2 id="relief">Asking TTB to remove a penalty</h2>
+  <p>TTB&#39;s <a href="https://www.ttb.gov/taxes/tax-audit/taxpayer-relief/taxpayer-relief-waiver-penalties/" rel="noopener">waiver or abatement of penalties</a> page says you can ask it to waive or abate late penalties if you can show the failure to file, pay or deposit on time was due to reasonable cause and not willful neglect, meaning circumstances outside your control. The request goes on company letterhead, describes what happened, includes supporting documents, your EIN and the return periods, and is signed under the penalties of perjury statement on that page. TTB says there is no provision in the law that allows it to waive the tax or interest. The regulation for the 6651 additions describes the same written statement (<a href="https://www.ecfr.gov/current/title-27/section-70.96" rel="noopener">27 CFR 70.96(c)</a>). If tax was overpaid rather than underpaid, see the <a href="tobacco-tax-refund-claim.html">tobacco tax refund claim</a> guide.</p>
+
+  <h2 id="example">Worked example</h2>
+  <p>A cigar maker owes $12,000 for December 16 to 31, 2025. The return is due January 14, 2026 (the 14th day after the period ends, a Wednesday). The maker files and pays everything on March 20, 2026.</p>
+  <ol>
+    <li><b>Months late.</b> The due date is not the last day of a month, so the months end February 14, March 14 and April 14. March 20 falls in the third month: <b>3 months</b> (27 CFR 70.96(b)).</li>
+    <li><b>Failure to file before reduction.</b> 3 × 5% = 15% of $12,000 = <b>$1,800</b> (6651(a)(1)).</li>
+    <li><b>Failure to pay.</b> 3 × 0.5% = 1.5% of $12,000 = <b>$180</b> (6651(a)(2)).</li>
+    <li><b>Overlap.</b> Both apply in all 3 months, so the failure-to-file addition is reduced by 3 × 0.5% = $180, to <b>$1,620</b> (6651(c)(1)).</li>
+    <li><b>Total additions:</b> $1,620 + $180 = <b>$1,800</b>.</li>
+    <li><b>Interest estimate.</b> 65 days at the 7% rate the IRS lists for January to March 2026, compounded daily: about <b>$150.51</b> (6601, 6621, 6622).</li>
+  </ol>
+  <p>If the same return were filed and paid on August 20, 2026 instead, that is 8 months late: failure to file reaches the 25% cap ($3,000), failure to pay is 4% ($480), and the overlap reduction is 5 × 0.5% = 2.5% ($300), for $2,700 + $480 = $3,180 in additions before interest.</p>
+
+  <h2>What this doesn&#39;t cover</h2>
+  <ul>
+    <li>Importers. Tax on imported tobacco products is paid to U.S. Customs and Border Protection under <a href="https://www.ecfr.gov/current/title-27/section-41.62" rel="noopener">27 CFR 41.62</a>, under customs procedures, not on TTB F 5000.24.</li>
+    <li>Several partial payments, amended returns where the tax required differs from the tax shown (<a href="https://www.law.cornell.edu/uscode/text/26/6651" rel="noopener">6651(c)(2)</a>), the 1% rate after levy notices, fraud, negligence penalties under 27 CFR 70.97, and the 15% deposit tier.</li>
+    <li>Interest on penalties, or a rate change partway through the late period.</li>
+    <li>Legal or tax advice.</li>
+  </ul>
+
+  <h2 id="faq">Questions</h2>
+  <h3>How much is the penalty for filing a TTB F 5000.24 late?</h3><p>Under 26 U.S.C. 6651(a)(1), unless the late filing was due to reasonable cause and not willful neglect, 5 percent of the net tax due is added for each month or fraction of a month the return is late, up to 25 percent. The net tax is the tax on the return less anything paid and credits claimed by the due date (26 U.S.C. 6651(b)(1)). For any month in which the failure-to-pay addition also applies, the failure-to-file addition is reduced by the failure-to-pay addition (26 U.S.C. 6651(c)(1)).</p>
+  <h3>What if I filed on time but paid late?</h3><p>Under 26 U.S.C. 6651(a)(2), 0.5 percent of the unpaid tax shown on the return is added for each month or fraction of a month the payment is late, up to 25 percent. Interest also runs from the due date to the date paid at the underpayment rate set under 26 U.S.C. 6621 (26 U.S.C. 6601(a)), compounded daily (26 U.S.C. 6622).</p>
+  <h3>Do I have to file a return for a period with no tax due?</h3><p>Yes, unless TTB has given you specific written authorization not to. 27 CFR 40.162 requires a manufacturer to file the semimonthly return for each period whether or not tobacco products were removed or tax is due. The 6651(a)(1) addition is a percentage of the net tax, so on a return with no tax it comes to zero, but 26 U.S.C. 5761 and 5762 provide other penalties for failing to do what chapter 52 and its regulations require.</p>
+  <h3>Does the failure-to-deposit penalty apply to small tobacco manufacturers?</h3><p>TTB's penalty page says TTB assesses the 26 U.S.C. 6656 failure-to-deposit penalty when a taxpayer is required to pay by electronic fund transfer and does not do so on time. Under 27 CFR 40.165a, EFT is required for a taxpayer liable for $5 million or more in tobacco products, cigarette papers and tubes taxes in the previous calendar year. A manufacturer below that level who pays with the return is not in that group.</p>
+  <h3>Can TTB remove a late penalty?</h3><p>TTB says you can ask it to waive or abate late penalties if the failure was due to reasonable cause and not willful neglect. The request goes in writing on company letterhead, signed under penalties of perjury, with supporting documents. TTB also says there is no provision in the law that lets it waive the tax or the interest.</p>
+  <h3>What interest rate applies to late tobacco tax?</h3><p>The underpayment rate under 26 U.S.C. 6621 is the federal short-term rate plus 3 percentage points, set each quarter. TTB points to the IRS for the rate. The IRS quarterly interest rates page, last reviewed September 10, 2026, lists 7 percent for underpayments in October to December 2026. Check that page for the quarter you need.</p>
+
+  <div class="cta">
+    <p class="eyebrow">KEEP THE NUMBERS READY BEFORE THE 14TH</p>
+    <h2>LeafLedger keeps the monthly numbers your returns and reports are built from.</h2>
+    <p>It prepares TTB 5210.5, TTB 5220.6 and FDA 3852 drafts from your own records for you to review, on your own Windows computer. You file and pay. $199.00/month, 30-day no-card trial.</p>
+    <a class="btn" href="https://license.getleafledger.com/trial">Start free trial ↗</a>
+  </div>
+<aside class="ms-store-cta" style="margin:40px 0 8px;padding:20px 22px;border:1px solid rgba(127,127,127,.35);border-radius:10px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-tobacco-tax-late-penalties" rel="noopener"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get LeafLedger from the Microsoft Store"></a><p style="margin:0;flex:1 1 260px">LeafLedger is in the Microsoft Store. Microsoft checks and signs Store apps, so Windows installs it without an unknown-publisher warning.</p></aside></main>
+<script>
+(function(){
+// Exact money arithmetic in cents (BigInt); dates as whole UTC days.
+function cents(s){s=String(s==null?'':s).replace(/[$,\s]/g,'');if(s===''||s==='.')return null;if(!/^\d*\.?\d*$/.test(s))return null;var p=s.split('.'),f=p[1]||'';if(f.length>2)return null;return BigInt(p[0]||'0')*100n+BigInt((f+'00').slice(0,2))}
+function grp(i){return i.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function usd(c){var neg=c<0n;if(neg)c=-c;var d=c/100n,r=c%100n;return (neg?'-':'')+'$'+grp(d)+'.'+r.toString().padStart(2,'0')}
+function parseDate(s){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s||''));if(!m)return null;var y=+m[1],mo=+m[2],d=+m[3];var t=new Date(Date.UTC(y,mo-1,d));if(t.getUTCFullYear()!==y||t.getUTCMonth()!==mo-1||t.getUTCDate()!==d)return null;return {y:y,m:mo,d:d}}
+function dnum(o){return Math.round(Date.UTC(o.y,o.m-1,o.d)/864e5)}
+function dim(y,m){return new Date(Date.UTC(y,m,0)).getUTCDate()}
+function fmt(o){var n=['January','February','March','April','May','June','July','August','September','October','November','December'];return n[o.m-1]+' '+o.d+', '+o.y}
+// End of the k-th month after the due date, per 27 CFR 70.96(b).
+function monthEnd(due,k){var t=due.m-1+k,y=due.y+Math.floor(t/12),m=t%12+1;var last=due.d===dim(due.y,due.m);return {y:y,m:m,d:last?dim(y,m):Math.min(due.d,dim(y,m))}}
+// Months or fractions of a month late (0 if on time).
+function monthsLate(due,act){if(dnum(act)<=dnum(due))return 0;var k=1;while(dnum(act)>dnum(monthEnd(due,k)))k++;return k}
+// base (cents) times basis points / 10000, rounded half up to the cent.
+function pct(base,bp){return (base*BigInt(bp)+5000n)/10000n}
+function interest(base,days,ratePct,startDay){ // compounded daily (26 U.S.C. 6622); 365 or 366 days by calendar year
+  var f=1,r=ratePct/100;for(var i=0;i<days;i++){var y=new Date((startDay+i)*864e5).getUTCFullYear();var yl=(y%4===0&&y%100!==0)||y%400===0?366:365;f*=1+r/yl}
+  return BigInt(Math.round(Number(base)*(f-1)))
+}
+function compute(o){
+  var net=o.tax-(o.early||0n);if(net<0n)net=0n;
+  var mf=monthsLate(o.due,o.filed),mp=monthsLate(o.due,o.paid);
+  var fM=Math.min(mf,5),pM=Math.min(mp,50),ov=Math.min(fM,pM);
+  var ftfGross=pct(net,500*fM),ftp=pct(net,50*pM),ftf=pct(net,500*fM-50*ov);
+  var days=dnum(o.paid)-dnum(o.due);if(days<0)days=0;
+  var fd=0n,fdBp=0;if(o.eft&&days>0&&net>0n){fdBp=days<=5?200:(days<=15?500:1000);fd=pct(net,fdBp)}
+  var p5761=mp>0?pct(net,500):0n;
+  var intr=(o.rate!=null&&days>0)?interest(net,days,o.rate,dnum(o.due)):null;
+  return {net:net,mf:mf,mp:mp,fM:fM,pM:pM,ov:ov,ftfGross:ftfGross,red:ftfGross-ftf,ftf:ftf,ftp:ftp,days:days,fd:fd,fdBp:fdBp,p5761:p5761,interest:intr,total:ftf+ftp+fd};
+}
+if(typeof module!=='undefined'){module.exports={cents:cents,usd:usd,parseDate:parseDate,monthEnd:monthEnd,monthsLate:monthsLate,compute:compute,fmt:fmt};return}
+var $=function(id){return document.getElementById(id)};
+function L(u,t){return '<a href="'+u+'" rel="noopener">'+t+'</a>'}
+var U6651='https://www.law.cornell.edu/uscode/text/26/6651',U7096='https://www.ecfr.gov/current/title-27/section-70.96';
+var C_A1=L(U6651,'26 U.S.C. 6651(a)(1)'),C_A2=L(U6651,'26 U.S.C. 6651(a)(2)'),C_B=L(U6651,'6651(b)'),C_C1=L(U6651,'26 U.S.C. 6651(c)(1)'),C_MO=L(U7096,'27 CFR 70.96(b)');
+var C_INT=L('https://www.law.cornell.edu/uscode/text/26/6601','26 U.S.C. 6601(a)')+', '+L('https://www.law.cornell.edu/uscode/text/26/6621','6621')+', '+L('https://www.law.cornell.edu/uscode/text/26/6622','6622');
+var C_FD=L('https://www.law.cornell.edu/uscode/text/26/6656','26 U.S.C. 6656(b)(1)')+', '+L('https://www.ecfr.gov/current/title-27/section-40.165a','27 CFR 40.165a(d)');
+var C_5761=L('https://www.law.cornell.edu/uscode/text/26/5761','26 U.S.C. 5761(b)')+', '+L('https://www.ecfr.gov/current/title-27/section-70.103','27 CFR 70.103');
+function bpTxt(bp){return (bp/100).toString()+'%'}
+function err(t){$('out').innerHTML='<p class="bad">'+t+'</p>'}
+$('run').addEventListener('click',function(){
+  var tax=cents($('tax').value);if(tax===null||tax===0n){err('Enter the tax due on the return in dollars, with up to two decimals.');return}
+  var es=String($('early').value||'').trim(),early=0n;if(es!==''){early=cents(es);if(early===null){err('Enter the amount paid on time in dollars, or leave it blank.');return}if(early>tax){err('The amount paid on time is more than the tax due.');return}}
+  var due=parseDate($('due').value),filed=parseDate($('filed').value),paid=parseDate($('paid').value);
+  if(!due||!filed||!paid){err('Enter the due date, the date filed and the date paid.');return}
+  var rs=String($('rate').value||'').replace(/[%\s]/g,''),rate=null;if(rs!==''){if(!/^\d{1,2}(\.\d{1,3})?$/.test(rs)){err('Enter the interest rate as a percent, such as 7, or leave it blank.');return}rate=parseFloat(rs)}
+  var r=compute({tax:tax,early:early,due:due,filed:filed,paid:paid,eft:$('eft').checked,rate:rate});
+  var h='<div class="scroll"><table><tbody><tr><th>Step</th><th>Figure</th><th>Rule</th></tr>';
+  h+='<tr><td>Net tax the additions are figured on</td><td>'+(early>0n?usd(tax)+' − '+usd(early)+' paid on time = ':'')+usd(r.net)+'</td><td>'+C_B+'</td></tr>';
+  h+='<tr><td>Months late filing</td><td>'+(r.mf===0?'0 (filed on time)':r.mf+' (due '+fmt(due)+', filed '+fmt(filed)+'; month '+r.mf+' ends '+fmt(monthEnd(due,r.mf))+'). Any part of a month counts as a full month.')+'</td><td>'+C_MO+'</td></tr>';
+  h+='<tr><td>Months late paying</td><td>'+(r.mp===0?'0 (paid on time)':r.mp+' (paid '+fmt(paid)+'; month '+r.mp+' ends '+fmt(monthEnd(due,r.mp))+')')+'</td><td>'+C_MO+'</td></tr>';
+  h+='<tr><td>Failure to file, before reduction</td><td>5% × '+r.fM+' month'+(r.fM===1?'':'s')+(r.mf>5?' (capped at 5 months = 25%)':'')+' = '+bpTxt(500*r.fM)+' of '+usd(r.net)+' = '+usd(r.ftfGross)+'</td><td>'+C_A1+'</td></tr>';
+  h+='<tr><td>Failure to pay</td><td>0.5% × '+r.pM+' month'+(r.pM===1?'':'s')+(r.mp>50?' (capped at 50 months = 25%)':'')+' = '+bpTxt(50*r.pM)+' of '+usd(r.net)+' = <b>'+usd(r.ftp)+'</b></td><td>'+C_A2+'</td></tr>';
+  h+='<tr><td>Overlap reduction</td><td>'+(r.ov===0?'None (no month where both apply)':r.ov+' month'+(r.ov===1?'':'s')+' where both apply × 0.5% = '+bpTxt(50*r.ov)+' = −'+usd(r.red))+'</td><td>'+C_C1+'</td></tr>';
+  h+='<tr><td>Failure to file, after reduction</td><td><b>'+usd(r.ftf)+'</b></td><td>'+C_A1+', '+L(U6651,'(c)(1)')+'</td></tr>';
+  if($('eft').checked){h+='<tr><td>Failure to deposit (EFT)</td><td>'+(r.fdBp?r.days+' day'+(r.days===1?'':'s')+' late = '+bpTxt(r.fdBp)+' of '+usd(r.net)+' = <b>'+usd(r.fd)+'</b>. The 15% tier after notices is not included.':'None (paid on time)')+'</td><td>'+C_FD+'</td></tr>'}
+  h+='<tr><td>Total additions'+($('eft').checked?' and deposit penalty':'')+'</td><td><b>'+usd(r.total)+'</b></td><td></td></tr>';
+  if(r.p5761>0n)h+='<tr><td>May also apply: tobacco failure-to-pay penalty</td><td>5% of '+usd(r.net)+' = '+usd(r.p5761)+'. Not in the total; TTB&#39;s penalty overview does not list it.</td><td>'+C_5761+'</td></tr>';
+  if(r.interest!==null)h+='<tr><td>Interest (estimate)</td><td>'+r.days+' day'+(r.days===1?'':'s')+' at '+rate+'% a year, compounded daily = <b>about '+usd(r.interest)+'</b>. One rate for the whole period; interest on penalties not included.</td><td>'+C_INT+'</td></tr>';
+  else if(r.days>0)h+='<tr><td>Interest</td><td>Not figured. Enter the underpayment rate from the '+L('https://www.irs.gov/payments/quarterly-interest-rates','IRS quarterly interest rates')+' page to estimate it.</td><td>'+C_INT+'</td></tr>';
+  $('out').innerHTML=h+'</tbody></table></div><p><small>An estimate, not legal or tax advice. No addition applies if TTB accepts that the delay was due to reasonable cause and not willful neglect. TTB assesses the actual amounts.</small></p>';
+  try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}
+});
+})();
+</script>
+<footer class="wrap footer" style="flex-wrap:wrap"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a><nav style="display:flex;flex-wrap:wrap;gap:14px"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="mailto:support@getleafledger.com">Contact</a></nav></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#1d3b2a;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>Draft your monthly TTB and FDA tobacco reports from your own records.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#1d3b2a;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-tool-bar" style="color:#fff">or get LeafLedger from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
