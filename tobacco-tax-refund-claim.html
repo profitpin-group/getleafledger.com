@@ -187,7 +187,7 @@ function weight(q,r,unit){var v=q*r*1000000000n;return unit==='oz'?v/16n:v} // 1
 function addMonths(iso,n){var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(iso||'');if(!m)return null;var y=+m[1],mo=+m[2]-1+n,d=+m[3];y+=Math.floor(mo/12);mo=mo%12;var last=new Date(Date.UTC(y,mo+1,0)).getUTCDate();return new Date(Date.UTC(y,mo,Math.min(d,last)))}
 if(typeof module!=='undefined'){module.exports={dec:dec,fx:fx,trim:trim,rdiv:rdiv,small:small,large:large,weight:weight,addMonths:addMonths,T:T};return}
 var $=function(id){return document.getElementById(id)};
-function show6(v){return fx(rdiv(v,10n**15n),6,'$')}
+function show6(v){return fx(rdiv(v,10n**15n),6,'$').replace(/(\.\d{2}\d*?)0+$/,'$1')}
 function cents(v){return fx(rdiv(v,10n**19n),2,'$')}
 ['ptu','ryu'].forEach(function(id){$(id).addEventListener('change',function(){$('out').innerHTML=''})});
 $('run').addEventListener('click',function(){

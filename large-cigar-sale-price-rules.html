@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112c25">
+<link rel="icon" href="/icon-512.png" type="image/png">
+<link rel="stylesheet" href="./styles.css">
+<title>Large Cigar Sale Price Rules: How the Federal Tax Price Is Set | LeafLedger</title>
+<meta name="description" content="How the sale price for the federal large cigar tax is set under 26 U.S.C. 5701(a)(2) and 5702(l) and 27 CFR 40.22 and 41.39: what is included and excluded, constructive sale price, price records, the $0.7632 cap threshold, and a free calculator.">
+<link rel="canonical" href="https://getleafledger.com/large-cigar-sale-price-rules.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LeafLedger"><meta property="og:title" content="Large Cigar Sale Price Rules: How the Federal Tax Price Is Set | LeafLedger"><meta property="og:description" content="How the sale price for the federal large cigar tax is set under 26 U.S.C. 5701(a)(2) and 5702(l) and 27 CFR 40.22 and 41.39: what is included and excluded, constructive sale price, price records, the $0.7632 cap threshold, and a free calculator."><meta property="og:url" content="https://getleafledger.com/large-cigar-sale-price-rules.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g .toc{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;margin:10px 0 0;letter-spacing:.02em}.g .toc a{text-decoration:none;opacity:.8}.g .toc a:hover{opacity:1;text-decoration:underline}
+  .g .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 6px}
+  .g .cards div{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:14px 16px;background:rgba(255,255,255,.55)}
+  .g .cards .k{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.g .cards .v{margin-top:6px;font-size:15px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .check{list-style:none;padding:0;max-width:720px}.g .check li{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,.18)}.g .check li::before{content:"";width:15px;height:15px;border:1.5px solid currentColor;border-radius:3px;margin-top:5px;opacity:.7}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .caution{background:rgba(160,40,40,.07);border-left-color:#7a2626}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta,.g .toc{display:none}.g{padding:0}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:14px;min-height:150px}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<style>.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool fieldset{border:0;padding:0;margin:0}.tool legend{font-size:14px;font-weight:600;margin:0 0 4px;padding:0}
+  .tool .cb{display:flex;gap:8px;align-items:center;font-weight:400;margin:4px 0}.tool .cb input{width:auto;margin:0}
+  .tool [hidden]{display:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Large cigar sale price and federal tax calculator", "url": "https://getleafledger.com/large-cigar-sale-price-rules.html", "description": "How the sale price for the federal large cigar tax is set under 26 U.S.C. 5701(a)(2) and 5702(l) and 27 CFR 40.22 and 41.39: what is included and excluded, constructive sale price, price records, the $0.7632 cap threshold, and a free calculator.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the sale price for the federal large cigar tax?", "acceptedAnswer": {"@type": "Answer", "text": "Under 26 U.S.C. 5701(a)(2) and 27 CFR 40.22 and 41.39, it is the price for which the large cigars are sold by the manufacturer or importer. Goods or services exchanged for the cigars may count as part of the price. TTB Industry Circular 2011-3 says this is generally the price at which the manufacturer or importer sells the packaged cigars in an arm's length transaction to an unrelated party, typically a wholesaler or distributor."}}, {"@type": "Question", "name": "At what sale price does the 40.26-cent cap start?", "acceptedAnswer": {"@type": "Answer", "text": "The tax is 52.75 percent of the sale price but not more than 40.26 cents per cigar. 0.4026 divided by 0.5275 is about $0.7632 per cigar. 27 CFR 40.21 states it as $763.222 per thousand: at or below that, the percentage applies; above it, the tax is $0.4026 per cigar."}}, {"@type": "Question", "name": "Is the price an importer paid the foreign maker the sale price?", "acceptedAnswer": {"@type": "Answer", "text": "No. TTB Industry Circular 2011-3 says the price the importer paid the foreign manufacturer is not the sale price. The pertinent sale is the importer's own arm's length sale to an unrelated party. If the cigars are released from customs custody before a sale, the tax is figured on the importer's standard list price before discounts, then adjusted once the actual sale price is known."}}, {"@type": "Question", "name": "What is left out of the sale price?", "acceptedAnswer": {"@type": "Answer", "text": "26 U.S.C. 5702(l) excludes the federal tobacco excise tax itself and, if stated as a separate charge, any state, local or District of Columbia retail sales tax. It includes any charge incident to placing the cigars in condition ready for use. TTB Industry Circular 91-3, which Industry Circular 2011-3 still points to, also excludes actual delivery, transportation and insurance charges incurred after shipment to a customer begins under a bona fide sale."}}, {"@type": "Question", "name": "What happens if the price changes after the tax is paid?", "acceptedAnswer": {"@type": "Answer", "text": "27 CFR 40.22(b)(2) says the manufacturer must make conforming changes to the tax. If the change falls in the same return period, it can go on the same return. If it is retroactive, the adjustment goes on the return for the period in which the price change was determined, figured as the difference between the tax paid and the tax that should have been paid, with interest and any penalties."}}]}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+</head>
+<body><div id="ppg-home-strip" style="background:#0b211b;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#0b211b;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&amp;cid=ll-strip-large-cigar-sale-price-rules" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<div class="dark-opening"><header class="header wrap"><a class="brand" href="./" aria-label="LeafLedger home"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a></header></div>
+<main class="g" id="main">
+  <p class="eyebrow">LEAFLEDGER · FREE TOOL</p>
+  <h1>Large cigar sale price rules for the federal excise tax.</h1>
+  <p class="lede">The federal tax on a large cigar is a percentage of its sale price, up to a cap. This page explains which price counts, what comes out of it, when TTB can set a different price, and which records to keep. The calculator runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+  <nav class="toc" aria-label="On this page"><a href="#calc">Calculator</a><a href="#rules">The rules used</a><a href="#price">Which price counts</a><a href="#excl">Included and excluded</a><a href="#constructive">Constructive sale price</a><a href="#cap">Cap threshold</a><a href="#records">Price records</a><a href="#example">Worked example</a><a href="#faq">Questions</a></nav>
+
+  <div class="tool" id="calc">
+    <div class="grid">
+<div><label for="mode">Price is entered</label><select id="mode">
+<option value="cigar">Per cigar</option>
+<option value="box">Per box (divided by cigars in the box)</option>
+</select><small>Use the price you charge in your own sale, not the price you paid for the cigars.</small></div>
+<div><label for="price" id="priceLbl">Sale price per cigar ($)</label><input id="price" inputmode="decimal" autocomplete="off"><small>Up to six decimals.</small></div>
+<div id="boxA" hidden><label for="per">Cigars in the box</label><input id="per" inputmode="numeric" autocomplete="off"><small>Each type of packaging is taxed on its own bona fide price (27 CFR 40.22(b)(3)).</small></div>
+<div><label for="qty">Number of large cigars</label><input id="qty" inputmode="numeric" autocomplete="off"><small>Cigars removed (or released from customs custody) at this price.</small></div>
+    </div>
+    <fieldset style="margin-top:14px"><legend id="exLeg">Optional amounts to take out of that price, per cigar ($)</legend>
+    <div class="grid">
+<div><label for="x_fet">Federal tobacco excise tax included in the price</label><input id="x_fet" inputmode="decimal" autocomplete="off"><small>26 U.S.C. 5702(l)(2)(A).</small></div>
+<div><label for="x_st">State, local or DC retail sales tax, stated separately</label><input id="x_st" inputmode="decimal" autocomplete="off"><small>Only if stated as a separate charge. 26 U.S.C. 5702(l)(2)(B).</small></div>
+<div><label for="x_del">Delivery, transportation and insurance to the buyer</label><input id="x_del" inputmode="decimal" autocomplete="off"><small>Actual charges after shipment to the customer begins under a bona fide sale. From TTB Industry Circular 91-3, not the regulation text; see below.</small></div>
+    </div></fieldset>
+    <button type="button" id="run">Calculate tax</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note caution">This is an estimate and an arithmetic aid, not legal or tax advice. The rules are from <a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(a)(2)</a>, <a href="https://www.law.cornell.edu/uscode/text/26/5702" rel="noopener">26 U.S.C. 5702(l)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.22" rel="noopener">27 CFR 40.22</a> and <a href="https://www.ecfr.gov/current/title-27/section-41.39" rel="noopener">41.39</a>; confirm them there and with TTB before you file. You remain responsible for the price you report and the tax you pay.</div>
+
+  <h2 id="rules">The rules used</h2>
+  <div class="scroll"><table><tbody>
+<tr><th>Rule</th><th>What it says</th><th>Source</th></tr>
+<tr><td>Tax rate</td><td>On cigars weighing more than 3 pounds per thousand: 52.75% of the price for which sold, but not more than 40.26 cents per cigar.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(a)(2)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.21" rel="noopener">27 CFR 40.21</a></td></tr>
+<tr><td>Cap threshold</td><td>The percentage applies at a sale price of $763.222 per thousand or less; above that, the flat $0.4026 per cigar applies.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.21" rel="noopener">27 CFR 40.21</a></td></tr>
+<tr><td>Whose price</td><td>The price for which the large cigars are sold by the manufacturer (part 40) or by the importer or U.S. manufacturer (part 41). Goods or services exchanged for cigars may be part of the price.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.22" rel="noopener">27 CFR 40.22(a)</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.39" rel="noopener">41.39</a></td></tr>
+<tr><td>Included</td><td>Any charge incident to placing the article in condition ready for use.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5702" rel="noopener">26 U.S.C. 5702(l)(1)</a></td></tr>
+<tr><td>Excluded</td><td>The federal tobacco excise tax (chapter 52 or section 7652), and any state, local or DC retail sales tax if stated as a separate charge.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5702" rel="noopener">26 U.S.C. 5702(l)(2)</a></td></tr>
+<tr><td>Constructive sale price</td><td>Rules similar to 26 U.S.C. 4216(b) apply to cigars sold at retail, on consignment, or not at arm's length below fair market price. TTB determines the price when there is a question.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5702" rel="noopener">26 U.S.C. 5702(l)(3)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.22" rel="noopener">27 CFR 40.22(b)(1)</a></td></tr>
+<tr><td>Price records</td><td>Manufacturers keep a continuing record of the sale price of each brand and size. Importers keep a basic price record, price announcements and entry copies.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.187" rel="noopener">27 CFR 40.187</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.181" rel="noopener">41.181</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.182" rel="noopener">41.182</a></td></tr>
+  </tbody></table></div>
+
+  <h2 id="price">Which price counts</h2>
+  <ul>
+    <li><b>Your sale, not your purchase.</b> The tax is figured on the price for which the large cigars are sold by the manufacturer or importer (<a href="https://www.ecfr.gov/current/title-27/section-40.22" rel="noopener">27 CFR 40.22(a)</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.39" rel="noopener">41.39</a>). TTB's <a href="https://www.ttb.gov/public-information/industry-circulars/archives/2011/11-03" rel="noopener">Industry Circular 2011-3</a> says this is generally the price at which you sell the packaged cigars in an arm's length transaction to an unrelated party, typically a wholesaler or distributor.</li>
+    <li><b>Importers: not the foreign invoice.</b> The same circular says the price an importer paid the foreign manufacturer is not the sale price. The pertinent sale is the importer's own sale.</li>
+    <li><b>Released before a sale.</b> If imported cigars are released from customs custody before they are sold, Industry Circular 2011-3 says the tax is figured on the importer's standard list price before discounts or other adjustments, then adjusted once the actual sale price is known, by paying more tax with interest or claiming a refund or credit with interest.</li>
+    <li><b>Goods or services count.</b> Besides money, goods or services exchanged for the cigars may be part of the sale price (27 CFR 40.22(a)).</li>
+    <li><b>Different packaging, different price.</b> If boxes of 25 and boxes of 50 have different bona fide prices, each is taxed on its own price (<a href="https://www.ecfr.gov/current/title-27/section-40.22" rel="noopener">40.22(b)(3)</a>).</li>
+    <li><b>Seconds.</b> Cigars with physical imperfections, clearly labeled to the consumer as "imperfects," "seconds," "throw-outs" or a similar term, and with their own sale price, are taxed on that separate price (40.22(b)(4)).</li>
+    <li><b>Combination packages.</b> A package of different sizes with its own price is taxed on that combination price; with no combination price, each cigar is taxed on its individual price (40.22(b)(5)).</li>
+    <li><b>Removals for another person.</b> If you remove a brand and size only for others who set the sale price, the tax is based on their price, even though you did not set it (40.22(b)(6)).</li>
+    <li><b>Not for sale.</b> Large cigars removed but not intended for sale are taxed at the same rate as similar cigars removed for sale (<a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(a)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.21" rel="noopener">27 CFR 40.21(c)</a>).</li>
+  </ul>
+
+  <h2 id="excl">What is included and excluded</h2>
+  <p><a href="https://www.law.cornell.edu/uscode/text/26/5702" rel="noopener">26 U.S.C. 5702(l)</a> sets three rules for the price used under 5701(a)(2):</p>
+  <ol>
+    <li><b>Included:</b> any charge incident to placing the article in condition ready for use.</li>
+    <li><b>Excluded:</b> (A) the federal tobacco excise tax under chapter 52 or section 7652, and (B) if stated as a separate charge, any retail sales tax imposed by a state, a political subdivision or the District of Columbia, whether the vendor or the buyer is liable for it.</li>
+    <li><b>Constructive price:</b> rules similar to 26 U.S.C. 4216(b) apply (next section).</li>
+  </ol>
+  <p>The current regulations (<a href="https://www.ecfr.gov/current/title-27/section-40.22" rel="noopener">27 CFR 40.22</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.39" rel="noopener">41.39</a>) do not list other inclusions or exclusions. TTB's <a href="https://www.ttb.gov/public-information/industry-circulars/archives/2011/11-03" rel="noopener">Industry Circular 2011-3</a> points to the older <a href="https://www.ttb.gov/public-information/industry-circulars/archives/1991/91-03" rel="noopener">Industry Circular 91-3</a> for a summary of inclusions and exclusions. That 1991 circular says:</p>
+  <ul>
+    <li>Charges the seller requires as a condition of the sale are included, even if paid to someone else or billed separately.</li>
+    <li>Charges for coverings and containers used to pack cigars for shipment are included, whether or not billed separately.</li>
+    <li>Actual transportation, delivery, insurance and similar charges incurred after shipment to a customer begins, under a bona fide sale, are excluded. Moving cigars from your factory or port of entry to your own warehouse is not, and cannot be excluded.</li>
+    <li>When a cigar and a nontaxable article are sold as a unit, the tax attaches to the part of the price properly allocable to the cigar.</li>
+    <li>Discounts affect the price on which the tax is based.</li>
+  </ul>
+  <div class="note">Industry Circular 91-3 was written for the rules in effect in 1991 and is in TTB's archive, and some of its statements no longer match current law. For example, it says free cigars are not taxed, while 26 U.S.C. 5701(a) now taxes cigars removed but not intended for sale at the rate for similar cigars. Confirm any exclusion beyond the two in 5702(l)(2) with TTB before relying on it.</div>
+
+  <h2 id="constructive">Constructive sale price</h2>
+  <p>If there is any question about the sale price, the appropriate TTB officer determines it, applying rules similar to the constructive sale price rules in <a href="https://www.law.cornell.edu/uscode/text/26/4216" rel="noopener">26 U.S.C. 4216(b)</a> and 26 CFR 48.4216(b)-1 through 48.4216(b)-4 (<a href="https://www.ecfr.gov/current/title-27/section-40.22" rel="noopener">27 CFR 40.22(b)(1)</a>). These rules apply to cigars:</p>
+  <ul>
+    <li>sold by the manufacturer or importer at retail,</li>
+    <li>sold on consignment, or</li>
+    <li>sold, otherwise than at arm's length, at less than the fair market price.</li>
+  </ul>
+  <p>Sales between affiliated corporations may be analyzed under these rules. TTB can act on its own or on a manufacturer's written request. In general terms, 4216(b) uses the price at which such articles are sold in the ordinary course of trade by manufacturers, and for retail sales the lower of the actual price or the highest price to wholesale distributors; it also has special rules for some sales to affiliated distributors. How these apply to a given business is fact-specific, and <a href="https://www.ttb.gov/public-information/industry-circulars/archives/2011/11-03" rel="noopener">Industry Circular 2011-3</a> encourages manufacturers and importers in these situations to contact TTB. This calculator does not work out a constructive price.</p>
+  <h3>When the price changes</h3>
+  <p>A discount, a price increase or a TTB determination requires a conforming change to the tax (<a href="https://www.ecfr.gov/current/title-27/section-40.22" rel="noopener">40.22(b)(2)</a>). A change within the same return period can go on the same return. A retroactive change goes on the return for the period in which it was determined, as the difference between the tax paid and the tax that should have been paid, plus interest from the original payment and any penalties. The tax is reported on the <a href="ttb-5000-24-tobacco-excise-tax-return.html">TTB F 5000.24 excise tax return</a>.</p>
+
+  <h2 id="cap">The cap threshold</h2>
+  <p>The tax per cigar is the lower of 52.75% of the sale price and $0.4026. The two are equal at a price of 0.4026 ÷ 0.5275 = <b>$0.763222…</b> per cigar, or $763.222 per thousand, which is the figure in <a href="https://www.ecfr.gov/current/title-27/section-40.21" rel="noopener">27 CFR 40.21</a>. At or below it the percentage applies; above it every cigar pays $0.4026, however high the price. Below are the same break points per box, from 0.4026 ÷ 0.5275 × cigars in the box:</p>
+  <div class="scroll"><table><tbody>
+<tr><th>Cigars per box</th><th>Box price where the cap starts</th><th>Most tax per box</th></tr>
+<tr><td>5</td><td>$3.816114</td><td>$2.013</td></tr>
+<tr><td>10</td><td>$7.632227</td><td>$4.026</td></tr>
+<tr><td>20</td><td>$15.264455</td><td>$8.052</td></tr>
+<tr><td>24</td><td>$18.317346</td><td>$9.6624</td></tr>
+<tr><td>25</td><td>$19.080569</td><td>$10.065</td></tr>
+<tr><td>50</td><td>$38.161137</td><td>$20.13</td></tr>
+  </tbody></table></div>
+  <p>Near the threshold the price you report matters to the cent. A box of 25 sold at $19.08 is $0.7632 per cigar, under the cap, so the tax is $0.402588 per cigar. At $19.09 it is $0.7636 per cigar, over the cap, so the tax is $0.4026.</p>
+
+  <h2 id="records">Large cigar price records</h2>
+  <ul>
+    <li><b>Manufacturers.</b> <a href="https://www.ecfr.gov/current/title-27/section-40.187" rel="noopener">27 CFR 40.187</a>: every manufacturer that removes large cigars keeps the records needed to establish and verify the sale price under 40.22. The record is a continuing one for each brand and size, so the sale price the tax is based on can be readily found.</li>
+    <li><b>Importers: basic record.</b> <a href="https://www.ecfr.gov/current/title-27/section-41.181" rel="noopener">27 CFR 41.181(a)</a>: a record of each sale price that applies to large cigars removed. By the tenth business day of January, record the price in effect on January 1 for each brand and size. Note any price change within ten business days. Add new cigars and their effective date within ten business days of the first removal. Keep it by brand and size, and by packaging if pertinent.</li>
+    <li><b>Importers: announcements and entries.</b> Keep a copy of each internal or trade announcement setting or changing large cigar prices, annotated with the issue date if it is not shown (41.181(b)), and a copy of each customs entry or withdrawal form on which the tax was declared (41.181(c)).</li>
+    <li><b>Importers: alternative record.</b> With few transactions or few brands and sizes, the entry and withdrawal forms can serve as the record if they show brand, size, quantity and sale price, unless TTB notifies you in writing that they are inadequate (41.181(d)).</li>
+    <li><b>Where to keep them.</b> At the importer's usual place of business unless TTB authorizes otherwise in writing, available for inspection on request (<a href="https://www.ecfr.gov/current/title-27/section-41.182" rel="noopener">27 CFR 41.182</a>).</li>
+  </ul>
+  <p>For retention periods and the other records TTB expects, see the <a href="tobacco-recordkeeping-requirements.html">tobacco recordkeeping requirements</a> checklist.</p>
+
+  <h2 id="example">Worked example</h2>
+  <p>A manufacturer sells a large cigar to an unrelated distributor in boxes of 25 for $15.00 a box, at arm's length, and removes 1,000 of these cigars in a month. The invoice has no federal excise tax or retail sales tax built in.</p>
+  <ol>
+    <li>Sale price per cigar: $15.00 ÷ 25 = $0.60.</li>
+    <li>52.75% × $0.60 = $0.3165, which is not more than $0.4026, so the cap does not apply.</li>
+    <li>Tax: 1,000 × $0.3165 = <b>$316.50</b>.</li>
+  </ol>
+  <p>The same cigar in a different line sold at $12.00 each: 52.75% × $12.00 = $6.33, which is more than $0.4026, so the tax is $0.4026 per cigar and 1,000 cigars owe <b>$402.60</b>.</p>
+  <p>For small cigars, pipe tobacco and roll-your-own as well, use the <a href="federal-cigar-tax-calculator.html">federal cigar tax calculator</a>.</p>
+
+  <h2>What this doesn't cover</h2>
+  <ul>
+    <li>Working out a constructive sale price under 26 U.S.C. 4216(b), sales between affiliated companies, or consignment sales.</li>
+    <li>Interest and penalties on price adjustments, refunds and credits, and tax on cigars from Puerto Rico.</li>
+    <li>Whether a cigar is large (more than 3 pounds per thousand) or small. Small cigars are taxed per thousand, not on price.</li>
+    <li>State tobacco taxes, which have their own price rules.</li>
+    <li>Legal or tax advice.</li>
+  </ul>
+
+  <h2 id="faq">Questions</h2>
+  <h3>What is the sale price for the federal large cigar tax?</h3><p>Under 26 U.S.C. 5701(a)(2) and 27 CFR 40.22 and 41.39, it is the price for which the large cigars are sold by the manufacturer or importer. Goods or services exchanged for the cigars may count as part of the price. TTB Industry Circular 2011-3 says this is generally the price at which the manufacturer or importer sells the packaged cigars in an arm's length transaction to an unrelated party, typically a wholesaler or distributor.</p>
+  <h3>At what sale price does the 40.26-cent cap start?</h3><p>The tax is 52.75 percent of the sale price but not more than 40.26 cents per cigar. 0.4026 divided by 0.5275 is about $0.7632 per cigar. 27 CFR 40.21 states it as $763.222 per thousand: at or below that, the percentage applies; above it, the tax is $0.4026 per cigar.</p>
+  <h3>Is the price an importer paid the foreign maker the sale price?</h3><p>No. TTB Industry Circular 2011-3 says the price the importer paid the foreign manufacturer is not the sale price. The pertinent sale is the importer's own arm's length sale to an unrelated party. If the cigars are released from customs custody before a sale, the tax is figured on the importer's standard list price before discounts, then adjusted once the actual sale price is known.</p>
+  <h3>What is left out of the sale price?</h3><p>26 U.S.C. 5702(l) excludes the federal tobacco excise tax itself and, if stated as a separate charge, any state, local or District of Columbia retail sales tax. It includes any charge incident to placing the cigars in condition ready for use. TTB Industry Circular 91-3, which Industry Circular 2011-3 still points to, also excludes actual delivery, transportation and insurance charges incurred after shipment to a customer begins under a bona fide sale.</p>
+  <h3>What happens if the price changes after the tax is paid?</h3><p>27 CFR 40.22(b)(2) says the manufacturer must make conforming changes to the tax. If the change falls in the same return period, it can go on the same return. If it is retroactive, the adjustment goes on the return for the period in which the price change was determined, figured as the difference between the tax paid and the tax that should have been paid, with interest and any penalties.</p>
+
+  <div class="cta">
+    <p class="eyebrow">KEEP THE PRICE RECORD WITH THE NUMBERS</p>
+    <h2>LeafLedger keeps the monthly production and removal numbers your tax starts from.</h2>
+    <p>It prepares TTB 5210.5, TTB 5220.6 and FDA 3852 drafts from your own records for you to review, on your own Windows computer. $199.00/month, 30-day no-card trial.</p>
+    <a class="btn" href="https://license.getleafledger.com/trial">Start free trial ↗</a>
+  </div>
+<aside class="ms-store-cta" style="margin:40px 0 8px;padding:20px 22px;border:1px solid rgba(127,127,127,.35);border-radius:10px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-large-cigar-sale-price-rules" rel="noopener"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get LeafLedger from the Microsoft Store"></a><p style="margin:0;flex:1 1 260px">LeafLedger is in the Microsoft Store. Microsoft checks and signs Store apps, so Windows installs it without an unknown-publisher warning.</p></aside></main>
+<script>
+(function(){
+// Exact arithmetic with BigInt rationals. Money in micro-dollars (1e-6).
+var M=1000000n, PCT_N=5275n, PCT_D=10000n, CAP_N=4026n, CAP_D=10000n;
+function micro(s){s=String(s==null?'':s).replace(/[$,\s]/g,'');if(s===''||s==='.')return null;if(!/^\d*\.?\d*$/.test(s))return null;var p=s.split('.'),f=p[1]||'';if(f.length>6)return null;return BigInt(p[0]||'0')*M+BigInt((f+'000000').slice(0,6))}
+function whole(s){s=String(s==null?'':s).replace(/[,\s]/g,'');if(!/^\d+$/.test(s))return null;var v=BigInt(s);return v>0n?v:null}
+function grp(i){return i.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+// n/d dollars rounded half-up to p decimals, trailing zeros trimmed to at least minp
+function dec(n,d,p,minp){var sc=10n**BigInt(p),q=(n*sc*2n+d)/(2n*d),i=q/sc,f=(q%sc).toString().padStart(p,'0');if(minp==null)minp=2;while(f.length>minp&&f.charAt(f.length-1)==='0')f=f.slice(0,-1);return '$'+grp(i)+(f?'.'+f:'')}
+// unitPrice and exclusions in micro-dollars per unit; per = cigars per unit (1 for per-cigar); qty cigars
+function calc(unitPrice,excl,per,qty){
+  var net=unitPrice-excl;if(net<=0n)return null;
+  // price per cigar = net/(M*per). Percentage tax per cigar = net*5275/(M*per*10000)
+  var pN=net*PCT_N, pD=M*per*PCT_D;
+  var capped=pN*CAP_D>CAP_N*pD; // percentage tax > 0.4026
+  var tN=capped?CAP_N:pN, tD=capped?CAP_D:pD;
+  return {netN:net,netD:M*per,taxN:tN,taxD:tD,capped:capped,totN:tN*qty,totD:tD};
+}
+var THRESH='$0.763222…'; // 0.4026/0.5275 = 0.76322274..., shown truncated
+if(typeof module!=='undefined'){module.exports={micro:micro,whole:whole,dec:dec,calc:calc,THRESH:THRESH};return}
+var $=function(id){return document.getElementById(id)};
+function sync(){var b=$('mode').value==='box';$('boxA').hidden=!b;$('priceLbl').textContent=b?'Sale price per box ($)':'Sale price per cigar ($)';$('exLeg').textContent='Optional amounts to take out of that price, per '+(b?'box':'cigar')+' ($)';$('out').innerHTML=''}
+$('mode').addEventListener('change',sync);sync();
+$('run').addEventListener('click',function(){
+  var out=$('out'),box=$('mode').value==='box';
+  var pr=micro($('price').value);if(pr===null||pr===0n){out.innerHTML='<p class="bad">Enter the sale price in dollars, with up to six decimals.</p>';return}
+  var per=1n;if(box){per=whole($('per').value);if(per===null){out.innerHTML='<p class="bad">Enter how many cigars are in the box, as a whole number.</p>';return}}
+  var qty=whole($('qty').value);if(qty===null){out.innerHTML='<p class="bad">Enter the number of large cigars as a whole number.</p>';return}
+  var ex=0n,parts=[],ids=[['x_fet','Federal excise tax included'],['x_st','Separately stated retail sales tax'],['x_del','Delivery to the buyer (IC 91-3)']];
+  for(var i=0;i<ids.length;i++){var s=String($(ids[i][0]).value||'').trim();if(s==='')continue;var v=micro(s);if(v===null){out.innerHTML='<p class="bad">'+ids[i][1]+': enter dollars with up to six decimals, or leave it blank.</p>';return}if(v>0n){ex+=v;parts.push(ids[i][1]+' '+dec(v,M,6))}}
+  var r=calc(pr,ex,per,qty);
+  if(!r){out.innerHTML='<p class="bad">The amounts taken out are as large as the price. Check the figures.</p>';return}
+  var u=box?'box':'cigar',h='<div class="scroll"><table><tbody><tr><th>Step</th><th>Figure</th></tr>';
+  h+='<tr><td>Price entered</td><td>'+dec(pr,M,6)+' per '+u+(box?' of '+grp(per)+' cigars':'')+'</td></tr>';
+  if(parts.length)h+='<tr><td>Taken out</td><td>'+parts.join('; ')+' = '+dec(ex,M,6)+'</td></tr>';
+  h+='<tr><td>Sale price per cigar</td><td>'+dec(r.netN,r.netD,6)+(box?' ('+dec(pr-ex,M,6)+' ÷ '+grp(per)+')':'')+'</td></tr>';
+  h+='<tr><td>52.75% of that price</td><td>'+dec(r.netN*PCT_N,r.netD*PCT_D,8)+'</td></tr>';
+  h+='<tr><td>40.26-cent cap</td><td class="'+(r.capped?'warn':'ok')+'">'+(r.capped?'Applies: the price is above '+THRESH+' per cigar, so the tax is $0.4026 per cigar':'Does not apply: the price is not above '+THRESH+' per cigar')+'</td></tr>';
+  h+='<tr><td>Tax per cigar</td><td><b>'+dec(r.taxN,r.taxD,8)+'</b></td></tr>';
+  h+='<tr><td>Cigars</td><td>'+grp(qty)+'</td></tr>';
+  h+='<tr><td>Total tax</td><td><b>'+dec(r.totN,r.totD,2)+'</b> rounded to the cent (exact: '+dec(r.totN,r.totD,8)+')</td></tr>';
+  out.innerHTML=h+'</tbody></table></div><p><small>An estimate, not legal or tax advice. Confirm the sale price and how your return rounds with TTB before you file.</small></p>';
+  try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}
+});
+})();
+</script>
+<footer class="wrap footer" style="flex-wrap:wrap"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a><nav style="display:flex;flex-wrap:wrap;gap:14px"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="mailto:support@getleafledger.com">Contact</a></nav></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#1d3b2a;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>Draft your monthly TTB and FDA tobacco reports from your own records.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#1d3b2a;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-tool-bar" style="color:#fff">or get LeafLedger from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>

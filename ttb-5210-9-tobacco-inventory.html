@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112c25">
+<link rel="icon" href="/icon-512.png" type="image/png">
+<link rel="stylesheet" href="./styles.css">
+<title>TTB F 5210.9 Tobacco Inventory: Rules and Shortage Calculator | LeafLedger</title>
+<meta name="description" content="When a tobacco manufacturer must take a TTB F 5210.9 inventory under 27 CFR 40.201, what it shows, how it ties to TTB 5210.5, and a free calculator for overages and shortages with the tax that may be due under 40.255.">
+<link rel="canonical" href="https://getleafledger.com/ttb-5210-9-tobacco-inventory.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LeafLedger"><meta property="og:title" content="TTB F 5210.9 Tobacco Inventory: Rules and Shortage Calculator | LeafLedger"><meta property="og:description" content="When a tobacco manufacturer must take a TTB F 5210.9 inventory under 27 CFR 40.201, what it shows, how it ties to TTB 5210.5, and a free calculator for overages and shortages with the tax that may be due under 40.255."><meta property="og:url" content="https://getleafledger.com/ttb-5210-9-tobacco-inventory.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g .toc{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;margin:10px 0 0;letter-spacing:.02em}.g .toc a{text-decoration:none;opacity:.8}.g .toc a:hover{opacity:1;text-decoration:underline}
+  .g .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 6px}
+  .g .cards div{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:14px 16px;background:rgba(255,255,255,.55)}
+  .g .cards .k{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.g .cards .v{margin-top:6px;font-size:15px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .check{list-style:none;padding:0;max-width:720px}.g .check li{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,.18)}.g .check li::before{content:"";width:15px;height:15px;border:1.5px solid currentColor;border-radius:3px;margin-top:5px;opacity:.7}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .caution{background:rgba(160,40,40,.07);border-left-color:#7a2626}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta,.g .toc{display:none}.g{padding:0}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:14px;min-height:150px}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<style>
+  .tool table.inv{background:transparent;font-size:14px;min-width:760px}
+  .tool table.inv td,.tool table.inv th{padding:6px 5px}
+  .tool table.inv input{min-width:84px;padding:7px 8px}
+  .tool table.inv td:first-child{font-weight:600;white-space:nowrap}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "TTB F 5210.9 inventory overage and shortage calculator", "url": "https://getleafledger.com/ttb-5210-9-tobacco-inventory.html", "description": "When a tobacco manufacturer must take a TTB F 5210.9 inventory under 27 CFR 40.201, what it shows, how it ties to TTB 5210.5, and a free calculator for overages and shortages with the tax that may be due under 40.255.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "When does a tobacco manufacturer have to file TTB F 5210.9?", "acceptedAnswer": {"@type": "Answer", "text": "Under 27 CFR 40.201, a manufacturer of tobacco products makes an inventory on Form 5210.9 when it commences business (the effective date of the permit), when ownership is transferred, when the factory changes location, when it concludes business, and at any other time an appropriate TTB officer requires. 27 CFR 40.523 sets the same times for a manufacturer of processed tobacco."}}, {"@type": "Question", "name": "Does a monthly physical count have to be filed on TTB F 5210.9?", "acceptedAnswer": {"@type": "Answer", "text": "27 CFR 40.201 lists the times a Form 5210.9 inventory is required, and a routine monthly count is not one of them unless TTB requires it. But 27 CFR 40.255 says that whenever a physical inventory of packaged tobacco products in bond shows a shortage or overage, whether taken as part of normal operations or because TTB required it, the difference must be entered in the records and reported."}}, {"@type": "Question", "name": "Is tax due on an inventory shortage?", "acceptedAnswer": {"@type": "Answer", "text": "For packaged tobacco products in bond, 27 CFR 40.255 says that unless the manufacturer establishes that the shortage was not caused by a removal subject to tax, it must determine the tax, make an adjustment on its next semimonthly tax return (TTB F 5000.24) and pay it. If it can show beforehand that the shortage was not a taxable removal, it attaches an explanation to the monthly report and may claim remission on TTB F 5620.8 under 40.287."}}, {"@type": "Question", "name": "Can an overage offset a shortage?", "acceptedAnswer": {"@type": "Answer", "text": "Not across inventories. 27 CFR 40.255 says shortages or overages in inventories made at different times may not be used to offset each other, and must be recorded and reported separately. Differences are figured by kind, such as small cigars, large cigars, pipe tobacco or roll-your-own tobacco."}}, {"@type": "Question", "name": "Where do inventory differences go on TTB F 5210.5?", "acceptedAnswer": {"@type": "Answer", "text": "On TTB F 5210.5, an overage disclosed by inventory goes on line 11 and a shortage disclosed by inventory goes on line 17, in the column for the product kind. 27 CFR 40.202 requires the monthly report to show both, along with the quantity on hand in bond at the beginning and end of the month."}}]}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+</head>
+<body><div id="ppg-home-strip" style="background:#0b211b;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#0b211b;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&amp;cid=ll-strip-ttb-5210-9-tobacco-inventory" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<div class="dark-opening"><header class="header wrap"><a class="brand" href="./" aria-label="LeafLedger home"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a></header></div>
+<main class="g" id="main">
+  <p class="eyebrow">LEAFLEDGER · FREE TOOL</p>
+  <h1>TTB F 5210.9: the tobacco inventory, and what to do with a shortage.</h1>
+  <p class="lede">When a manufacturer of tobacco products or processed tobacco has to take a Form 5210.9 inventory, what the form shows, how it ties to the TTB F 5210.5 monthly report, and how an overage or shortage is treated. The calculator compares your book balance with your physical count by product kind and estimates the tax on a shortage. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+  <nav class="toc" aria-label="On this page"><a href="#calc">Calculator</a><a href="#when">When it is required</a><a href="#shows">What it shows</a><a href="#tie">Tie to TTB 5210.5</a><a href="#diff">Shortages and overages</a><a href="#example">Worked example</a><a href="#faq">Questions</a></nav>
+
+  <h2 id="calc">Overage and shortage calculator</h2>
+  <p>Fill in one row for each product kind you counted. Book balance = on hand in bond at the start + manufactured + received − removed − other dispositions. Counts of cigars are whole numbers; pounds can have two decimals, as the <a href="https://www.ttb.gov/system/files/images/pdfs/forms/f52109.pdf" rel="noopener">TTB F 5210.9 instructions</a> ask. Leave rows you did not count blank.</p>
+  <div class="tool">
+    <div class="scroll"><table class="inv"><tbody>
+<tr><th>Kind</th><th>On hand at start</th><th>Manufactured</th><th>Received in bond or returned to bond</th><th>Removed (taxable and in bond)</th><th>Other dispositions</th><th>Physical count</th></tr>
+<tr><td>Small cigars (number)</td><td><input id="sc_open" inputmode="numeric" autocomplete="off" aria-label="Small cigars on hand at start"></td><td><input id="sc_made" inputmode="numeric" autocomplete="off" aria-label="Small cigars manufactured"></td><td><input id="sc_recv" inputmode="numeric" autocomplete="off" aria-label="Small cigars received"></td><td><input id="sc_rem" inputmode="numeric" autocomplete="off" aria-label="Small cigars removed"></td><td><input id="sc_oth" inputmode="numeric" autocomplete="off" aria-label="Small cigars other dispositions"></td><td><input id="sc_count" inputmode="numeric" autocomplete="off" aria-label="Small cigars physical count"></td></tr>
+<tr><td>Large cigars (number)</td><td><input id="lc_open" inputmode="numeric" autocomplete="off" aria-label="Large cigars on hand at start"></td><td><input id="lc_made" inputmode="numeric" autocomplete="off" aria-label="Large cigars manufactured"></td><td><input id="lc_recv" inputmode="numeric" autocomplete="off" aria-label="Large cigars received"></td><td><input id="lc_rem" inputmode="numeric" autocomplete="off" aria-label="Large cigars removed"></td><td><input id="lc_oth" inputmode="numeric" autocomplete="off" aria-label="Large cigars other dispositions"></td><td><input id="lc_count" inputmode="numeric" autocomplete="off" aria-label="Large cigars physical count"></td></tr>
+<tr><td>Chewing tobacco (lb)</td><td><input id="ch_open" inputmode="decimal" autocomplete="off" aria-label="Chewing tobacco on hand at start"></td><td><input id="ch_made" inputmode="decimal" autocomplete="off" aria-label="Chewing tobacco manufactured"></td><td><input id="ch_recv" inputmode="decimal" autocomplete="off" aria-label="Chewing tobacco received"></td><td><input id="ch_rem" inputmode="decimal" autocomplete="off" aria-label="Chewing tobacco removed"></td><td><input id="ch_oth" inputmode="decimal" autocomplete="off" aria-label="Chewing tobacco other dispositions"></td><td><input id="ch_count" inputmode="decimal" autocomplete="off" aria-label="Chewing tobacco physical count"></td></tr>
+<tr><td>Snuff (lb)</td><td><input id="sn_open" inputmode="decimal" autocomplete="off" aria-label="Snuff on hand at start"></td><td><input id="sn_made" inputmode="decimal" autocomplete="off" aria-label="Snuff manufactured"></td><td><input id="sn_recv" inputmode="decimal" autocomplete="off" aria-label="Snuff received"></td><td><input id="sn_rem" inputmode="decimal" autocomplete="off" aria-label="Snuff removed"></td><td><input id="sn_oth" inputmode="decimal" autocomplete="off" aria-label="Snuff other dispositions"></td><td><input id="sn_count" inputmode="decimal" autocomplete="off" aria-label="Snuff physical count"></td></tr>
+<tr><td>Pipe tobacco (lb)</td><td><input id="pt_open" inputmode="decimal" autocomplete="off" aria-label="Pipe tobacco on hand at start"></td><td><input id="pt_made" inputmode="decimal" autocomplete="off" aria-label="Pipe tobacco manufactured"></td><td><input id="pt_recv" inputmode="decimal" autocomplete="off" aria-label="Pipe tobacco received"></td><td><input id="pt_rem" inputmode="decimal" autocomplete="off" aria-label="Pipe tobacco removed"></td><td><input id="pt_oth" inputmode="decimal" autocomplete="off" aria-label="Pipe tobacco other dispositions"></td><td><input id="pt_count" inputmode="decimal" autocomplete="off" aria-label="Pipe tobacco physical count"></td></tr>
+<tr><td>Roll-your-own (lb)</td><td><input id="ry_open" inputmode="decimal" autocomplete="off" aria-label="Roll-your-own tobacco on hand at start"></td><td><input id="ry_made" inputmode="decimal" autocomplete="off" aria-label="Roll-your-own tobacco manufactured"></td><td><input id="ry_recv" inputmode="decimal" autocomplete="off" aria-label="Roll-your-own tobacco received"></td><td><input id="ry_rem" inputmode="decimal" autocomplete="off" aria-label="Roll-your-own tobacco removed"></td><td><input id="ry_oth" inputmode="decimal" autocomplete="off" aria-label="Roll-your-own tobacco other dispositions"></td><td><input id="ry_count" inputmode="decimal" autocomplete="off" aria-label="Roll-your-own tobacco physical count"></td></tr>
+<tr><td>Processed tobacco (lb)</td><td><input id="pr_open" inputmode="decimal" autocomplete="off" aria-label="Processed tobacco on hand at start"></td><td><input id="pr_made" inputmode="decimal" autocomplete="off" aria-label="Processed tobacco manufactured"></td><td><input id="pr_recv" inputmode="decimal" autocomplete="off" aria-label="Processed tobacco received"></td><td><input id="pr_rem" inputmode="decimal" autocomplete="off" aria-label="Processed tobacco removed or used"></td><td><input id="pr_oth" inputmode="decimal" autocomplete="off" aria-label="Processed tobacco other dispositions"></td><td><input id="pr_count" inputmode="decimal" autocomplete="off" aria-label="Processed tobacco physical count"></td></tr>
+    </tbody></table></div>
+    <div class="grid" style="margin-top:14px">
+<div><label for="lc_price">Large cigars: sale price per cigar ($)</label><input id="lc_price" inputmode="decimal" autocomplete="off" placeholder="e.g. 2.40"><small>Only needed for a large cigar shortage. The manufacturer's sale price under 27 CFR 40.22, up to four decimals. If the short cigars sold at different prices, run each price separately.</small></div>
+    </div>
+    <small style="margin-top:10px">"Removed" covers removals subject to tax and removals in bond. "Other dispositions" covers employee consumption, experimental use, loss, destruction and reduction to materials. For processed tobacco, put pounds used in manufacturing under "Removed".</small>
+    <button type="button" id="run">Compare book to count</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note caution">This is an arithmetic aid, not legal or tax advice. The rules are from <a href="https://www.ecfr.gov/current/title-27/section-40.201" rel="noopener">27 CFR 40.201</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.202" rel="noopener">40.202</a> and <a href="https://www.ecfr.gov/current/title-27/section-40.255" rel="noopener">40.255</a>, the rates from <a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701</a> and <a href="https://www.ecfr.gov/current/title-27/section-40.21" rel="noopener">27 CFR 40.21</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.25" rel="noopener">40.25</a> and <a href="https://www.ecfr.gov/current/title-27/section-40.25a" rel="noopener">40.25a</a>. Confirm them there before you file. The manufacturer remains responsible for its inventory, reports and tax.</div>
+
+  <h2 id="when">When a 5210.9 inventory is required</h2>
+  <p><a href="https://www.ecfr.gov/current/title-27/section-40.201" rel="noopener">27 CFR 40.201</a> says every manufacturer of tobacco products must make true and accurate inventories on Form 5210.9 at these times:</p>
+  <div class="scroll"><table><tbody>
+<tr><th>Event</th><th>What the rules say</th><th>Source</th></tr>
+<tr><td>Commencing business</td><td>An inventory as of the effective date of the permit issued on original qualification.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.201" rel="noopener">40.201</a></td></tr>
+<tr><td>Transfer of ownership</td><td>The old owner makes a concluding inventory and concluding report and surrenders its permit. The new owner, once qualified, makes a commencing inventory and commencing report.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.102" rel="noopener">40.102</a></td></tr>
+<tr><td>Change in control of a corporation</td><td>If a new permit is not applied for on TTB F 5200.3 within 30 days, the permit ends and the manufacturer makes a concluding inventory and report.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.104" rel="noopener">40.104</a></td></tr>
+<tr><td>Fiduciary taking over</td><td>A fiduciary continuing the business qualifies and makes a commencing inventory. One that only liquidates files a statement and bond extension instead, and the form says no concluding inventory is needed until the liquidation ends.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.101" rel="noopener">40.101</a>, <a href="https://www.ttb.gov/system/files/images/pdfs/forms/f52109.pdf" rel="noopener">F 5210.9</a></td></tr>
+<tr><td>Changing the factory location</td><td>An inventory at the time of the move. A move also needs an amended permit on TTB F 5200.16 before operating at the new site.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.201" rel="noopener">40.201</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.111" rel="noopener">40.111</a></td></tr>
+<tr><td>Concluding business</td><td>Dispose of all tobacco products on hand, make a concluding inventory and concluding report, and surrender the permit with them.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.331" rel="noopener">40.331</a></td></tr>
+<tr><td>When TTB requires it</td><td>At any other time an appropriate TTB officer requires. The form calls this a special inventory.</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.201" rel="noopener">40.201</a>, <a href="https://www.ttb.gov/system/files/images/pdfs/forms/f52109.pdf" rel="noopener">F 5210.9</a></td></tr>
+  </tbody></table></div>
+  <p>A manufacturer of processed tobacco has the same list of times under <a href="https://www.ecfr.gov/current/title-27/section-40.523" rel="noopener">27 CFR 40.523</a>, plus a first inventory within 10 days of TTB's acknowledgment for a manufacturer operating under the transitional rule in 40.493.</p>
+  <h3>The date of inventory</h3>
+  <p>The <a href="https://www.ttb.gov/system/files/images/pdfs/forms/f52109.pdf" rel="noopener">form instructions</a> set the date to enter:</p>
+  <ul>
+    <li><b>Commencing:</b> the date business starts, which is the permit's effective date.</li>
+    <li><b>Concluding:</b> as of close of business on the day business ends. For a tobacco products manufacturer, that is the date the permit is surrendered, or for a transfer of ownership, the day before the successor's commencing inventory.</li>
+    <li><b>Special:</b> if taken as of the start of business on a day, use that date. If taken as of the close of business, it counts as made at the start of the next calendar day, and that next date is entered.</li>
+  </ul>
+
+  <h2 id="shows">What the inventory must show</h2>
+  <ul>
+    <li><b>Everything you account for.</b> 40.201 says the inventory includes all tobacco products and processed tobacco on hand that must be accounted for in your records.</li>
+    <li><b>By kind, in bond and tax determined.</b> TTB F 5210.9 (06/2009) has two columns, tobacco products in bond and tax determined, for small and large cigarettes and small and large cigars (by number), and chewing tobacco, snuff, pipe tobacco and roll-your-own tobacco (by pounds). Processed tobacco in the factory is a separate line, in pounds.</li>
+    <li><b>Pounds to two decimals.</b> The instructions say to report pounds and fractions of a pound rounded to two decimal places.</li>
+    <li><b>Header items.</b> Name of manufacturer, premises address, permit number, date of inventory, and the type: commencing, concluding or special.</li>
+    <li><b>Signed under penalties of perjury</b>, with the signer's title or status (individual owner, member of the firm, or corporate officer and title). A TTB officer signs the verification block only after personally examining and verifying the inventory.</li>
+    <li><b>Duplicate.</b> Prepare it in duplicate. Send the original to TTB as the form instructions direct (the National Revenue Center), and keep the duplicate. Inventories are kept for three years after the end of the calendar year in which they were made (<a href="https://www.ecfr.gov/current/title-27/section-40.185" rel="noopener">40.185</a>).</li>
+  </ul>
+  <p>TTB lists the form on its <a href="https://www.ttb.gov/regulated-commodities/tobacco/forms" rel="noopener">tobacco forms page</a> as "Inventory - Manufacturer of Tobacco Products or Processed Tobacco." The current PDF is dated 06/2009.</p>
+
+  <h2 id="tie">How the inventory ties to TTB F 5210.5</h2>
+  <p><a href="https://www.ecfr.gov/current/title-27/section-40.202" rel="noopener">27 CFR 40.202</a> requires the monthly report to show, by kind, the quantity disclosed by inventory as an overage, the quantity disclosed by inventory as a shortage, and the quantity on hand in bond at the beginning and end of the month. <a href="https://www.ecfr.gov/current/title-27/section-40.183" rel="noopener">40.183</a> requires the same overages and shortages in your daily records. On <a href="https://www.ttb.gov/system/files/images/pdfs/forms/f52105.pdf" rel="noopener">TTB F 5210.5</a> (03/2010):</p>
+  <div class="scroll"><table><tbody>
+<tr><th>5210.5 line</th><th>What goes there</th></tr>
+<tr><td>7. On hand, in bond, start of period</td><td>Last month's line 19.</td></tr>
+<tr><td>11. Overages disclosed by inventory</td><td>Physical count minus book balance, when the count is higher.</td></tr>
+<tr><td>13. Total</td><td>Lines 7 through 12.</td></tr>
+<tr><td>17. Shortages disclosed by inventory</td><td>Book balance minus physical count, when the count is lower.</td></tr>
+<tr><td>19. On hand, in bond, end of period</td><td>After the overage or shortage is entered, this equals what you counted, if the count was taken at the end of the period.</td></tr>
+<tr><td>20. Total</td><td>Lines 14 through 19. It should equal line 13.</td></tr>
+  </tbody></table></div>
+  <p>The month in which business starts or ends gets a report marked "Commencing Report" or "Concluding Report" (40.202), and the 5210.5 instructions say a discontinuing or transferring report covers the first day of the month through the day of the change. The <a href="tobacco-rollforward-check.html">tobacco roll-forward check</a> tests the line 13 and line 20 totals for one kind, and the <a href="ttb-5210-5-monthly-report.html">TTB 5210.5 monthly report guide</a> walks through every line.</p>
+
+  <h2 id="diff">How shortages and overages are treated</h2>
+  <p>The current rule is <a href="https://www.ecfr.gov/current/title-27/section-40.255" rel="noopener">27 CFR 40.255</a>. (40.253 is the rule on destruction, not inventory differences.)</p>
+  <ul>
+    <li><b>Any physical inventory counts.</b> It applies whenever a physical inventory of packaged tobacco products in bond shows a shortage or overage, whether the count was part of normal operations or required by TTB.</li>
+    <li><b>By kind.</b> The difference is figured by kind as recorded and reported: small cigars, large cigars, chewing tobacco, snuff, pipe tobacco or roll-your-own tobacco. Enter it in the 40.183 records.</li>
+    <li><b>No netting across inventories.</b> Shortages and overages found in inventories made at different times may not offset each other. Record and report each one separately.</li>
+    <li><b>Tax on a packaged shortage.</b> Unless you establish that the shortage was not caused by a removal subject to tax, determine the tax, adjust on your next semimonthly tax return (TTB F 5000.24) and pay it. The 5210.5 instructions say: pay the tax, file an explanation, or file a claim.</li>
+    <li><b>If you can explain it first.</b> If you can show before paying that the shortage was not a taxable removal, attach an explanation to the monthly report for the month it was found, and you may file a claim for remission on TTB F 5620.8 under <a href="https://www.ecfr.gov/current/title-27/section-40.287" rel="noopener">40.287</a>. TTB allows the claim to the extent it is satisfied the shortage came from operating losses, such as damage during grading, sorting or packaging, and not from theft or other improper removal.</li>
+    <li><b>If you explain it after paying.</b> The tax paid becomes an overpayment you may recover under <a href="https://www.ecfr.gov/current/title-27/section-40.286" rel="noopener">40.286</a>.</li>
+    <li><b>Overages.</b> Explain an overage you can explain in the monthly report. A refund of any overpayment may be recovered under 40.286.</li>
+    <li><b>Unpackaged products.</b> For a shortage or overage of tobacco products not yet packaged, enter it in your records and, when TTB requires, explain it in a claim for remission under 40.287. Tax is paid on any part of a shortage you cannot explain to TTB's satisfaction.</li>
+  </ul>
+  <h3>Tax rates the calculator uses</h3>
+  <div class="scroll"><table><tbody>
+<tr><th>Kind</th><th>Rate</th><th>Source</th></tr>
+<tr><td>Small cigars</td><td>$50.33 per thousand</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(a)(1)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.21" rel="noopener">40.21</a></td></tr>
+<tr><td>Large cigars</td><td>52.75% of the sale price, but not more than $0.4026 per cigar</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(a)(2)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.21" rel="noopener">40.21</a></td></tr>
+<tr><td>Chewing tobacco</td><td>$0.5033 per pound</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(e)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.25" rel="noopener">40.25</a></td></tr>
+<tr><td>Snuff</td><td>$1.51 per pound</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(e)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.25" rel="noopener">40.25</a></td></tr>
+<tr><td>Pipe tobacco</td><td>$2.8311 per pound</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(f)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.25a" rel="noopener">40.25a</a></td></tr>
+<tr><td>Roll-your-own tobacco</td><td>$24.78 per pound</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.25a" rel="noopener">40.25a</a></td></tr>
+  </tbody></table></div>
+  <p>Fractions of a pound are taxed proportionately. The large cigar cap takes over at a sale price above $763.222 per thousand (40.21). Processed tobacco is not one of the products taxed by 26 U.S.C. 5701, so the calculator shows its difference but no tax. Cigarettes are left out because LeafLedger is built for cigar and pipe tobacco makers.</p>
+
+  <h2 id="example">Worked example</h2>
+  <p>A small pipe tobacco and cigar factory counts its stock in bond at the close of business on the last day of the month.</p>
+  <div class="scroll"><table><tbody>
+<tr><th>Kind</th><th>Book balance</th><th>Count</th><th>Result</th><th>Estimated tax</th></tr>
+<tr><td>Pipe tobacco</td><td>1,250.00 + 400.50 − 520.25 − 10.00 = 1,120.25 lb</td><td>1,112.75 lb</td><td>Shortage 7.50 lb (line 17)</td><td>7.50 × $2.8311 = $21.23</td></tr>
+<tr><td>Small cigars</td><td>40,000 + 25,000 − 30,000 = 35,000</td><td>34,750</td><td>Shortage 250 (line 17)</td><td>250 × $50.33 ÷ 1,000 = $12.58</td></tr>
+<tr><td>Large cigars, sold at $2.40 each</td><td>8,000 + 2,000 − 6,500 = 3,500</td><td>3,380</td><td>Shortage 120 (line 17)</td><td>52.75% × $2.40 = $1.266, above the cap, so 120 × $0.4026 = $48.31</td></tr>
+<tr><td>Roll-your-own</td><td>200.00 − 150.00 = 50.00 lb</td><td>50.40 lb</td><td>Overage 0.40 lb (line 11)</td><td>None. Explain it in the monthly report.</td></tr>
+  </tbody></table></div>
+  <p>40.255 figures differences by kind, so the roll-your-own overage is reported in its own column and the shortages are taxed at their own rates. Unless the factory can show the shortages were not taxable removals, it adjusts its next TTB F 5000.24 by $82.12 and pays it. Line 19 of each column then equals the count.</p>
+
+  <h2>What this doesn't cover</h2>
+  <ul>
+    <li>Importers. This page follows the manufacturer rules in 27 CFR part 40. Importers report on TTB F 5220.6 under <a href="https://www.ecfr.gov/current/title-27/part-41" rel="noopener">27 CFR part 41</a>; see the <a href="ttb-5220-6-importer-report.html">TTB 5220.6 importer report guide</a>.</li>
+    <li>Export warehouse inventories (TTB F 5220.3), cigarettes, and cigarette papers and tubes.</li>
+    <li>Interest, penalties, or whether TTB will accept an explanation or claim.</li>
+    <li>Legal or tax advice.</li>
+  </ul>
+  <p>For the records behind every inventory, see <a href="tobacco-recordkeeping-requirements.html">tobacco recordkeeping requirements</a>. If you paid tax on a shortage you can later explain, see the <a href="tobacco-tax-refund-claim.html">tobacco tax refund claim guide</a>.</p>
+
+  <h2 id="faq">Questions</h2>
+  <h3>When does a tobacco manufacturer have to file TTB F 5210.9?</h3><p>Under 27 CFR 40.201, a manufacturer of tobacco products makes an inventory on Form 5210.9 when it commences business (the effective date of the permit), when ownership is transferred, when the factory changes location, when it concludes business, and at any other time an appropriate TTB officer requires. 27 CFR 40.523 sets the same times for a manufacturer of processed tobacco.</p>
+  <h3>Does a monthly physical count have to be filed on TTB F 5210.9?</h3><p>27 CFR 40.201 lists the times a Form 5210.9 inventory is required, and a routine monthly count is not one of them unless TTB requires it. But 27 CFR 40.255 says that whenever a physical inventory of packaged tobacco products in bond shows a shortage or overage, whether taken as part of normal operations or because TTB required it, the difference must be entered in the records and reported.</p>
+  <h3>Is tax due on an inventory shortage?</h3><p>For packaged tobacco products in bond, 27 CFR 40.255 says that unless the manufacturer establishes that the shortage was not caused by a removal subject to tax, it must determine the tax, make an adjustment on its next semimonthly tax return (TTB F 5000.24) and pay it. If it can show beforehand that the shortage was not a taxable removal, it attaches an explanation to the monthly report and may claim remission on TTB F 5620.8 under 40.287.</p>
+  <h3>Can an overage offset a shortage?</h3><p>Not across inventories. 27 CFR 40.255 says shortages or overages in inventories made at different times may not be used to offset each other, and must be recorded and reported separately. Differences are figured by kind, such as small cigars, large cigars, pipe tobacco or roll-your-own tobacco.</p>
+  <h3>Where do inventory differences go on TTB F 5210.5?</h3><p>On TTB F 5210.5, an overage disclosed by inventory goes on line 11 and a shortage disclosed by inventory goes on line 17, in the column for the product kind. 27 CFR 40.202 requires the monthly report to show both, along with the quantity on hand in bond at the beginning and end of the month.</p>
+
+  <div class="cta">
+    <p class="eyebrow">KEEP THE BOOK BALANCE READY</p>
+    <h2>LeafLedger keeps the monthly numbers your count is checked against.</h2>
+    <p>It prepares TTB 5210.5, TTB 5220.6 and FDA 3852 drafts from your own records for you to review, on your own Windows computer. $199.00/month, 30-day no-card trial.</p>
+    <a class="btn" href="https://license.getleafledger.com/trial">Start free trial ↗</a>
+  </div>
+<aside class="ms-store-cta" style="margin:40px 0 8px;padding:20px 22px;border:1px solid rgba(127,127,127,.35);border-radius:10px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-ttb-5210-9-tobacco-inventory" rel="noopener"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get LeafLedger from the Microsoft Store"></a><p style="margin:0;flex:1 1 260px">LeafLedger is in the Microsoft Store. Microsoft checks and signs Store apps, so Windows installs it without an unknown-publisher warning.</p></aside></main>
+<script>
+(function(){
+// Exact arithmetic with BigInt. Quantities: cigars in whole units, pounds in hundredths.
+// Tax in units of 1e-8 dollars (U), so every rate is a whole number of U per base unit.
+var KINDS=[
+  {k:'sc',name:'Small cigars',unit:'cigars',dp:0,rate:5033000n,taxed:true},   // $50.33 per 1,000 = $0.05033 per cigar
+  {k:'lc',name:'Large cigars',unit:'cigars',dp:0,large:true,taxed:true},       // 52.75% of price, max $0.4026 per cigar
+  {k:'ch',name:'Chewing tobacco',unit:'lb',dp:2,rate:503300n,taxed:true},      // $0.5033/lb = $0.005033 per 0.01 lb
+  {k:'sn',name:'Snuff',unit:'lb',dp:2,rate:1510000n,taxed:true},               // $1.51/lb
+  {k:'pt',name:'Pipe tobacco',unit:'lb',dp:2,rate:2831100n,taxed:true},        // $2.8311/lb
+  {k:'ry',name:'Roll-your-own tobacco',unit:'lb',dp:2,rate:24780000n,taxed:true}, // $24.78/lb
+  {k:'pr',name:'Processed tobacco',unit:'lb',dp:2,taxed:false}
+];
+var LCAP=40260000n; // $0.4026 in U
+// Parse a non-negative decimal with at most dp decimals into BigInt units. '' -> undefined; bad -> null.
+function qty(s,dp){s=String(s==null?'':s).replace(/[,\s]/g,'');if(s==='')return undefined;if(!/^\d*\.?\d*$/.test(s)||s==='.')return null;var p=s.split('.'),f=p[1]||'';if(f.length>dp)return null;var m=10n**BigInt(dp);return BigInt(p[0]||'0')*m+BigInt((f+'0'.repeat(dp)).slice(0,dp)||'0')}
+function grp(i){return i.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function fmtQ(v,dp){var neg=v<0n;if(neg)v=-v;var m=10n**BigInt(dp),w=v/m,r=v%m;return (neg?'−':'')+grp(w)+(dp?'.'+r.toString().padStart(dp,'0'):'')}
+function toCents(u){return (u+500000n)/1000000n} // round half up, u >= 0
+function usd(c){var d=c/100n,r=c%100n;return '$'+grp(d)+'.'+r.toString().padStart(2,'0')}
+function largeTaxPerCigar(price4){var t=price4*5275n;return t>LCAP?LCAP:t} // price in 1e-4 dollars
+// row: {open,made,recv,rem,oth,count} BigInt; returns book, diff (count - book)
+function compare(row){var book=row.open+row.made+row.recv-row.rem-row.oth;return {book:book,diff:row.count-book}}
+function shortageTaxU(kind,shortQty,price4){if(!kind.taxed||shortQty<=0n)return 0n;if(kind.large)return shortQty*largeTaxPerCigar(price4);return shortQty*kind.rate}
+if(typeof module!=='undefined'){module.exports={KINDS:KINDS,qty:qty,fmtQ:fmtQ,toCents:toCents,usd:usd,largeTaxPerCigar:largeTaxPerCigar,compare:compare,shortageTaxU:shortageTaxU};return}
+var $=function(id){return document.getElementById(id)};
+var F=['open','made','recv','rem','oth','count'];
+var C255='<a href="https://www.ecfr.gov/current/title-27/section-40.255" rel="noopener">27 CFR 40.255</a>';
+$('run').addEventListener('click',function(){
+  var out=$('out'),rows=[],totalC=0n,anyShort=false,anyOver=false,needPrice=false,price4=null;
+  for(var i=0;i<KINDS.length;i++){
+    var K=KINDS[i],r={},used=false;
+    for(var j=0;j<F.length;j++){var v=qty($(K.k+'_'+F[j]).value,K.dp);
+      if(v===null){out.innerHTML='<p class="bad">'+K.name+': enter '+(K.dp?'pounds with up to two decimals':'a whole number')+' in each box, or leave it blank.</p>';return}
+      if(v!==undefined)used=true;r[F[j]]=v}
+    if(!used)continue;
+    if(r.count===undefined){out.innerHTML='<p class="bad">'+K.name+': enter the physical count.</p>';return}
+    F.forEach(function(f){if(r[f]===undefined)r[f]=0n});
+    var c=compare(r);
+    if(c.book<0n){out.innerHTML='<p class="bad">'+K.name+': the book balance comes to '+fmtQ(c.book,K.dp)+'. Removals and other dispositions are more than what was on hand and received. Check the figures.</p>';return}
+    if(K.large&&c.diff<0n){needPrice=true}
+    rows.push({K:K,book:c.book,diff:c.diff,count:r.count});
+  }
+  if(!rows.length){out.innerHTML='<p class="bad">Fill in at least one row, including the physical count.</p>';return}
+  if(needPrice){price4=qty($('lc_price').value,4);if(price4===undefined||price4===null||price4===0n){out.innerHTML='<p class="bad">Enter the large cigar sale price per cigar in dollars, up to four decimals.</p>';return}}
+  var h='<div class="scroll"><table><tbody><tr><th>Kind</th><th>Book balance</th><th>Physical count</th><th>Result</th><th>Estimated tax on shortage</th></tr>';
+  rows.forEach(function(R){
+    var K=R.K,u=K.unit==='lb'?' lb':'',res,tax='—';
+    if(R.diff===0n)res='<span class="ok">Agrees</span>';
+    else if(R.diff>0n){anyOver=true;res='<span class="warn">Overage '+fmtQ(R.diff,K.dp)+u+'</span><br><small>5210.5 line 11</small>'}
+    else{anyShort=true;var s=-R.diff;res='<span class="bad">Shortage '+fmtQ(s,K.dp)+u+'</span><br><small>5210.5 line 17</small>';
+      if(K.taxed){var t=toCents(shortageTaxU(K,s,price4));totalC+=t;tax=usd(t);
+        if(K.large){var per=largeTaxPerCigar(price4);tax+='<br><small>'+(per===LCAP?'capped at $0.4026 per cigar':'52.75% of the sale price per cigar')+'</small>'}}
+      else tax='No federal excise tax on processed tobacco'}
+    h+='<tr><td>'+K.name+'</td><td>'+fmtQ(R.book,K.dp)+u+'</td><td>'+fmtQ(R.count,K.dp)+u+'</td><td>'+res+'</td><td>'+tax+'</td></tr>';
+  });
+  h+='</tbody></table></div>';
+  if(anyShort&&totalC>0n)h+='<p><b>Estimated tax on the shortages: '+usd(totalC)+'</b> (each kind rounded to the cent, shown before any explanation or claim).</p>';
+  var notes=[];
+  if(anyShort)notes.push('Tax may be due on a shortage. Under '+C255+', for packaged products in bond, unless you establish the shortage was not caused by a removal subject to tax, you determine the tax, adjust it on your next TTB F 5000.24 and pay it. If you can show it was not a taxable removal, attach an explanation to the monthly report and you may claim remission on TTB F 5620.8 (40.287). For products not yet packaged, record the shortage and explain it when TTB requires.');
+  if(anyOver)notes.push('Enter an overage in your records and explain it in the monthly report. Differences are figured by kind, and shortages and overages from inventories taken at different times may not offset each other ('+C255+').');
+  if(!anyShort&&!anyOver)notes.push('Book and count agree for every kind you entered.');
+  h+='<ul>'+notes.map(function(n){return '<li>'+n+'</li>'}).join('')+'</ul>';
+  out.innerHTML=h+'<p><small>An arithmetic aid, not legal or tax advice. Confirm the figures and the rules with TTB before you file.</small></p>';
+  try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}
+});
+})();
+</script>
+<footer class="wrap footer" style="flex-wrap:wrap"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a><nav style="display:flex;flex-wrap:wrap;gap:14px"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="mailto:support@getleafledger.com">Contact</a></nav></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#1d3b2a;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>Draft your monthly TTB and FDA tobacco reports from your own records.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#1d3b2a;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-tool-bar" style="color:#fff">or get LeafLedger from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>

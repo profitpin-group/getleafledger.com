@@ -160,7 +160,7 @@ $('run').addEventListener('click',function(){
   h+='<tr><td>Product and rate</td><td>'+names[t]+': '+rates[t]+' per pound ('+cites[t]+')</td></tr>';
   h+='<tr><td>Weight in pounds</td><td>'+conv+'</td></tr>';
   if(m>1n)h+='<tr><td>Months</td><td>'+lb1Str+' lb × '+m+' months = '+lbStr+' lb'+approx(r.exactLb)+'</td></tr>';
-  h+='<tr><td>Math</td><td>'+lbStr+' lb × '+rates[t]+' = '+fx(r.tax6,6,'$')+approx(r.exactTax)+'</td></tr>';
+  h+='<tr><td>Math</td><td>'+lbStr+' lb × '+rates[t]+' = '+fx(r.tax6,6,'$').replace(/(\.\d{2}\d*?)0+$/,'$1')+approx(r.exactTax)+'</td></tr>';
   h+='<tr><td>Estimated federal excise tax (to the cent)</td><td><b>'+fx(r.cents,2,'$')+'</b></td></tr>';
   out.innerHTML=h+'</tbody></table></div><p><small>An estimate, not tax advice. Confirm the rate and class with TTB before you file.</small></p>';
   try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}
