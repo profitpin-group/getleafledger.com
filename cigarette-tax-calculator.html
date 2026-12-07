@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112c25">
+<link rel="icon" href="/icon-512.png" type="image/png">
+<link rel="stylesheet" href="./styles.css">
+<title>Federal Cigarette Excise Tax Calculator: 26 U.S.C. 5701(b) and 27 CFR 40.23 | LeafLedger</title>
+<meta name="description" content="Free federal cigarette excise tax calculator for US manufacturers and importers: small cigarettes $50.33 and large cigarettes $105.69 per thousand, with the 2.75-inch rule for large cigarettes over 6.5 inches long.">
+<link rel="canonical" href="https://getleafledger.com/cigarette-tax-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LeafLedger"><meta property="og:title" content="Federal Cigarette Excise Tax Calculator: 26 U.S.C. 5701(b) and 27 CFR 40.23 | LeafLedger"><meta property="og:description" content="Free federal cigarette excise tax calculator for US manufacturers and importers: small cigarettes $50.33 and large cigarettes $105.69 per thousand, with the 2.75-inch rule for large cigarettes over 6.5 inches long."><meta property="og:url" content="https://getleafledger.com/cigarette-tax-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g .toc{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;margin:10px 0 0;letter-spacing:.02em}.g .toc a{text-decoration:none;opacity:.8}.g .toc a:hover{opacity:1;text-decoration:underline}
+  .g .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 6px}
+  .g .cards div{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:14px 16px;background:rgba(255,255,255,.55)}
+  .g .cards .k{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.g .cards .v{margin-top:6px;font-size:15px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .check{list-style:none;padding:0;max-width:720px}.g .check li{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,.18)}.g .check li::before{content:"";width:15px;height:15px;border:1.5px solid currentColor;border-radius:3px;margin-top:5px;opacity:.7}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .caution{background:rgba(160,40,40,.07);border-left-color:#7a2626}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta,.g .toc{display:none}.g{padding:0}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:14px;min-height:150px}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<style>.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool fieldset{border:0;padding:0;margin:0}.tool legend{font-size:14px;font-weight:600;margin:0 0 4px;padding:0}
+  .tool .cb{display:flex;gap:8px;align-items:center;font-weight:400;margin:4px 0}.tool .cb input{width:auto;margin:0}
+  .tool [hidden]{display:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Federal cigarette excise tax calculator", "url": "https://getleafledger.com/cigarette-tax-calculator.html", "description": "Free federal cigarette excise tax calculator for US manufacturers and importers: small cigarettes $50.33 and large cigarettes $105.69 per thousand, with the 2.75-inch rule for large cigarettes over 6.5 inches long.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the federal excise tax on cigarettes?", "acceptedAnswer": {"@type": "Answer", "text": "For removals on and after April 1, 2009, small cigarettes are taxed at $50.33 per thousand and large cigarettes at $105.69 per thousand (26 U.S.C. 5701(b), 27 CFR 40.23 and 41.32). For a pack of 20 that is about $1.01 for small cigarettes and about $2.11 for large cigarettes."}}, {"@type": "Question", "name": "What is the difference between small and large cigarettes?", "acceptedAnswer": {"@type": "Answer", "text": "Weight. Small cigarettes weigh not more than 3 pounds per thousand. Large cigarettes weigh more than 3 pounds per thousand (26 U.S.C. 5701(b)). For tax purposes small cigarettes are Class A and large cigarettes are Class B (27 CFR 40.24)."}}, {"@type": "Question", "name": "How are large cigarettes over 6.5 inches long taxed?", "acceptedAnswer": {"@type": "Answer", "text": "At the small cigarette rate, counting each 2.75 inches, or fraction of 2.75 inches, of the length of each cigarette as one cigarette. A 7-inch large cigarette counts as 3 cigarettes, so it is taxed 3 x $50.33 / 1,000 = $0.15099."}}, {"@type": "Question", "name": "Do importers pay the same rate as manufacturers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. 26 U.S.C. 5701(b) taxes cigarettes manufactured in or imported into the United States at the same rates. Importer rules are in 27 CFR part 41, and the rates are in 27 CFR 41.32. Tax on imports is generally paid to U.S. Customs and Border Protection (27 CFR 41.62)."}}, {"@type": "Question", "name": "Does this include state cigarette tax?", "acceptedAnswer": {"@type": "Answer", "text": "No. This calculator covers only the federal excise tax. State and local cigarette taxes, stamps and fees are separate."}}]}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+</head>
+<body><div id="ppg-home-strip" style="background:#0b211b;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#0b211b;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&amp;cid=ll-strip-cigarette-tax-calculator" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<div class="dark-opening"><header class="header wrap"><a class="brand" href="./" aria-label="LeafLedger home"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a></header></div>
+<main class="g" id="main">
+  <p class="eyebrow">LEAFLEDGER · FREE TOOL</p>
+  <h1>Federal cigarette excise tax calculator.</h1>
+  <p class="lede">Work out the federal excise tax on small and large cigarettes, including large cigarettes longer than 6.5 inches, which are taxed by length. For US cigarette manufacturers and importers. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+  <nav class="toc" aria-label="On this page"><a href="#calc">Calculator</a><a href="#rates">Rates</a><a href="#long">Cigarettes over 6.5 inches</a><a href="#example">Worked example</a><a href="#returns">Paying the tax</a><a href="#faq">Questions</a></nav>
+
+  <div class="cards">
+    <div><div class="k">Small cigarettes (Class A)</div><div class="v">$50.33 per 1,000<br>about $1.01 a pack of 20</div></div>
+    <div><div class="k">Large cigarettes (Class B)</div><div class="v">$105.69 per 1,000<br>about $2.11 a pack of 20</div></div>
+    <div><div class="k">Large, over 6.5 inches</div><div class="v">Small rate for each 2.75 inches or fraction of length</div></div>
+  </div>
+
+  <h2 id="calc">Calculator</h2>
+  <div class="tool">
+    <div class="grid">
+<div><label for="small">Small cigarettes (count)</label><input id="small" inputmode="numeric" autocomplete="off" placeholder="0"><small>Not more than 3 pounds per thousand. $50.33 per thousand. A carton of 10 packs of 20 is 200 cigarettes.</small></div>
+<div><label for="large">Large cigarettes, 6.5 inches or shorter (count)</label><input id="large" inputmode="numeric" autocomplete="off" placeholder="0"><small>More than 3 pounds per thousand. $105.69 per thousand.</small></div>
+<div><label for="long">Large cigarettes over 6.5 inches (count)</label><input id="long" inputmode="numeric" autocomplete="off" placeholder="0"><small>Taxed at the small rate by length. For more than one length, run each length separately.</small></div>
+<div><label for="len">Length of each long cigarette (inches)</label><input id="len" inputmode="decimal" autocomplete="off" placeholder="7.00"><small>More than 6.5, up to 3 decimals. For example 7 1/4 inches = 7.25.</small></div>
+    </div>
+    <button type="button" id="run">Calculate tax</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note caution">This is an estimate and an arithmetic aid, not legal or tax advice. It does not decide whether a product is a cigarette, which class it falls in, or whether a removal is taxable. Confirm with TTB or a qualified advisor before you file.</div>
+
+  <h2 id="rates">The rates used</h2>
+  <div class="scroll"><table><tbody>
+<tr><th>Product</th><th>Rate (removals on and after April 1, 2009)</th><th>Source</th></tr>
+<tr><td>Small cigarettes (Class A): weighing not more than 3 pounds per thousand</td><td>$50.33 per thousand</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(b)(1)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.23" rel="noopener">27 CFR 40.23</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.32" rel="noopener">27 CFR 41.32</a>, <a href="https://www.ttb.gov/taxes/tax-audit/tax-and-fee-rates" rel="noopener">TTB tax rates</a></td></tr>
+<tr><td>Large cigarettes (Class B): weighing more than 3 pounds per thousand, 6.5 inches long or less</td><td>$105.69 per thousand</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(b)(2)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.23" rel="noopener">27 CFR 40.23</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.32" rel="noopener">27 CFR 41.32</a>, <a href="https://www.ttb.gov/taxes/tax-audit/tax-and-fee-rates" rel="noopener">TTB tax rates</a></td></tr>
+<tr><td>Large cigarettes more than 6.5 inches long</td><td>The small cigarette rate, counting each 2.75 inches, or fraction of it, of the length of each as one cigarette</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(b)(2)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.23" rel="noopener">27 CFR 40.23</a></td></tr>
+<tr><td>Class names</td><td>Small cigarettes are Class A; large cigarettes are Class B</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.24" rel="noopener">27 CFR 40.24</a></td></tr>
+  </tbody></table></div>
+  <p>The same rates apply to cigarettes manufactured in or imported into the United States (<a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(b)</a>). A cigarette is any roll of tobacco wrapped in paper or another substance not containing tobacco, or a roll wrapped in a substance containing tobacco that is likely to be offered to or bought by consumers as a cigarette (<a href="https://www.law.cornell.edu/uscode/text/26/5702" rel="noopener">26 U.S.C. 5702(b)</a>).</p>
+
+  <h2 id="long">Large cigarettes over 6.5 inches</h2>
+  <p>A large cigarette longer than 6.5 inches is not taxed at $105.69 per thousand. Instead, each 2.75 inches of its length, and any part of 2.75 inches left over, counts as one small cigarette.</p>
+  <div class="scroll"><table><tbody>
+<tr><th>Length</th><th>Counts as</th><th>Tax per cigarette</th></tr>
+<tr><td>More than 6.5, up to 8.25 inches</td><td>3 cigarettes</td><td>$0.15099</td></tr>
+<tr><td>More than 8.25, up to 11 inches</td><td>4 cigarettes</td><td>$0.20132</td></tr>
+<tr><td>More than 11, up to 13.75 inches</td><td>5 cigarettes</td><td>$0.25165</td></tr>
+  </tbody></table></div>
+  <p>For comparison, a large cigarette of 6.5 inches or less is taxed $0.10569 each.</p>
+
+  <h2 id="example">Worked example</h2>
+  <p>In one period a maker removes 60,000 small cigarettes (3,000 packs of 20), 5,000 large cigarettes 6.5 inches or shorter, and 2,000 large cigarettes 7 inches long.</p>
+  <div class="scroll"><table><tbody>
+<tr><th>Product</th><th>Math</th><th>Tax</th></tr>
+<tr><td>Small cigarettes</td><td>60,000 × $50.33 / 1,000</td><td>$3,019.80</td></tr>
+<tr><td>Large cigarettes, 6.5 inches or shorter</td><td>5,000 × $105.69 / 1,000</td><td>$528.45</td></tr>
+<tr><td>Large cigarettes, 7 inches</td><td>7 ÷ 2.75 = 2.55, rounded up to 3 counts each; 2,000 × 3 = 6,000 × $50.33 / 1,000</td><td>$301.98</td></tr>
+<tr><td><b>Total</b></td><td></td><td><b>$3,850.23</b></td></tr>
+  </tbody></table></div>
+
+  <h2 id="returns">Paying the tax</h2>
+  <ul>
+    <li><b>Manufacturers:</b> tax is determined when cigarettes are removed from the factory and paid on the basis of a return (<a href="https://www.ecfr.gov/current/title-27/section-40.161" rel="noopener">27 CFR 40.161</a>). The return is TTB F 5000.24 (<a href="https://www.ecfr.gov/current/title-27/section-40.162" rel="noopener">40.162</a>), filed for semimonthly periods (<a href="https://www.ecfr.gov/current/title-27/section-40.163" rel="noopener">40.163</a>) and due by the 14th day after the period ends (<a href="https://www.ecfr.gov/current/title-27/section-40.165" rel="noopener">40.165</a>), with the September exception in <a href="https://www.ecfr.gov/current/title-27/section-40.164" rel="noopener">40.164</a>.</li>
+    <li><b>Importers:</b> importer rules are in <a href="https://www.ecfr.gov/current/title-27/part-41" rel="noopener">27 CFR part 41</a>. Tax on imported cigarettes is paid to U.S. Customs and Border Protection and collected under customs procedures (<a href="https://www.ecfr.gov/current/title-27/section-41.62" rel="noopener">27 CFR 41.62</a>).</li>
+    <li><b>Rounding:</b> the calculator shows each line and the total to the cent. Follow the form instructions for how to round on the return.</li>
+  </ul>
+
+  <h2>What this doesn&#8217;t cover</h2>
+  <ul>
+    <li>State and local cigarette taxes, tax stamps, and fees.</li>
+    <li>Cigarette papers and tubes, which have their own rates.</li>
+    <li>Whether a product is a cigarette or a cigar, exports, and tax-free removals.</li>
+    <li>Legal or tax advice. LeafLedger does not file anything with TTB or CBP.</li>
+  </ul>
+  <p>For other products, use the <a href="federal-cigar-tax-calculator.html">federal cigar tax calculator</a> or the <a href="pipe-tobacco-tax-calculator.html">pipe tobacco tax calculator</a>. More answers are in the <a href="tobacco-tax-report-questions.html">tobacco tax reporting questions</a>.</p>
+
+  <h2 id="faq">Questions</h2>
+  <h3>What is the federal excise tax on cigarettes?</h3><p>For removals on and after April 1, 2009, small cigarettes are taxed at $50.33 per thousand and large cigarettes at $105.69 per thousand (26 U.S.C. 5701(b), 27 CFR 40.23 and 41.32). For a pack of 20 that is about $1.01 for small cigarettes and about $2.11 for large cigarettes.</p>
+  <h3>What is the difference between small and large cigarettes?</h3><p>Weight. Small cigarettes weigh not more than 3 pounds per thousand. Large cigarettes weigh more than 3 pounds per thousand (26 U.S.C. 5701(b)). For tax purposes small cigarettes are Class A and large cigarettes are Class B (27 CFR 40.24).</p>
+  <h3>How are large cigarettes over 6.5 inches long taxed?</h3><p>At the small cigarette rate, counting each 2.75 inches, or fraction of 2.75 inches, of the length of each cigarette as one cigarette. A 7-inch large cigarette counts as 3 cigarettes, so it is taxed 3 x $50.33 / 1,000 = $0.15099.</p>
+  <h3>Do importers pay the same rate as manufacturers?</h3><p>Yes. 26 U.S.C. 5701(b) taxes cigarettes manufactured in or imported into the United States at the same rates. Importer rules are in 27 CFR part 41, and the rates are in 27 CFR 41.32. Tax on imports is generally paid to U.S. Customs and Border Protection (27 CFR 41.62).</p>
+  <h3>Does this include state cigarette tax?</h3><p>No. This calculator covers only the federal excise tax. State and local cigarette taxes, stamps and fees are separate.</p>
+
+  <div class="cta">
+    <p class="eyebrow">KEEP THE NUMBERS ON THE BOOKS</p>
+    <h2>LeafLedger keeps the monthly numbers your returns and reports are built from.</h2>
+    <p>It prepares TTB 5210.5, TTB 5220.6 and FDA 3852 drafts from your own records for you to review, on your own Windows computer. $199.00/month, 30-day no-card trial.</p>
+    <a class="btn" href="https://license.getleafledger.com/trial">Start free trial ↗</a>
+  </div>
+<aside class="ms-store-cta" style="margin:40px 0 8px;padding:20px 22px;border:1px solid rgba(127,127,127,.35);border-radius:10px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-cigarette-tax-calculator" rel="noopener"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get LeafLedger from the Microsoft Store"></a><p style="margin:0;flex:1 1 260px">LeafLedger is in the Microsoft Store. Microsoft checks and signs Store apps, so Windows installs it without an unknown-publisher warning.</p></aside></main>
+<script>
+(function(){
+// Exact arithmetic with BigInt in units of 1e-5 dollars (U).
+// Small cigarettes: $50.33 per thousand = $0.05033 = 5,033 U per cigarette.
+// Large cigarettes: $105.69 per thousand = $0.10569 = 10,569 U per cigarette.
+// Large over 6.5 in: small rate per 2.75 in or fraction. Length in 1/1000 inch; counts = ceil(len / 2750).
+var SMALL=5033n, LARGE=10569n, STEP=2750n, MAXLEN=6500n;
+function count(s){s=String(s==null?'':s).replace(/[,\s]/g,'');if(s==='')return 0n;if(!/^\d+$/.test(s))return null;return BigInt(s)}
+function dec3(s){s=String(s==null?'':s).replace(/[,\s]/g,'');if(s==='')return 0n;if(s==='.'||!/^\d*\.?\d*$/.test(s))return null;var p=s.split('.'),f=p[1]||'';if(f.length>3)return null;return BigInt(p[0]||'0')*1000n+BigInt((f+'000').slice(0,3))}
+function grp(i){return i.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+// Rounded to the cent, half up, always 2 decimals.
+function cent(u){var c=(u+500n)/1000n,d=c/100n,r=c%100n;return '$'+grp(d)+'.'+r.toString().padStart(2,'0')}
+// Exact dollars, trailing zeros trimmed but at least 2 decimals.
+function exact(u){var d=u/100000n,r=(u%100000n).toString().padStart(5,'0').replace(/0+$/,'');if(r.length<2)r=(r+'00').slice(0,2);return '$'+grp(d)+'.'+r}
+function inches(l3){var d=l3/1000n,r=(l3%1000n).toString().padStart(3,'0').replace(/0+$/,'');return grp(d)+(r?'.'+r:'')}
+function compute(nSmall,nLarge,nLong,len3){
+  var per=nLong>0n?(len3+STEP-1n)/STEP:0n;
+  var units=nLong*per;
+  var small=nSmall*SMALL, large=nLarge*LARGE, long=units*SMALL;
+  return {small:small,large:large,long:long,per:per,units:units,total:small+large+long};
+}
+if(typeof module!=='undefined'){module.exports={count:count,dec3:dec3,cent:cent,exact:exact,compute:compute};return}
+var $=function(id){return document.getElementById(id)};
+var shown=false;
+$('run').addEventListener('click',function(){
+  var out=$('out');
+  var s=count($('small').value),l=count($('large').value),n=count($('long').value),len=dec3($('len').value);
+  if(s===null||l===null||n===null){out.innerHTML='<p class="bad">Enter cigarette counts as whole numbers.</p>';return}
+  if(len===null){out.innerHTML='<p class="bad">Enter the length in inches, with up to 3 decimals.</p>';return}
+  if(n>0n&&len<=MAXLEN){out.innerHTML='<p class="bad">Enter a length of more than 6.5 inches for the long cigarettes. Large cigarettes 6.5 inches or shorter go in the second box.</p>';return}
+  if(s===0n&&l===0n&&n===0n){out.innerHTML='<p class="bad">Enter at least one quantity.</p>';return}
+  var r=compute(s,l,n,len);
+  var h='<div class="scroll"><table><tbody><tr><th>Product</th><th>Math</th><th>Tax</th></tr>';
+  if(s>0n)h+='<tr><td>Small cigarettes</td><td>'+grp(s)+' × $50.33 / 1,000</td><td>'+cent(r.small)+'</td></tr>';
+  if(l>0n)h+='<tr><td>Large cigarettes, 6.5 inches or shorter</td><td>'+grp(l)+' × $105.69 / 1,000</td><td>'+cent(r.large)+'</td></tr>';
+  if(n>0n)h+='<tr><td>Large cigarettes, '+inches(len)+' inches</td><td>'+inches(len)+' in ÷ 2.75, rounded up = '+grp(r.per)+' counts each; '+grp(n)+' × '+grp(r.per)+' = '+grp(r.units)+' × $50.33 / 1,000</td><td>'+cent(r.long)+'</td></tr>';
+  h+='<tr><td><b>Total federal tax</b></td><td>Exact '+exact(r.total)+'</td><td><b>'+cent(r.total)+'</b></td></tr>';
+  out.innerHTML=h+'</tbody></table></div><p><small>Rates from 26 U.S.C. 5701(b) and 27 CFR 40.23 / 41.32. Amounts are rounded to the cent; the total is rounded from the exact sum. Follow the return instructions for rounding. An estimate, not legal or tax advice.</small></p>';
+  if(!shown){shown=true;try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+});
+})();
+</script>
+<footer class="wrap footer" style="flex-wrap:wrap"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a><nav style="display:flex;flex-wrap:wrap;gap:14px"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="mailto:support@getleafledger.com">Contact</a></nav></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#1d3b2a;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>Draft your monthly TTB and FDA tobacco reports from your own records.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#1d3b2a;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-tool-bar" style="color:#fff">or get LeafLedger from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>

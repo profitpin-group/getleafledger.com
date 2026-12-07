@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112c25">
+<link rel="icon" href="/icon-512.png" type="image/png">
+<link rel="stylesheet" href="./styles.css">
+<title>Smokeless and Roll-Your-Own Tobacco Tax Calculator: Chewing Tobacco, Snuff, RYO, Papers and Tubes | LeafLedger</title>
+<meta name="description" content="Free federal excise tax calculator for chewing tobacco, snuff, roll-your-own tobacco, cigarette papers and cigarette tubes under 26 U.S.C. 5701 and 27 CFR 40.25, 40.25a, 40.351 and 40.352. Fractional pounds, exact math.">
+<link rel="canonical" href="https://getleafledger.com/smokeless-and-roll-your-own-tobacco-tax-calculator.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LeafLedger"><meta property="og:title" content="Smokeless and Roll-Your-Own Tobacco Tax Calculator: Chewing Tobacco, Snuff, RYO, Papers and Tubes | LeafLedger"><meta property="og:description" content="Free federal excise tax calculator for chewing tobacco, snuff, roll-your-own tobacco, cigarette papers and cigarette tubes under 26 U.S.C. 5701 and 27 CFR 40.25, 40.25a, 40.351 and 40.352. Fractional pounds, exact math."><meta property="og:url" content="https://getleafledger.com/smokeless-and-roll-your-own-tobacco-tax-calculator.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g .toc{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;margin:10px 0 0;letter-spacing:.02em}.g .toc a{text-decoration:none;opacity:.8}.g .toc a:hover{opacity:1;text-decoration:underline}
+  .g .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 6px}
+  .g .cards div{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:14px 16px;background:rgba(255,255,255,.55)}
+  .g .cards .k{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.g .cards .v{margin-top:6px;font-size:15px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .check{list-style:none;padding:0;max-width:720px}.g .check li{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,.18)}.g .check li::before{content:"";width:15px;height:15px;border:1.5px solid currentColor;border-radius:3px;margin-top:5px;opacity:.7}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .caution{background:rgba(160,40,40,.07);border-left-color:#7a2626}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta,.g .toc{display:none}.g{padding:0}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:14px;min-height:150px}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<style>.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool fieldset{border:0;padding:0;margin:0}.tool legend{font-size:14px;font-weight:600;margin:0 0 4px;padding:0}
+  .tool .cb{display:flex;gap:8px;align-items:center;font-weight:400;margin:4px 0}.tool .cb input{width:auto;margin:0}
+  .tool [hidden]{display:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Federal excise tax calculator for chewing tobacco, snuff, roll-your-own tobacco, cigarette papers and cigarette tubes", "url": "https://getleafledger.com/smokeless-and-roll-your-own-tobacco-tax-calculator.html", "description": "Free federal excise tax calculator for chewing tobacco, snuff, roll-your-own tobacco, cigarette papers and cigarette tubes under 26 U.S.C. 5701 and 27 CFR 40.25, 40.25a, 40.351 and 40.352. Fractional pounds, exact math.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the federal excise tax on chewing tobacco and snuff?", "acceptedAnswer": {"@type": "Answer", "text": "Under 26 U.S.C. 5701(e) and 27 CFR 40.25, snuff is taxed at $1.51 per pound and chewing tobacco at $0.5033 (50.33 cents) per pound, for removals on and after April 1, 2009. The tax is prorated for fractions of a pound."}}, {"@type": "Question", "name": "What is the federal excise tax on roll-your-own tobacco?", "acceptedAnswer": {"@type": "Answer", "text": "$24.78 per pound under 26 U.S.C. 5701(g) and 27 CFR 40.25a, prorated for fractions of a pound. Pipe tobacco is taxed at $2.8311 per pound under 5701(f)."}}, {"@type": "Question", "name": "Are fractions of a pound taxed?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The law imposes a proportionate tax at the like rate on all fractional parts of a pound, so 8 ounces of snuff is taxed as half a pound: $0.755."}}, {"@type": "Question", "name": "How are cigarette papers and tubes taxed?", "acceptedAnswer": {"@type": "Answer", "text": "Cigarette papers are taxed at $0.0315 and cigarette tubes at $0.0630 for each 50 or fractional part of 50, under 26 U.S.C. 5701(c) and (d) and 27 CFR 40.351 and 40.352. Fewer than 50 pay the same as 50, and the tax is not prorated. Papers or tubes over 6.5 inches long count each 2.75 inches, or fraction, as one."}}, {"@type": "Question", "name": "When is processed tobacco taxed as roll-your-own?", "acceptedAnswer": {"@type": "Answer", "text": "Under 27 CFR 40.25a(b), processed tobacco removed in a package without the smokeless tobacco notice or the pipe tobacco notice is deemed roll-your-own tobacco. So is tobacco in a package marked as pipe tobacco if the pipe tobacco declaration does not appear with the brand name as required, or if the package or accompanying materials suggest another use."}}, {"@type": "Question", "name": "Do importers pay the same rates?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. 26 U.S.C. 5701 taxes these products whether manufactured in or imported into the United States, and 27 CFR 41.30, 41.33, 41.34 and 41.35 give the same rates for importers. Customs collects the tax on imports under 27 CFR 41.62, in addition to any import duties."}}]}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+</head>
+<body><div id="ppg-home-strip" style="background:#0b211b;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#0b211b;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&amp;cid=ll-strip-smokeless-ryo-tax" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<div class="dark-opening"><header class="header wrap"><a class="brand" href="./" aria-label="LeafLedger home"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a></header></div>
+<main class="g" id="main">
+  <p class="eyebrow">LEAFLEDGER · FREE TOOL</p>
+  <h1>Federal excise tax calculator for chewing tobacco, snuff, roll-your-own, and cigarette papers and tubes.</h1>
+  <p class="lede">For US tobacco manufacturers and importers. Enter the pounds of chewing tobacco, snuff and roll-your-own tobacco, including fractions of a pound, and the papers and tubes you remove, and see the federal excise tax and the math. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+  <nav class="toc" aria-label="On this page"><a href="#calc">Calculator</a><a href="#rates">The rates used</a><a href="#papers">Papers and tubes</a><a href="#ryo">When tobacco counts as roll-your-own</a><a href="#example">Worked example</a><a href="#importers">Importers</a><a href="#faq">Questions</a></nav>
+
+  <h2 id="calc">Calculator</h2>
+  <div class="tool">
+    <div class="grid">
+<div><label for="chew">Chewing tobacco (pounds)</label><input id="chew" inputmode="decimal" autocomplete="off" placeholder="0"><small>$0.5033 per pound, prorated. Up to 6 decimals. 1 ounce = 0.0625 lb.</small></div>
+<div><label for="snuff">Snuff (pounds)</label><input id="snuff" inputmode="decimal" autocomplete="off" placeholder="0"><small>$1.51 per pound, prorated. Up to 6 decimals.</small></div>
+<div><label for="ryo">Roll-your-own tobacco (pounds)</label><input id="ryo" inputmode="decimal" autocomplete="off" placeholder="0"><small>$24.78 per pound, prorated. Up to 6 decimals.</small></div>
+    </div>
+    <h3>Cigarette papers</h3>
+    <div class="grid">
+<div><label for="ppk">Packages of papers</label><input id="ppk" inputmode="numeric" autocomplete="off" placeholder="0"><small>Whole number.</small></div>
+<div><label for="pper">Papers in each package</label><input id="pper" inputmode="numeric" autocomplete="off" placeholder="0"><small>$0.0315 for each 50 or part of 50.</small></div>
+<div><label for="plen">Paper length in inches (optional)</label><input id="plen" inputmode="decimal" autocomplete="off" placeholder="6.5 or less"><small>Only matters over 6.5 inches. Up to 4 decimals.</small></div>
+    </div>
+    <h3>Cigarette tubes</h3>
+    <div class="grid">
+<div><label for="tpk">Packages of tubes</label><input id="tpk" inputmode="numeric" autocomplete="off" placeholder="0"><small>Whole number.</small></div>
+<div><label for="tper">Tubes in each package</label><input id="tper" inputmode="numeric" autocomplete="off" placeholder="0"><small>$0.0630 for each 50 or part of 50.</small></div>
+<div><label for="tlen">Tube length in inches (optional)</label><input id="tlen" inputmode="decimal" autocomplete="off" placeholder="6.5 or less"><small>Only matters over 6.5 inches. Up to 4 decimals.</small></div>
+    </div>
+    <button type="button" id="run">Calculate tax</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note caution">This is an estimate and an arithmetic aid, not legal or tax advice. It does not decide which class a product belongs in or whether a removal is taxable. Confirm the rate, the class and how your return rounds with TTB before you file.</div>
+  <p>Pipe tobacco has its own page: the <a href="./pipe-tobacco-tax-calculator.html">pipe tobacco tax calculator</a> ($2.8311 per pound, and it takes ounces and grams). For cigars, use the <a href="./federal-cigar-tax-calculator.html">federal cigar tax calculator</a>.</p>
+
+  <h2 id="rates">The rates used</h2>
+  <p>These rates apply to removals on and after April 1, 2009.</p>
+  <div class="scroll"><table><tbody>
+<tr><th>Product</th><th>Federal excise tax</th><th>Source</th></tr>
+<tr><td>Snuff</td><td>$1.51 per pound, prorated for fractions of a pound</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(e)(1)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.25" rel="noopener">27 CFR 40.25</a></td></tr>
+<tr><td>Chewing tobacco</td><td>$0.5033 (50.33 cents) per pound, prorated</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(e)(2)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.25" rel="noopener">27 CFR 40.25</a></td></tr>
+<tr><td>Roll-your-own tobacco</td><td>$24.78 per pound, prorated</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(g)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.25a" rel="noopener">27 CFR 40.25a(a)</a></td></tr>
+<tr><td>Cigarette papers up to 6.5 inches</td><td>$0.0315 for each 50 papers or fraction of 50</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(c)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.351" rel="noopener">27 CFR 40.351</a></td></tr>
+<tr><td>Cigarette tubes up to 6.5 inches</td><td>$0.0630 for each 50 tubes or fraction of 50</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(d)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.352" rel="noopener">27 CFR 40.352</a></td></tr>
+<tr><td>Papers or tubes over 6.5 inches</td><td>Same rate, counting each 2.75 inches of length, or fraction, as one paper or tube</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.351" rel="noopener">27 CFR 40.351</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.352" rel="noopener">40.352</a></td></tr>
+  </tbody></table></div>
+  <p>The same rates are on TTB&#8217;s <a href="https://www.ttb.gov/taxes/tax-audit/tax-and-fee-rates" rel="noopener">tax and fee rates page</a>. Definitions of chewing tobacco, snuff, roll-your-own tobacco, cigarette paper and cigarette tube are in <a href="https://www.ecfr.gov/current/title-27/section-40.11" rel="noopener">27 CFR 40.11</a> and <a href="https://www.law.cornell.edu/uscode/text/26/5702" rel="noopener">26 U.S.C. 5702</a>.</p>
+
+  <h2>How the math works</h2>
+  <ul>
+    <li><b>Chewing tobacco, snuff and roll-your-own are taxed by weight.</b> Pounds times the rate. Price does not matter. Fractions of a pound are taxed at the same rate, so the calculator uses the exact weight you enter.</li>
+    <li><b>Exact math.</b> Every line is worked out exactly, with no floating-point rounding. Money is shown to the cent. The total is figured from the exact amounts and then rounded once, so it can differ by a cent from adding up the rounded lines.</li>
+  </ul>
+
+  <h2 id="papers">Cigarette papers and tubes</h2>
+  <ul>
+    <li><b>Each 50 or part of 50.</b> The statute taxes each 50 papers or tubes &#8220;or fractional part thereof&#8221; (<a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(c) and (d)</a>). The regulations add that fewer than 50 pay the same as 50 and the tax is not prorated (<a href="https://www.ecfr.gov/current/title-27/section-40.351" rel="noopener">27 CFR 40.351</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.352" rel="noopener">40.352</a>). A booklet of 32 papers pays $0.0315, and so does a booklet of 50. A booklet of 51 pays $0.063.</li>
+    <li><b>The calculator applies the 50 rule to each package.</b> The rule text does not say how papers are grouped for counting. If you count across packages differently, enter one package holding the total count, and check the method with TTB.</li>
+    <li><b>Long papers and tubes.</b> Over 6.5 inches, each 2.75 inches of length, or fraction, counts as one. An 8-inch paper counts as 3 papers (8 &#247; 2.75 = 2.9, rounded up).</li>
+  </ul>
+
+  <h2 id="ryo">When tobacco counts as roll-your-own</h2>
+  <p>Roll-your-own tobacco is taxed at almost nine times the pipe tobacco rate, so the class matters. Under <a href="https://www.ecfr.gov/current/title-27/section-40.25a" rel="noopener">27 CFR 40.25a(b)</a>:</p>
+  <ul>
+    <li>Processed tobacco removed in a package that bears neither the smokeless tobacco notice (40.216) nor the pipe tobacco notice (40.216a) is deemed roll-your-own tobacco.</li>
+    <li>Tobacco in a package with the pipe tobacco notice is still deemed roll-your-own if the words &#8220;pipe tobacco&#8221; do not appear with the brand name, every time it appears, in substantially the same type and background, or if the package or accompanying materials suggest another use. Including cigarette papers or tubes in a pipe tobacco package suggests another use.</li>
+    <li>A container of processed tobacco with 10 pounds or less of contents is treated as a package for the ultimate consumer, unless removed for destruction, export, as a sample to a manufacturer to solicit orders, or for certain testing.</li>
+  </ul>
+  <p>Package marks and notices are covered in <a href="./tobacco-package-marks-and-notices.html">tobacco package marks and notices</a>.</p>
+
+  <h2 id="example">Worked example</h2>
+  <p>A manufacturer removes in one return period: 250 pounds of chewing tobacco, 100 pounds of snuff, 12.5 pounds of roll-your-own tobacco, 1,000 booklets of 32 papers (up to 6.5 inches), and 500 boxes of 200 tubes (up to 6.5 inches).</p>
+  <div class="scroll"><table><tbody>
+<tr><th>Product</th><th>Math</th><th>Tax</th></tr>
+<tr><td>Chewing tobacco</td><td>250 lb × $0.5033</td><td>$125.83 (exact $125.825)</td></tr>
+<tr><td>Snuff</td><td>100 lb × $1.51</td><td>$151.00</td></tr>
+<tr><td>Roll-your-own tobacco</td><td>12.5 lb × $24.78</td><td>$309.75</td></tr>
+<tr><td>Cigarette papers</td><td>32 papers = 1 group of 50; 1,000 × $0.0315</td><td>$31.50</td></tr>
+<tr><td>Cigarette tubes</td><td>200 tubes = 4 groups of 50; 500 × 4 × $0.0630</td><td>$126.00</td></tr>
+<tr><td><b>Total</b></td><td>Exact $744.075</td><td><b>$744.08</b></td></tr>
+  </tbody></table></div>
+
+  <h2 id="importers">Importers</h2>
+  <p>26 U.S.C. 5701 taxes these products whether manufactured in or imported into the United States, at the same rates (<a href="https://www.ecfr.gov/current/title-27/section-41.30" rel="noopener">27 CFR 41.30</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.33" rel="noopener">41.33</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.34" rel="noopener">41.34</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.35" rel="noopener">41.35</a>). Customs collects the tax on imports (<a href="https://www.ecfr.gov/current/title-27/section-41.62" rel="noopener">27 CFR 41.62</a>), and it is in addition to any import duties (<a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(h)</a>). For the importer&#8217;s monthly report, see the <a href="./ttb-5220-6-importer-report.html">TTB 5220.6 guide</a>. Manufacturers pay on the semimonthly return; see the <a href="./ttb-5000-24-tobacco-excise-tax-return.html">TTB 5000.24 guide</a>.</p>
+
+  <h2>What this doesn&#8217;t cover</h2>
+  <ul>
+    <li>Cigarettes, cigars and pipe tobacco. Pipe tobacco is on the <a href="./pipe-tobacco-tax-calculator.html">pipe tobacco tax calculator</a>.</li>
+    <li>State and local taxes, customs duties, and FDA user fees (see the <a href="./tobacco-user-fee-calculator.html">tobacco user fee calculator</a>).</li>
+    <li>Deciding which class a product is in, and how cents are rounded on your return.</li>
+    <li>Legal or tax advice. LeafLedger does not file anything with TTB.</li>
+  </ul>
+
+  <h2 id="faq">Questions</h2>
+  <h3>What is the federal excise tax on chewing tobacco and snuff?</h3><p>Under 26 U.S.C. 5701(e) and 27 CFR 40.25, snuff is taxed at $1.51 per pound and chewing tobacco at $0.5033 (50.33 cents) per pound, for removals on and after April 1, 2009. The tax is prorated for fractions of a pound.</p>
+  <h3>What is the federal excise tax on roll-your-own tobacco?</h3><p>$24.78 per pound under 26 U.S.C. 5701(g) and 27 CFR 40.25a, prorated for fractions of a pound. Pipe tobacco is taxed at $2.8311 per pound under 5701(f).</p>
+  <h3>Are fractions of a pound taxed?</h3><p>Yes. The law imposes a proportionate tax at the like rate on all fractional parts of a pound, so 8 ounces of snuff is taxed as half a pound: $0.755.</p>
+  <h3>How are cigarette papers and tubes taxed?</h3><p>Cigarette papers are taxed at $0.0315 and cigarette tubes at $0.0630 for each 50 or fractional part of 50, under 26 U.S.C. 5701(c) and (d) and 27 CFR 40.351 and 40.352. Fewer than 50 pay the same as 50, and the tax is not prorated. Papers or tubes over 6.5 inches long count each 2.75 inches, or fraction, as one.</p>
+  <h3>When is processed tobacco taxed as roll-your-own?</h3><p>Under 27 CFR 40.25a(b), processed tobacco removed in a package without the smokeless tobacco notice or the pipe tobacco notice is deemed roll-your-own tobacco. So is tobacco in a package marked as pipe tobacco if the pipe tobacco declaration does not appear with the brand name as required, or if the package or accompanying materials suggest another use.</p>
+  <h3>Do importers pay the same rates?</h3><p>Yes. 26 U.S.C. 5701 taxes these products whether manufactured in or imported into the United States, and 27 CFR 41.30, 41.33, 41.34 and 41.35 give the same rates for importers. Customs collects the tax on imports under 27 CFR 41.62, in addition to any import duties.</p>
+
+  <div class="cta">
+    <p class="eyebrow">EVERY CLASS, EVERY MONTH</p>
+    <h2>LeafLedger keeps the monthly numbers your returns and reports are built from.</h2>
+    <p>It prepares TTB 5210.5, TTB 5220.6 and FDA 3852 drafts from your own records for you to review, on your own Windows computer. $199.00/month, 30-day no-card trial.</p>
+    <a class="btn" href="https://license.getleafledger.com/trial">Start free trial ↗</a>
+  </div>
+<aside class="ms-store-cta" style="margin:40px 0 8px;padding:20px 22px;border:1px solid rgba(127,127,127,.35);border-radius:10px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-smokeless-ryo-tax" rel="noopener"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get LeafLedger from the Microsoft Store"></a><p style="margin:0;flex:1 1 260px">LeafLedger is in the Microsoft Store. Microsoft checks and signs Store apps, so Windows installs it without an unknown-publisher warning.</p></aside></main>
+<script>
+(function(){
+// Exact arithmetic with BigInt. Money unit U = 1e-10 dollars.
+// Weights entered in 1e-6 lb; rates in 1e-4 dollars per lb, so tax U = lb6 * rate4.
+// Papers and tubes: rate in 1e-4 dollars per 50 (or part); U = groups * rate4 * 1e6.
+var CHEW=5033n, SNUFF=15100n, RYO=247800n, PAPER=315n, TUBE=630n, TO_U=1000000n, CENTU=100000000n;
+function count(s){s=String(s==null?'':s).replace(/[,\s]/g,'');if(s==='')return 0n;if(!/^\d+$/.test(s))return null;return BigInt(s)}
+function dec(s,dp){s=String(s==null?'':s).replace(/[,\s]/g,'');if(s==='')return 0n;if(s==='.'||!/^\d*\.?\d*$/.test(s))return null;var p=s.split('.'),f=p[1]||'';if(f.length>dp)return null;var z='0'.repeat(dp);return BigInt(p[0]||'0')*(10n**BigInt(dp))+BigInt((f+z).slice(0,dp))}
+function grp(i){return i.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+// Plain decimal from a scaled BigInt, trailing zeros trimmed.
+function num(v,dp){var s=10n**BigInt(dp),f=(v%s).toString().padStart(dp,'0').replace(/0+$/,'');return grp(v/s)+(f?'.'+f:'')}
+// Money to the cent, half up.
+function cent(u){var c=(u+CENTU/2n)/CENTU;return '$'+grp(c/100n)+'.'+(c%100n).toString().padStart(2,'0')}
+// Length rule: over 6.5 in (65000 at 1e-4), each 2.75 in (27500) or fraction counts as one.
+function lenFactor(len4){return len4>65000n?(len4+27499n)/27500n:1n}
+function sticks(pk,per,len4,rate4){var n=lenFactor(len4),eq=per*n,groups=(eq+49n)/50n;return {n:n,eq:eq,groups:groups,u:pk*groups*rate4*TO_U}}
+function compute(chew6,snuff6,ryo6,pp,pper,plen,tp,tper,tlen){
+  var r={chew:chew6*CHEW,snuff:snuff6*SNUFF,ryo:ryo6*RYO,paper:sticks(pp,pper,plen,PAPER),tube:sticks(tp,tper,tlen,TUBE)};
+  r.total=r.chew+r.snuff+r.ryo+r.paper.u+r.tube.u;return r;
+}
+if(typeof module!=='undefined'){module.exports={count:count,dec:dec,num:num,cent:cent,lenFactor:lenFactor,sticks:sticks,compute:compute};return}
+var $=function(id){return document.getElementById(id)};
+var shown=false;
+$('run').addEventListener('click',function(){
+  var out=$('out');
+  var c=dec($('chew').value,6),s=dec($('snuff').value,6),y=dec($('ryo').value,6);
+  if(c===null||s===null||y===null){out.innerHTML='<p class="bad">Enter pounds as a number with up to 6 decimals.</p>';return}
+  var pp=count($('ppk').value),pper=count($('pper').value),tp=count($('tpk').value),tper=count($('tper').value);
+  if(pp===null||pper===null||tp===null||tper===null){out.innerHTML='<p class="bad">Enter packages and counts per package as whole numbers.</p>';return}
+  var pl=dec($('plen').value,4),tl=dec($('tlen').value,4);
+  if(pl===null||tl===null){out.innerHTML='<p class="bad">Enter the length in inches, with up to 4 decimals, or leave it blank.</p>';return}
+  if((pp>0n)!==(pper>0n)){out.innerHTML='<p class="bad">For cigarette papers, enter both the number of packages and the papers in each package.</p>';return}
+  if((tp>0n)!==(tper>0n)){out.innerHTML='<p class="bad">For cigarette tubes, enter both the number of packages and the tubes in each package.</p>';return}
+  if(c===0n&&s===0n&&y===0n&&pp===0n&&tp===0n){out.innerHTML='<p class="bad">Enter at least one quantity.</p>';return}
+  var r=compute(c,s,y,pp,pper,pl,tp,tper,tl);
+  var h='<div class="scroll"><table><tbody><tr><th>Product</th><th>Math</th><th>Tax</th></tr>';
+  if(c>0n)h+='<tr><td>Chewing tobacco</td><td>'+num(c,6)+' lb × $0.5033</td><td>'+cent(r.chew)+'</td></tr>';
+  if(s>0n)h+='<tr><td>Snuff</td><td>'+num(s,6)+' lb × $1.51</td><td>'+cent(r.snuff)+'</td></tr>';
+  if(y>0n)h+='<tr><td>Roll-your-own tobacco</td><td>'+num(y,6)+' lb × $24.78</td><td>'+cent(r.ryo)+'</td></tr>';
+  function row(label,word,pk,per,len,x,rate){
+    var m='';
+    if(x.n>1n)m+='Each '+num(len,4)+'-inch '+word+' counts as '+x.n+', so '+grp(per)+' = '+grp(x.eq)+'. ';
+    m+=grp(x.eq)+' '+word+'s = '+grp(x.groups)+' group'+(x.groups===1n?'':'s')+' of 50 (or part) per package; '+grp(pk)+' package'+(pk===1n?'':'s')+' × '+grp(x.groups)+' × '+rate;
+    return '<tr><td>'+label+'</td><td>'+m+'</td><td>'+cent(x.u)+'</td></tr>';
+  }
+  if(pp>0n)h+=row('Cigarette papers','paper',pp,pper,pl,r.paper,'$0.0315');
+  if(tp>0n)h+=row('Cigarette tubes','tube',tp,tper,tl,r.tube,'$0.0630');
+  h+='<tr><td><b>Total federal excise tax</b></td><td></td><td><b>'+cent(r.total)+'</b></td></tr>';
+  out.innerHTML=h+'</tbody></table></div><p><small>Rates from 26 U.S.C. 5701 and 27 CFR 40.25, 40.25a, 40.351 and 40.352. The total is figured from exact amounts and rounded to the cent once, so it can differ by a cent from the sum of the rounded lines. Follow the return instructions for rounding. An estimate, not legal or tax advice.</small></p>';
+  if(!shown){shown=true;try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+});
+})();
+</script>
+<footer class="wrap footer" style="flex-wrap:wrap"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a><nav style="display:flex;flex-wrap:wrap;gap:14px"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="mailto:support@getleafledger.com">Contact</a></nav></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#1d3b2a;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>Draft your monthly TTB and FDA tobacco reports from your own records.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#1d3b2a;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-tool-bar" style="color:#fff">or get LeafLedger from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
