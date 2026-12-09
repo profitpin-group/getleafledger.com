@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112c25">
+<link rel="icon" href="/icon-512.png" type="image/png">
+<link rel="stylesheet" href="./styles.css">
+<title>Cigarette Papers and Tubes: Monthly Report, Inventory and Tax (TTB F 5210.5, 27 CFR 40.351) | LeafLedger</title>
+<meta name="description" content="Guide for US manufacturers of cigarette papers and tubes: the monthly TTB F 5210.5 report, inventories now on 5210.5 instead of the retired TTB F 5230.2, records, and a free tax calculator under 27 CFR 40.351 and 40.352.">
+<link rel="canonical" href="https://getleafledger.com/cigarette-papers-and-tubes-report.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LeafLedger"><meta property="og:title" content="Cigarette Papers and Tubes: Monthly Report, Inventory and Tax (TTB F 5210.5, 27 CFR 40.351) | LeafLedger"><meta property="og:description" content="Guide for US manufacturers of cigarette papers and tubes: the monthly TTB F 5210.5 report, inventories now on 5210.5 instead of the retired TTB F 5230.2, records, and a free tax calculator under 27 CFR 40.351 and 40.352."><meta property="og:url" content="https://getleafledger.com/cigarette-papers-and-tubes-report.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g .toc{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;margin:10px 0 0;letter-spacing:.02em}.g .toc a{text-decoration:none;opacity:.8}.g .toc a:hover{opacity:1;text-decoration:underline}
+  .g .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 6px}
+  .g .cards div{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:14px 16px;background:rgba(255,255,255,.55)}
+  .g .cards .k{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.g .cards .v{margin-top:6px;font-size:15px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .check{list-style:none;padding:0;max-width:720px}.g .check li{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,.18)}.g .check li::before{content:"";width:15px;height:15px;border:1.5px solid currentColor;border-radius:3px;margin-top:5px;opacity:.7}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .caution{background:rgba(160,40,40,.07);border-left-color:#7a2626}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta,.g .toc{display:none}.g{padding:0}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:14px;min-height:150px}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<style>.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool fieldset{border:0;padding:0;margin:0}.tool legend{font-size:14px;font-weight:600;margin:0 0 4px;padding:0}
+  .tool .cb{display:flex;gap:8px;align-items:center;font-weight:400;margin:4px 0}.tool .cb input{width:auto;margin:0}
+  .tool [hidden]{display:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Cigarette papers and tubes monthly report guide and federal excise tax calculator", "url": "https://getleafledger.com/cigarette-papers-and-tubes-report.html", "description": "Guide for US manufacturers of cigarette papers and tubes: the monthly TTB F 5210.5 report, inventories now on 5210.5 instead of the retired TTB F 5230.2, records, and a free tax calculator under 27 CFR 40.351 and 40.352.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is TTB F 5230.2 still used for cigarette papers and tubes inventories?", "acceptedAnswer": {"@type": "Answer", "text": "No. TTB told us in December 2026 that TTB F 5230.2 is no longer available and has been replaced by TTB F 5210.5, Report – Manufacturer of Tobacco Products or Cigarette Papers and Tubes. TTB recommends using TTB F 5210.5 in lieu of 5230.2 for manufacturers of cigarette papers and tubes. The regulation text at 27 CFR 40.431 still names Form 5230.2."}}, {"@type": "Question", "name": "When is the monthly report for cigarette papers and tubes due?", "acceptedAnswer": {"@type": "Answer", "text": "A report for each calendar month is due on or before the 20th day of the next month under 27 CFR 40.424, on TTB F 5210.5 under 40.422. It must be prepared whether or not anything happened during the month. The opening report is due by the 10th day after the end of the month in which business started (40.423)."}}, {"@type": "Question", "name": "What is the federal tax on cigarette papers and tubes?", "acceptedAnswer": {"@type": "Answer", "text": "Under 26 U.S.C. 5701(c) and (d) and 27 CFR 40.351 and 40.352, cigarette papers are taxed at $0.0315 and cigarette tubes at $0.0630 for each 50 or fractional part of 50. Papers or tubes over 6.5 inches long count each 2.75 inches of length, or fraction, as one paper or tube."}}, {"@type": "Question", "name": "What records must a cigarette papers and tubes manufacturer keep?", "acceptedAnswer": {"@type": "Answer", "text": "Daily records of the date and number of papers and tubes manufactured, received without payment of tax, removed subject to tax, removed without payment of tax, and lost or destroyed, entered by the close of the next business day (27 CFR 40.421). Records, reports, inventories and returns are kept for three years after the close of the calendar year in which they were filed or made (40.435)."}}, {"@type": "Question", "name": "When does a cigarette papers and tubes manufacturer take an inventory?", "acceptedAnswer": {"@type": "Answer", "text": "An opening inventory when first starting business (27 CFR 40.432), a special inventory when a TTB officer requires one (40.433), and a closing inventory on a change in proprietorship, a move of the factory to another region, or the end of business (40.434)."}}]}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+</head>
+<body><div id="ppg-home-strip" style="background:#0b211b;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#0b211b;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&amp;cid=ll-strip-papers-tubes-report" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<div class="dark-opening"><header class="header wrap"><a class="brand" href="./" aria-label="LeafLedger home"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a></header></div>
+<main class="g" id="main">
+  <p class="eyebrow">LEAFLEDGER · FREE GUIDE AND TOOL</p>
+  <h1>Cigarette papers and tubes: the monthly report, inventories and tax.</h1>
+  <p class="lede">For US manufacturers of cigarette papers and cigarette tubes. This page covers the monthly report on TTB F 5210.5, where inventories go now that TTB F 5230.2 is gone, the daily records, and the federal excise tax. The calculator works out the taxable groups of 50 and the tax on a removal. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+  <nav class="toc" aria-label="On this page"><a href="#form-change">Form 5230.2 is gone</a><a href="#report">Monthly report</a><a href="#inventory">Inventories</a><a href="#records">Records</a><a href="#tax">Tax rates</a><a href="#calc">Calculator</a><a href="#example">Worked example</a><a href="#faq">Questions</a></nav>
+
+  <h2 id="form-change">TTB F 5230.2 is no longer available. Use TTB F 5210.5.</h2>
+  <div class="note"><b>TTB told us in December 2026</b> that TTB F 5230.2 is no longer available and has been replaced by TTB F 5210.5, <i>Report &#8211; Manufacturer of Tobacco Products or Cigarette Papers and Tubes</i>. TTB&#8217;s National Revenue Center recommends using TTB F 5210.5 in lieu of 5230.2 for manufacturers of cigarette papers and tubes.</div>
+  <ul>
+    <li><b>The regulation has not caught up.</b> <a href="https://www.ecfr.gov/current/title-27/section-40.431" rel="noopener">27 CFR 40.431</a> still says every manufacturer of cigarette papers and tubes must provide a true and accurate inventory on TTB Form 5230.2, and keep a copy of each one. That is the text in the eCFR as of December 1, 2026.</li>
+    <li><b>The report section already names 5210.5.</b> <a href="https://www.ecfr.gov/current/title-27/section-40.422" rel="noopener">27 CFR 40.422</a>, amended in 2024 (T.D. TTB-196, 89 FR 87947), requires the report on TTB F 5210.5.</li>
+    <li><b>TTB&#8217;s own forms list</b> shows TTB F 5210.5 for manufacturers of tobacco products or cigarette papers and tubes, and does not list a TTB F 5230.2 (<a href="https://www.ttb.gov/regulated-commodities/tobacco/forms" rel="noopener">TTB tobacco forms</a>, <a href="https://www.ttb.gov/system/files/images/pdfs/forms/f52105.pdf" rel="noopener">TTB F 5210.5 PDF</a>).</li>
+    <li><b>The form itself expects it.</b> The 5210.5 instructions list a special inventory required by a TTB officer as one of the times a manufacturer of cigarette papers and tubes files the report, and the form has lines for overages and shortages disclosed by inventory.</li>
+  </ul>
+  <p>If TTB has written to you with different instructions for your permit, follow those. More on the form line by line is in <a href="./ttb-5210-5-monthly-report.html">how to fill out TTB F 5210.5</a>.</p>
+
+  <h2 id="report">The monthly report</h2>
+  <div class="scroll"><table><tbody>
+<tr><th>Report</th><th>Covers</th><th>Due</th><th>Source</th></tr>
+<tr><td>Opening</td><td>From the date of the opening inventory to the end of that month</td><td>On or before the 10th day after the end of the month in which business started</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.423" rel="noopener">27 CFR 40.423</a></td></tr>
+<tr><td>Monthly</td><td>Each calendar month</td><td>On or before the 20th day of the next month</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.424" rel="noopener">27 CFR 40.424</a></td></tr>
+<tr><td>Special</td><td>The unreported period up to the day before a special inventory a TTB officer requires; then a second report from the inventory date to the end of the month</td><td>The first with the inventory; the second on or before the 14th day after the end of that month</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.425" rel="noopener">27 CFR 40.425</a></td></tr>
+<tr><td>Closing</td><td>From the first of the month to the date of the closing inventory</td><td>With the closing inventory</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.426" rel="noopener">27 CFR 40.426</a></td></tr>
+  </tbody></table></div>
+  <ul>
+    <li><b>File even in a quiet month.</b> The report must be prepared whether or not any operations or transactions occurred during the period, and you keep a copy of each one (<a href="https://www.ecfr.gov/current/title-27/section-40.422" rel="noopener">27 CFR 40.422</a>).</li>
+    <li><b>Count papers, not booklets.</b> For periods on or after January 1, 2000, reports show the total number of cigarette papers and cigarette tubes manufactured, received and lost or destroyed (40.422(a)). Older periods were reported in books or sets of each numerical content (40.422(b)). The form has a column for cigarette papers (number) and one for cigarette tubes (number).</li>
+    <li><b>What the lines ask for.</b> TTB F 5210.5 runs from on hand in bond at the start of the period, through manufactured, received without payment of tax, removed subject to tax, removed without payment of tax (export, export warehouses, other factories, foreign trade zones, use of the United States), losses and destructions, to on hand in bond at the end of the period, with overages and shortages disclosed by inventory.</li>
+    <li><b>Tax is paid separately.</b> The monthly report is not a tax return. Tax on papers and tubes removed subject to tax goes on the semimonthly return, TTB F 5000.24, for each factory, filed for every period even when nothing was removed unless TTB has granted a waiver, and due by the 14th day after the period ends, with a special split for the second half of September (<a href="https://www.ecfr.gov/current/title-27/section-40.355" rel="noopener">27 CFR 40.355</a>).</li>
+  </ul>
+
+  <h2 id="inventory">Inventories</h2>
+  <ul>
+    <li><b>Opening:</b> when you first start business (<a href="https://www.ecfr.gov/current/title-27/section-40.432" rel="noopener">27 CFR 40.432</a>).</li>
+    <li><b>Special:</b> when the appropriate TTB officer requires one (<a href="https://www.ecfr.gov/current/title-27/section-40.433" rel="noopener">27 CFR 40.433</a>).</li>
+    <li><b>Closing:</b> when the proprietorship changes, when the factory moves to another region, or when you conclude business. On a change in proprietorship, the closing inventory is made as of the day before the successor&#8217;s opening inventory (<a href="https://www.ecfr.gov/current/title-27/section-40.434" rel="noopener">27 CFR 40.434</a>). Closing out a factory also means disposing of all papers and tubes on hand and filing the closing report (<a href="https://www.ecfr.gov/current/title-27/section-40.461" rel="noopener">27 CFR 40.461</a>).</li>
+    <li><b>What it shows:</b> the total number of cigarette papers and cigarette tubes held at that time, for periods on or after January 1, 2000. The inventory is subject to verification by TTB (<a href="https://www.ecfr.gov/current/title-27/section-40.431" rel="noopener">27 CFR 40.431</a>).</li>
+    <li><b>Which form:</b> TTB F 5210.5, as TTB told us in December 2026 (see <a href="#form-change">above</a>), even though 40.431 still names Form 5230.2.</li>
+  </ul>
+
+  <h2 id="records">Daily records and retention</h2>
+  <p>Every manufacturer of cigarette papers and tubes keeps records of daily operations showing the date and number of papers and the date and number of tubes (<a href="https://www.ecfr.gov/current/title-27/section-40.421" rel="noopener">27 CFR 40.421</a>):</p>
+  <ul class="check">
+    <li>Manufactured.</li>
+    <li>Received without payment of tax from another factory, an export warehouse, customs custody, or by withdrawal from the market.</li>
+    <li>Removed subject to tax.</li>
+    <li>Removed without payment of tax for export purposes, use of the United States, or transfer in bond under 40.451.</li>
+    <li>Lost or destroyed.</li>
+  </ul>
+  <ul>
+    <li><b>Timing:</b> each day&#8217;s entries are made by the close of the next business day. No particular form of record is prescribed, as long as the information is readily ascertainable (40.421(b)).</li>
+    <li><b>Retention:</b> records, reports, inventories, returns and claims are kept for three years after the close of the calendar year in which they were filed or made, and shown to TTB on request (<a href="https://www.ecfr.gov/current/title-27/section-40.435" rel="noopener">27 CFR 40.435</a>).</li>
+    <li><b>Packages:</b> before removal subject to tax, papers and tubes must be put up in packages that securely contain them, with no lottery device, indecent picture, or statement that US tax has been paid (<a href="https://www.ecfr.gov/current/title-27/section-40.441" rel="noopener">27 CFR 40.441</a>).</li>
+    <li><b>Transfers in bond:</b> papers and tubes may move without payment of tax to another manufacturer of papers and tubes, or to a manufacturer of tobacco products solely for making cigarettes (<a href="https://www.ecfr.gov/current/title-27/section-40.451" rel="noopener">27 CFR 40.451</a>). The receiving manufacturer becomes liable for the tax on receipt (<a href="https://www.ecfr.gov/current/title-27/section-40.353" rel="noopener">27 CFR 40.353</a>).</li>
+  </ul>
+
+  <h2 id="tax">Tax rates</h2>
+  <div class="scroll"><table><tbody>
+<tr><th>Product</th><th>Rate (removals on and after April 1, 2009)</th><th>Source</th></tr>
+<tr><td>Cigarette papers up to 6.5 inches long</td><td>$0.0315 for each 50 papers or part of 50</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(c)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.351" rel="noopener">27 CFR 40.351</a></td></tr>
+<tr><td>Cigarette tubes up to 6.5 inches long</td><td>$0.0630 for each 50 tubes or part of 50</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(d)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.352" rel="noopener">27 CFR 40.352</a></td></tr>
+<tr><td>Papers or tubes over 6.5 inches long</td><td>Same rates, but each 2.75 inches of length, or fraction, counts as one paper or tube</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.351" rel="noopener">27 CFR 40.351</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.352" rel="noopener">40.352</a>, <a href="https://www.ttb.gov/taxes/tax-audit/tax-and-fee-rates" rel="noopener">TTB tax rates</a></td></tr>
+  </tbody></table></div>
+  <ul>
+    <li><b>Fewer than 50 pay the same as 50.</b> The regulations say the rate for less than 50 is the same and the tax is not prorated. A booklet of 32 papers pays $0.0315; a booklet of 51 pays $0.063.</li>
+    <li><b>Long papers jump at 6.5 inches.</b> A 6.5-inch paper counts as one. A 7-inch paper counts as three (7 &#247; 2.75 = 2.55, rounded up), and so does an 8-inch paper (2.91, rounded up).</li>
+    <li><b>The calculator applies the 50 rule to each package.</b> The rule text does not say how papers are grouped for counting. The calculator also shows the result if the whole removal is counted together, so you can see the difference. Check the method with TTB.</li>
+  </ul>
+
+  <h2 id="calc">Tax calculator</h2>
+  <div class="tool">
+    <div class="grid">
+<div><label for="kind">Product</label><select id="kind"><option value="p">Cigarette papers ($0.0315 per 50)</option><option value="t">Cigarette tubes ($0.0630 per 50)</option></select></div>
+<div><label for="pkgs">Packages removed</label><input id="pkgs" inputmode="numeric" autocomplete="off" placeholder="0"><small>Whole number.</small></div>
+<div><label for="per">Papers or tubes in each package</label><input id="per" inputmode="numeric" autocomplete="off" placeholder="0"><small>Whole number, for example 32.</small></div>
+<div><label for="len">Length of each paper or tube (inches)</label><input id="len" inputmode="decimal" autocomplete="off" placeholder="0.00"><small>Up to 4 decimals. 6&#189; = 6.5. Over 6.5 inches, each 2.75 inches or part counts as one.</small></div>
+    </div>
+    <button type="button" id="run">Calculate tax</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note caution">This is an estimate and an arithmetic aid, not legal or tax advice. It does not decide whether a removal is taxable. Confirm with TTB or a qualified advisor before you file. The tax goes on TTB F 5000.24; the counts go on TTB F 5210.5.</div>
+
+  <h2 id="example">Worked example</h2>
+  <div class="scroll"><table><tbody>
+<tr><th>Removal</th><th>Counting</th><th>Groups of 50</th><th>Tax</th></tr>
+<tr><td>1,000 booklets of 32 papers, 3 inches</td><td>Up to 6.5 inches, so 32 per booklet = 1 group each</td><td>1,000</td><td>1,000 × $0.0315 = $31.50</td></tr>
+<tr><td>200 boxes of 100 tubes, 3.3 inches</td><td>100 per box = 2 groups each</td><td>400</td><td>400 × $0.0630 = $25.20</td></tr>
+<tr><td>500 packs of 24 papers, 7 inches</td><td>7 &#247; 2.75 rounds up to 3, so 72 per pack = 2 groups each</td><td>1,000</td><td>1,000 × $0.0315 = $31.50</td></tr>
+  </tbody></table></div>
+  <p>Counted across the whole removal instead, the 32-paper booklets would be 32,000 &#247; 50 = 640 groups, or $20.16, and the 7-inch papers 36,000 &#247; 50 = 720 groups, or $22.68. The tubes come out the same either way. That gap is why the counting method is worth confirming with TTB.</p>
+
+  <h2>What this doesn&#8217;t cover</h2>
+  <ul>
+    <li>Importers of papers and tubes. Importer rules are in <a href="https://www.ecfr.gov/current/title-27/part-41" rel="noopener">27 CFR part 41</a>; this page follows the manufacturer rules in part 40, subpart K.</li>
+    <li>Qualification, bonds, claims and exports in detail, state taxes, and FDA rules.</li>
+    <li>How cents are rounded on the return. Follow the TTB F 5000.24 instructions.</li>
+    <li>Legal or tax advice. LeafLedger does not file anything with TTB.</li>
+  </ul>
+  <p>To figure papers and tubes together with chewing tobacco, snuff and roll-your-own, use the <a href="./smokeless-and-roll-your-own-tobacco-tax-calculator.html">smokeless and roll-your-own tobacco tax calculator</a>. For the report itself, see <a href="./ttb-5210-5-monthly-report.html">how to fill out TTB F 5210.5</a>.</p>
+
+  <h2 id="faq">Questions</h2>
+  <h3>Is TTB F 5230.2 still used for cigarette papers and tubes inventories?</h3><p>No. TTB told us in December 2026 that TTB F 5230.2 is no longer available and has been replaced by TTB F 5210.5, Report &#8211; Manufacturer of Tobacco Products or Cigarette Papers and Tubes. TTB recommends using TTB F 5210.5 in lieu of 5230.2 for manufacturers of cigarette papers and tubes. The regulation text at 27 CFR 40.431 still names Form 5230.2.</p>
+  <h3>When is the monthly report for cigarette papers and tubes due?</h3><p>A report for each calendar month is due on or before the 20th day of the next month under 27 CFR 40.424, on TTB F 5210.5 under 40.422. It must be prepared whether or not anything happened during the month. The opening report is due by the 10th day after the end of the month in which business started (40.423).</p>
+  <h3>What is the federal tax on cigarette papers and tubes?</h3><p>Under 26 U.S.C. 5701(c) and (d) and 27 CFR 40.351 and 40.352, cigarette papers are taxed at $0.0315 and cigarette tubes at $0.0630 for each 50 or fractional part of 50. Papers or tubes over 6.5 inches long count each 2.75 inches of length, or fraction, as one paper or tube.</p>
+  <h3>What records must a cigarette papers and tubes manufacturer keep?</h3><p>Daily records of the date and number of papers and tubes manufactured, received without payment of tax, removed subject to tax, removed without payment of tax, and lost or destroyed, entered by the close of the next business day (27 CFR 40.421). Records, reports, inventories and returns are kept for three years after the close of the calendar year in which they were filed or made (40.435).</p>
+  <h3>When does a cigarette papers and tubes manufacturer take an inventory?</h3><p>An opening inventory when first starting business (27 CFR 40.432), a special inventory when a TTB officer requires one (40.433), and a closing inventory on a change in proprietorship, a move of the factory to another region, or the end of business (40.434).</p>
+
+  <div class="cta">
+    <p class="eyebrow">KEEP THE MONTHLY COUNTS IN ONE PLACE</p>
+    <h2>LeafLedger keeps the monthly numbers your returns and reports are built from.</h2>
+    <p>It prepares TTB 5210.5, TTB 5220.6 and FDA 3852 drafts from your own records for you to review, on your own Windows computer. $199.00/month, 30-day no-card trial.</p>
+    <a class="btn" href="https://license.getleafledger.com/trial">Start free trial ↗</a>
+  </div>
+<aside class="ms-store-cta" style="margin:40px 0 8px;padding:20px 22px;border:1px solid rgba(127,127,127,.35);border-radius:10px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-papers-tubes-report" rel="noopener"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get LeafLedger from the Microsoft Store"></a><p style="margin:0;flex:1 1 260px">LeafLedger is in the Microsoft Store. Microsoft checks and signs Store apps, so Windows installs it without an unknown-publisher warning.</p></aside></main>
+<script>
+(function(){
+// Exact arithmetic with BigInt. Rates in 1e-4 dollars per group of 50: papers 315, tubes 630.
+// Length entered in 1e-4 inches. Over 6.5 in (65000), each 2.75 in (27500) or part counts as one.
+var RATE={p:315n,t:630n}, NAME={p:'paper',t:'tube'}, PRICE={p:'$0.0315',t:'$0.0630'};
+function count(s){s=String(s==null?'':s).replace(/[,\s]/g,'');if(s==='')return 0n;if(!/^\d+$/.test(s))return null;return BigInt(s)}
+function dec4(s){s=String(s==null?'':s).replace(/[,\s]/g,'');if(s==='')return 0n;if(s==='.'||!/^\d*\.?\d*$/.test(s))return null;var p=s.split('.'),f=p[1]||'';if(f.length>4)return null;return BigInt(p[0]||'0')*10000n+BigInt((f+'0000').slice(0,4))}
+function grp(i){return i.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function ceilDiv(a,b){return (a+b-1n)/b}
+function lenFactor(len4){return len4>65000n?ceilDiv(len4,27500n):1n}
+// Dollars from 1e-4 units, rounded to the cent, half up.
+function cent(u){var c=(u+50n)/100n,d=c/100n,r=c%100n;return '$'+grp(d)+'.'+r.toString().padStart(2,'0')}
+// Exact dollars from 1e-4 units, 4 decimals.
+function exact4(u){return '$'+grp(u/10000n)+'.'+(u%10000n).toString().padStart(4,'0')}
+function inches(len4){var r=(len4%10000n).toString().padStart(4,'0').replace(/0+$/,'');return grp(len4/10000n)+(r?'.'+r:'')}
+function compute(kind,pkgs,per,len4){
+  var f=lenFactor(len4), units=per*f, gpp=ceilDiv(units,50n), groups=pkgs*gpp, tax=groups*RATE[kind];
+  var batchGroups=ceilDiv(pkgs*units,50n), batchTax=batchGroups*RATE[kind];
+  return {factor:f,units:units,gpp:gpp,groups:groups,tax:tax,batchGroups:batchGroups,batchTax:batchTax};
+}
+if(typeof module!=='undefined'){module.exports={count:count,dec4:dec4,lenFactor:lenFactor,cent:cent,exact4:exact4,compute:compute};return}
+var $=function(id){return document.getElementById(id)};
+var shown=false;
+$('run').addEventListener('click',function(){
+  var out=$('out'), k=$('kind').value==='t'?'t':'p';
+  var n=count($('pkgs').value), per=count($('per').value), L=dec4($('len').value);
+  if(n===null||per===null){out.innerHTML='<p class="bad">Enter packages and the count in each package as whole numbers.</p>';return}
+  if(L===null){out.innerHTML='<p class="bad">Enter the length in inches, with up to 4 decimals.</p>';return}
+  if(n===0n||per===0n){out.innerHTML='<p class="bad">Enter at least one package and at least one '+NAME[k]+' in each package.</p>';return}
+  if(L===0n){out.innerHTML='<p class="bad">Enter the length of each '+NAME[k]+' in inches.</p>';return}
+  var r=compute(k,n,per,L), w=NAME[k];
+  var lenTxt=r.factor===1n?inches(L)+' inches is not over 6.5 inches, so each '+w+' counts as 1':inches(L)+' inches &#247; 2.75, rounded up = '+grp(r.factor)+' per '+w;
+  var h='<div class="scroll"><table><tbody><tr><th>Step</th><th>Math</th><th>Result</th></tr>';
+  h+='<tr><td>Length rule</td><td>'+lenTxt+'</td><td>'+grp(r.factor)+'</td></tr>';
+  h+='<tr><td>Taxable '+w+'s per package</td><td>'+grp(per)+' × '+grp(r.factor)+'</td><td>'+grp(r.units)+'</td></tr>';
+  h+='<tr><td>Groups of 50 (or part) per package</td><td>'+grp(r.units)+' &#247; 50, rounded up</td><td>'+grp(r.gpp)+'</td></tr>';
+  h+='<tr><td>Taxable groups</td><td>'+grp(n)+' package'+(n===1n?'':'s')+' × '+grp(r.gpp)+'</td><td>'+grp(r.groups)+'</td></tr>';
+  h+='<tr><td><b>Federal tax</b></td><td>'+grp(r.groups)+' × '+PRICE[k]+' = '+exact4(r.tax)+'</td><td><b>'+cent(r.tax)+'</b></td></tr>';
+  h+='</tbody></table></div>';
+  if(r.batchGroups!==r.groups)h+='<p class="warn">Counted across the whole removal instead: '+grp(n*r.units)+' &#247; 50, rounded up = '+grp(r.batchGroups)+' groups, '+cent(r.batchTax)+'. The rule text does not say which count applies; check with TTB.</p>';
+  out.innerHTML=h+'<p><small>Rates from 26 U.S.C. 5701(c) and (d) and 27 CFR 40.351 and 40.352. Money is rounded to the cent here; follow the TTB F 5000.24 instructions for how to round on the return. An estimate, not legal or tax advice.</small></p>';
+  if(!shown){shown=true;try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+});
+})();
+</script>
+<footer class="wrap footer" style="flex-wrap:wrap"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a><nav style="display:flex;flex-wrap:wrap;gap:14px"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="mailto:support@getleafledger.com">Contact</a></nav></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#1d3b2a;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>Draft your monthly TTB and FDA tobacco reports from your own records.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#1d3b2a;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-tool-bar" style="color:#fff">or get LeafLedger from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
