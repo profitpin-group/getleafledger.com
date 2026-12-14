@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#112c25">
+<link rel="icon" href="/icon-512.png" type="image/png">
+<link rel="stylesheet" href="./styles.css">
+<title>Small or Large Cigar? The 3 Pounds per Thousand Weight Test (26 U.S.C. 5701(a), 27 CFR 40.11) | LeafLedger</title>
+<meta name="description" content="Free weight checker for the federal cigar tax: weigh a sample of cigars in grams, ounces or pounds, see the exact pounds per thousand, whether they are small cigars ($50.33 per thousand) or large cigars (52.75% of sale price, capped at $0.4026), and the tax.">
+<link rel="canonical" href="https://getleafledger.com/small-or-large-cigar-weight-test.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LeafLedger"><meta property="og:title" content="Small or Large Cigar? The 3 Pounds per Thousand Weight Test (26 U.S.C. 5701(a), 27 CFR 40.11) | LeafLedger"><meta property="og:description" content="Free weight checker for the federal cigar tax: weigh a sample of cigars in grams, ounces or pounds, see the exact pounds per thousand, whether they are small cigars ($50.33 per thousand) or large cigars (52.75% of sale price, capped at $0.4026), and the tax."><meta property="og:url" content="https://getleafledger.com/small-or-large-cigar-weight-test.html">
+<style>
+  .g{max-width:860px;margin:0 auto;padding:40px 20px 80px;line-height:1.6}
+  .g h1{font-size:38px;line-height:1.1;margin:8px 0 14px}.g h2{font-size:24px;margin:40px 0 10px}.g h3{font-size:18px;margin:26px 0 6px}
+  .g p,.g li{max-width:720px}.g ul,.g ol{padding-left:22px}.g li{margin-bottom:7px}
+  .g .lede{font-size:18px;opacity:.85;max-width:720px}
+  .g .toc{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;margin:10px 0 0;letter-spacing:.02em}.g .toc a{text-decoration:none;opacity:.8}.g .toc a:hover{opacity:1;text-decoration:underline}
+  .g .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0 6px}
+  .g .cards div{border:1px solid rgba(0,0,0,.15);border-radius:8px;padding:14px 16px;background:rgba(255,255,255,.55)}
+  .g .cards .k{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.g .cards .v{margin-top:6px;font-size:15px}
+  .g table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0 6px;background:rgba(255,255,255,.55)}
+  .g th,.g td{text-align:left;padding:9px 11px;border-bottom:1px solid rgba(0,0,0,.15);vertical-align:top}.g th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.75;font-weight:600}
+  .g .check{list-style:none;padding:0;max-width:720px}.g .check li{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:8px 0;border-bottom:1px dashed rgba(0,0,0,.18)}.g .check li::before{content:"";width:15px;height:15px;border:1.5px solid currentColor;border-radius:3px;margin-top:5px;opacity:.7}
+  .g .note{border-left:3px solid currentColor;padding:10px 14px;margin:14px 0;max-width:720px;background:rgba(0,0,0,.04);font-size:15px}
+  .g .caution{background:rgba(160,40,40,.07);border-left-color:#7a2626}
+  .g .cta{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:24px 26px;margin-top:36px;background:rgba(255,255,255,.6)}
+  .g .cta h2{margin-top:0}.g .cta .btn{display:inline-block;padding:11px 20px;border-radius:6px;background:#173e32;color:#fff !important;text-decoration:none;font-weight:600;margin-top:8px}
+  @media print{header,footer,.g .cta,.g .toc{display:none}.g{padding:0}}
+</style>
+<style>
+  .tool{border:1px solid rgba(0,0,0,.15);border-radius:10px;padding:20px 22px;margin:18px 0;background:rgba(255,255,255,.6)}
+  .tool label{display:block;font-size:14px;font-weight:600;margin:0 0 4px}
+  .tool input,.tool textarea{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool textarea{font-family:ui-monospace,Consolas,monospace;font-size:14px;min-height:150px}
+  .tool .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+  .tool small{display:block;font-size:13px;opacity:.75;margin-top:3px}
+  .tool button{margin-top:14px;padding:11px 20px;border:0;border-radius:6px;background:#173e32;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+  .result{margin-top:16px}.result table{margin-top:6px}
+  .ok{color:#1d5c3f;font-weight:600}.bad{color:#7a2626;font-weight:600}.warn{color:#7a5310;font-weight:600}
+  .scroll{overflow-x:auto}
+  @media print{.tool button{display:none}}
+</style>
+<style>.tool select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(0,0,0,.3);border-radius:6px;font:inherit;background:#fff}
+  .tool fieldset{border:0;padding:0;margin:0}.tool legend{font-size:14px;font-weight:600;margin:0 0 4px;padding:0}
+  .tool .cb{display:flex;gap:8px;align-items:center;font-weight:400;margin:4px 0}.tool .cb input{width:auto;margin:0}
+  .tool [hidden]{display:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Small or large cigar weight checker for the federal cigar tax", "url": "https://getleafledger.com/small-or-large-cigar-weight-test.html", "description": "Free weight checker for the federal cigar tax: weigh a sample of cigars in grams, ounces or pounds, see the exact pounds per thousand, whether they are small cigars ($50.33 per thousand) or large cigars (52.75% of sale price, capped at $0.4026), and the tax.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in the browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "Profitpin LLC"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What makes a cigar small or large for federal tax?", "acceptedAnswer": {"@type": "Answer", "text": "Weight alone. Under 26 U.S.C. 5701(a) and 27 CFR 40.11, small cigars are cigars weighing not more than three pounds per thousand, and large cigars are cigars weighing more than three pounds per thousand. Small cigars are taxed at $50.33 per thousand; large cigars at 52.75% of the sale price, but not more than $0.4026 per cigar."}}, {"@type": "Question", "name": "How many grams is 3 pounds per thousand cigars?", "acceptedAnswer": {"@type": "Answer", "text": "Using the international pound of exactly 453.59237 grams, 3 pounds per thousand is 1,360.77711 grams per thousand cigars, or 1.36077711 grams per cigar. In ounces it is 48 ounces per thousand, or 0.048 ounce per cigar."}}, {"@type": "Question", "name": "Is a cigar at exactly 3 pounds per thousand small or large?", "acceptedAnswer": {"@type": "Answer", "text": "Small. The statute and 27 CFR 40.11 say small cigars weigh not more than three pounds per thousand, and large cigars weigh more than three pounds per thousand, so exactly 3 pounds per thousand falls on the small side."}}, {"@type": "Question", "name": "When is a roll of tobacco taxed as a cigarette instead of a cigar?", "acceptedAnswer": {"@type": "Answer", "text": "Under 26 U.S.C. 5702(b), a roll of tobacco wrapped in paper or any substance not containing tobacco is a cigarette. A roll wrapped in a substance containing tobacco is also a cigarette if, because of its appearance, the type of tobacco used in the filler, or its packaging and labeling, it is likely to be offered to, or purchased by, consumers as a cigarette. Weight does not decide that question."}}, {"@type": "Question", "name": "Do importers use the same weight line?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. 27 CFR 41.11 defines small and large cigars with the same three pounds per thousand line, and 27 CFR 41.31 sets the same rates for imported cigars."}}]}</script>
+<link rel="apple-touch-icon" href="/icon-512.png">
+</head>
+<body><div id="ppg-home-strip" style="background:#0b211b;color:#fff;font:600 15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;padding:10px 16px;text-align:center;display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;align-items:center"><span>Free 30-day trial. No card, no automatic charge.</span><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#0b211b;padding:7px 14px;border-radius:6px;text-decoration:none;font-weight:700">Start free trial</a><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&amp;cid=ll-strip-small-or-large-cigar-weight-test" style="color:#fff;text-decoration:underline;text-underline-offset:3px">or get it from the Microsoft Store</a></div>
+<div class="dark-opening"><header class="header wrap"><a class="brand" href="./" aria-label="LeafLedger home"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a></header></div>
+<main class="g" id="main">
+  <p class="eyebrow">LEAFLEDGER · FREE TOOL</p>
+  <h1>Small cigar or large cigar? The 3 pounds per thousand weight test.</h1>
+  <p class="lede">The federal tax on a cigar depends first on its weight. At or under 3 pounds per thousand it is a small cigar, taxed at $50.33 per thousand. Over that line it is a large cigar, taxed on its sale price with a cap of 40.26 cents. Weigh a sample, enter the total, and this checker works out the exact pounds per thousand, the class, and the tax. It runs in your browser. Nothing is uploaded and there is no sign-up.</p>
+  <nav class="toc" aria-label="On this page"><a href="#calc">Weight checker</a><a href="#rules">The rules used</a><a href="#line">The line in grams and ounces</a><a href="#cigarette">Cigar or cigarette</a><a href="#weigh">Weighing a sample</a><a href="#example">Worked example</a><a href="#faq">Questions</a></nav>
+
+  <h2 id="calc">Check the weight class</h2>
+  <div class="tool">
+    <div class="grid">
+<div><label for="n">Cigars weighed (count)</label><input id="n" inputmode="numeric" autocomplete="off" placeholder="50"><small>Weigh many cigars together. One cigar on a kitchen scale is too coarse near the line.</small></div>
+<div><label for="w">Total weight of those cigars</label><input id="w" inputmode="decimal" autocomplete="off" placeholder="68.5"><small>Cigars only, packaging taken off. Up to 4 decimals.</small></div>
+<div><label for="unit">Weight unit</label><select id="unit"><option value="g">Grams (453.59237 to the pound)</option><option value="oz">Ounces (16 to the pound)</option><option value="lb">Pounds</option></select></div>
+<div><label for="qty">Cigars removed or imported (count, optional)</label><input id="qty" inputmode="numeric" autocomplete="off" placeholder="0"><small>To see the tax on a quantity of this cigar.</small></div>
+<div><label for="price">Sale price per cigar (optional, large cigars)</label><input id="price" inputmode="decimal" autocomplete="off" placeholder="0.00"><small>Dollars per cigar, up to 4 decimals. Only used if the cigar is large. How the price is set: <a href="large-cigar-sale-price-rules.html">sale price rules</a>.</small></div>
+    </div>
+    <button type="button" id="run">Check weight class</button>
+    <div class="result" id="out" aria-live="polite"></div>
+  </div>
+  <div class="note caution">This is an arithmetic aid, not legal or tax advice. It applies the weight line only. It does not decide whether a product is a cigar or a cigarette, what may be left on the cigar when it is weighed, or what sale price TTB would accept. Confirm with TTB or a qualified advisor before you file.</div>
+
+  <h2 id="rules">The rules used</h2>
+  <div class="scroll"><table><tbody>
+<tr><th>Rule</th><th>What it says</th><th>Source</th></tr>
+<tr><td>Small cigars</td><td>&#8220;On cigars, weighing not more than 3 pounds per thousand, $50.33 per thousand&#8221;.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(a)(1)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.21" rel="noopener">27 CFR 40.21(a)</a></td></tr>
+<tr><td>Large cigars</td><td>&#8220;On cigars weighing more than 3 pounds per thousand, a tax equal to 52.75 percent of the price for which sold but not more than 40.26 cents per cigar.&#8221; The percentage applies at a sale price of $763.222 per thousand or less; above that, the flat $0.4026 applies.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5701" rel="noopener">26 U.S.C. 5701(a)(2)</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.21" rel="noopener">27 CFR 40.21(a)</a></td></tr>
+<tr><td>Definitions (manufacturers)</td><td>&#8220;Small cigars. Cigars weighing not more than three pounds per thousand.&#8221; &#8220;Large cigars. Cigars weighing more than three pounds per thousand.&#8221;</td><td><a href="https://www.ecfr.gov/current/title-27/section-40.11" rel="noopener">27 CFR 40.11</a></td></tr>
+<tr><td>Definitions and rates (importers)</td><td>The same two definitions, and the same rates for imported cigars.</td><td><a href="https://www.ecfr.gov/current/title-27/section-41.11" rel="noopener">27 CFR 41.11</a>, <a href="https://www.ecfr.gov/current/title-27/section-41.31" rel="noopener">27 CFR 41.31</a></td></tr>
+<tr><td>Cigar</td><td>&#8220;any roll of tobacco wrapped in leaf tobacco or in any substance containing tobacco (other than any roll of tobacco which is a cigarette within the meaning of subsection (b)(2))&#8221;.</td><td><a href="https://www.law.cornell.edu/uscode/text/26/5702" rel="noopener">26 U.S.C. 5702(a)</a></td></tr>
+<tr><td>Current rates</td><td>Small cigars $50.33 per 1,000; large cigars 52.75% of sales price but not to exceed $402.60 per 1,000, $.4026 maximum each.</td><td><a href="https://www.ttb.gov/taxes/tax-audit/tax-and-fee-rates" rel="noopener">TTB tax and fee rates</a></td></tr>
+  </tbody></table></div>
+  <p><small>Statute and regulation text checked against the Cornell LII copy of 26 U.S.C. 5701 and 5702 and the eCFR text of 27 CFR parts 40 and 41 as of December 1, 2026.</small></p>
+
+  <h2 id="line">The line in grams and ounces</h2>
+  <p>The law states the line per thousand cigars, so convert it to the weight of one cigar. The conversion below uses the international avoirdupois pound of exactly 453.59237 grams and 16 ounces.</p>
+  <div class="cards">
+    <div><div class="k">Per thousand</div><div class="v">3 lb = 48 oz = 1,360.77711 g</div></div>
+    <div><div class="k">Per cigar</div><div class="v">0.003 lb = 0.048 oz = 1.36077711 g</div></div>
+    <div><div class="k">At the line</div><div class="v">Exactly 3 lb per thousand is small (&#8220;not more than&#8221;)</div></div>
+  </div>
+  <p>The tax gap across the line is wide. A small cigar is taxed $0.05033 a cigar. A large cigar is taxed 52.75% of its sale price up to $0.4026 a cigar, so any large cigar selling for more than about $0.0954 a cigar is taxed more than a small one ($0.05033 ÷ 52.75% = $0.095412&#8230;; at $0.0955, 52.75% × $0.0955 = $0.05037625).</p>
+
+  <h2 id="cigarette">Cigar or cigarette comes first</h2>
+  <p>The weight test only sorts cigars. Before it applies, the product has to be a cigar at all. Under <a href="https://www.law.cornell.edu/uscode/text/26/5702" rel="noopener">26 U.S.C. 5702(b)</a> and the same definition in <a href="https://www.ecfr.gov/current/title-27/section-40.11" rel="noopener">27 CFR 40.11</a>, a cigarette is:</p>
+  <ul>
+    <li>any roll of tobacco wrapped in paper or in any substance not containing tobacco, and</li>
+    <li>any roll of tobacco wrapped in any substance containing tobacco which, &#8220;because of its appearance, the type of tobacco used in the filler, or its packaging and labeling, is likely to be offered to, or purchased by, consumers as a cigarette&#8221;.</li>
+  </ul>
+  <p>So a light, filtered roll in a tobacco wrapper that is packed and sold like cigarettes can be a cigarette even though its wrapper contains tobacco. That is a judgment on appearance, filler, packaging and labeling, not on weight, and this checker does not make it. Cigarette rates are on the <a href="cigarette-tax-calculator.html">cigarette tax calculator</a>.</p>
+
+  <h2 id="weigh">Weighing a sample</h2>
+  <p>We found no rule in 26 U.S.C. 5701 or 5702, or in 27 CFR parts 40 or 41, that says how cigars are to be weighed: how many to weigh, on what scale, or whether bands, tips, cellophane sleeves or tubes count toward the weight. The definitions speak only of &#8220;cigars weighing&#8221; more or not more than three pounds per thousand. Practical steps that keep your number defensible:</p>
+  <ul class="check">
+    <li>Weigh a large batch of the same brand and size together, not one cigar, and record the count, the scale and the date.</li>
+    <li>Take off boxes, trays and other packaging. If you weigh with bands, sleeves or tips on, write that down, and ask TTB which way to weigh if the result is close to the line.</li>
+    <li>Weigh more than once, across production runs, if a size sits near 1.36 grams a cigar. Moisture and filler weight vary.</li>
+    <li>Keep the weighing records with your product records. If a size is close to the line, settle the class with TTB before you remove or import it, not after.</li>
+  </ul>
+  <p>Large cigars are recorded with their sale price on the record of tobacco products and taxable removals (<a href="https://www.ecfr.gov/current/title-27/section-40.183" rel="noopener">27 CFR 40.183</a>, <a href="https://www.ecfr.gov/current/title-27/section-40.184" rel="noopener">40.184</a>), and small and large cigars are separate lines on the monthly report. See the <a href="ttb-5210-5-monthly-report.html">TTB 5210.5 monthly report guide</a>.</p>
+
+  <h2 id="example">Worked example</h2>
+  <p>A maker weighs two sizes, 50 cigars of each, with packaging off.</p>
+  <div class="scroll"><table><tbody>
+<tr><th>Size</th><th>Math</th><th>Result</th></tr>
+<tr><td>Cigarillo, 50 weigh 62 g</td><td>62 g ÷ 50 = 1.24 g a cigar; 62 × 1,000 ÷ (50 × 453.59237) = 2.733732 lb per thousand</td><td>Not more than 3: <b>small</b>. 10,000 removed × $50.33 / 1,000 = <b>$503.30</b></td></tr>
+<tr><td>Corona, 50 weigh 450 g</td><td>450 g ÷ 50 = 9 g a cigar; 450 × 1,000 ÷ (50 × 453.59237) = 19.841604 lb per thousand</td><td>More than 3: <b>large</b>. At $0.50 a cigar: 52.75% × $0.50 = $0.26375 a cigar, under the cap</td></tr>
+  </tbody></table></div>
+  <p>The same 10,000 cigarillos would be taxed far more if they weighed over the line and sold for $0.50 each: $0.26375 × 10,000 = $2,637.50 instead of $503.30. For the full rate math, use the <a href="federal-cigar-tax-calculator.html">federal cigar tax calculator</a>.</p>
+
+  <h2>What this doesn&#8217;t cover</h2>
+  <ul>
+    <li>Whether a product is a cigar or a cigarette under 26 U.S.C. 5702(b).</li>
+    <li>How TTB expects cigars to be weighed, or what may be on the cigar when it is weighed. We found no regulation on this.</li>
+    <li>The sale price of large cigars. See <a href="large-cigar-sale-price-rules.html">large cigar sale price rules</a>.</li>
+    <li>State taxes, FDA rules, and how cents are rounded on the return.</li>
+    <li>Legal or tax advice. LeafLedger does not file anything with TTB or FDA.</li>
+  </ul>
+
+  <h2 id="faq">Questions</h2>
+  <h3>What makes a cigar small or large for federal tax?</h3><p>Weight alone. Under 26 U.S.C. 5701(a) and 27 CFR 40.11, small cigars are cigars weighing not more than three pounds per thousand, and large cigars are cigars weighing more than three pounds per thousand. Small cigars are taxed at $50.33 per thousand; large cigars at 52.75% of the sale price, but not more than $0.4026 per cigar.</p>
+  <h3>How many grams is 3 pounds per thousand cigars?</h3><p>Using the international pound of exactly 453.59237 grams, 3 pounds per thousand is 1,360.77711 grams per thousand cigars, or 1.36077711 grams per cigar. In ounces it is 48 ounces per thousand, or 0.048 ounce per cigar.</p>
+  <h3>Is a cigar at exactly 3 pounds per thousand small or large?</h3><p>Small. The statute and 27 CFR 40.11 say small cigars weigh not more than three pounds per thousand, and large cigars weigh more than three pounds per thousand, so exactly 3 pounds per thousand falls on the small side.</p>
+  <h3>When is a roll of tobacco taxed as a cigarette instead of a cigar?</h3><p>Under 26 U.S.C. 5702(b), a roll of tobacco wrapped in paper or any substance not containing tobacco is a cigarette. A roll wrapped in a substance containing tobacco is also a cigarette if, because of its appearance, the type of tobacco used in the filler, or its packaging and labeling, it is likely to be offered to, or purchased by, consumers as a cigarette. Weight does not decide that question.</p>
+  <h3>Do importers use the same weight line?</h3><p>Yes. 27 CFR 41.11 defines small and large cigars with the same three pounds per thousand line, and 27 CFR 41.31 sets the same rates for imported cigars.</p>
+
+  <div class="cta">
+    <p class="eyebrow">KEEP SMALL AND LARGE APART</p>
+    <h2>LeafLedger keeps the monthly numbers your returns and reports are built from.</h2>
+    <p>It prepares TTB 5210.5, TTB 5220.6 and FDA 3852 drafts from your own records for you to review, on your own Windows computer. $199.00/month, 30-day no-card trial.</p>
+    <a class="btn" href="https://license.getleafledger.com/trial">Start free trial ↗</a>
+  </div>
+<aside class="ms-store-cta" style="margin:40px 0 8px;padding:20px 22px;border:1px solid rgba(127,127,127,.35);border-radius:10px;display:flex;flex-wrap:wrap;gap:16px;align-items:center"><a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-small-or-large-cigar-weight-test" rel="noopener"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="180" alt="Get LeafLedger from the Microsoft Store"></a><p style="margin:0;flex:1 1 260px">LeafLedger is in the Microsoft Store. Microsoft checks and signs Store apps, so Windows installs it without an unknown-publisher warning.</p></aside></main>
+<script>
+(function(){
+// Exact rational arithmetic with BigInt.
+// Weight entered in 1e-4 units (w4). Pounds per thousand = num/den:
+//   grams:  w4 * 1000 * 1e5 / (n * 1e4 * 45359237)   (1 lb = 453.59237 g = 45359237 / 1e5 g)
+//   ounces: w4 * 1000 / (n * 1e4 * 16)
+//   pounds: w4 * 1000 / (n * 1e4)
+// Small if num <= 3 * den ("not more than 3 pounds per thousand").
+// Tax in units of 1e-8 dollars (U): small $50.33 per thousand = 5,033,000 U per cigar;
+// large 52.75% of price (price in 1e-4 dollars, so U = price4 * 5275), capped at 40,260,000 U.
+var SMALL=5033000n, CAP=40260000n, PCT=5275n, LBG=45359237n;
+function count(s){s=String(s==null?'':s).replace(/[,\s]/g,'');if(s==='')return 0n;if(!/^\d+$/.test(s))return null;return BigInt(s)}
+function dec4(s){s=String(s==null?'':s).replace(/[$,\s]/g,'');if(s==='')return 0n;if(s==='.'||!/^\d*\.?\d*$/.test(s))return null;var p=s.split('.'),f=p[1]||'';if(f.length>4)return null;return BigInt(p[0]||'0')*10000n+BigInt((f+'0000').slice(0,4))}
+function grp(i){return i.toString().replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+// Rational num/den shown to d decimals, half up.
+function fix(num,den,d){var s=10n**BigInt(d),q=(num*s*2n+den)/(2n*den),ip=q/s,fp=(q%s).toString().padStart(d,'0');return grp(ip)+(d>0?'.'+fp:'')}
+function exact(u){var d=u/100000000n,r=(u%100000000n).toString().padStart(8,'0').replace(/0+$/,'');if(r.length<2)r=(r+'00').slice(0,2);return '$'+grp(d)+'.'+r}
+function cent(u){var c=(u+500000n)/1000000n,d=c/100n,r=c%100n;return '$'+grp(d)+'.'+r.toString().padStart(2,'0')}
+function dec4str(v){var d=v/10000n,r=(v%10000n).toString().padStart(4,'0').replace(/0+$/,'');return grp(d)+(r?'.'+r:'')}
+function compute(n,w4,unit,qty,price4){
+  var num,den,gnum,gden;
+  if(unit==='g'){num=w4*1000n*100000n;den=n*10000n*LBG;gnum=w4;gden=n*10000n}
+  else if(unit==='oz'){num=w4*1000n;den=n*10000n*16n;gnum=w4*LBG;gden=n*10000n*16n*100000n}
+  else{num=w4*1000n;den=n*10000n;gnum=w4*LBG;gden=n*10000n*100000n}
+  var small=num<=3n*den, atLine=num===3n*den;
+  // Closeness: within 2% of the line either way.
+  var near=num*100n>=3n*den*98n&&num*100n<=3n*den*102n;
+  var r={num:num,den:den,gnum:gnum,gden:gden,small:small,atLine:atLine,near:near,per:null,capped:false,tax:null};
+  if(small){r.per=SMALL;r.tax=qty*SMALL}
+  else if(price4>0n){var pp=price4*PCT;r.capped=pp>CAP;r.per=r.capped?CAP:pp;r.tax=qty*r.per}
+  return r;
+}
+if(typeof module!=='undefined'){module.exports={count:count,dec4:dec4,fix:fix,exact:exact,cent:cent,compute:compute};return}
+var $=function(id){return document.getElementById(id)};
+var sent=false;
+$('run').addEventListener('click',function(){
+  var out=$('out');
+  var n=count($('n').value),w=dec4($('w').value),u=$('unit').value,q=count($('qty').value),p=dec4($('price').value);
+  if(n===null||n===0n){out.innerHTML='<p class="bad">Enter how many cigars you weighed, as a whole number above zero.</p>';return}
+  if(w===null||w===0n){out.innerHTML='<p class="bad">Enter the total weight of those cigars, above zero, with up to 4 decimals.</p>';return}
+  if(q===null){out.innerHTML='<p class="bad">Enter the cigar count as a whole number.</p>';return}
+  if(p===null){out.innerHTML='<p class="bad">Enter the sale price in dollars per cigar, with up to 4 decimals.</p>';return}
+  var r=compute(n,w,u,q,p);
+  var un=u==='g'?'g':(u==='oz'?'oz':'lb');
+  var conv=u==='g'?dec4str(w)+' g × 1,000 ÷ ('+grp(n)+' × 453.59237)':(u==='oz'?dec4str(w)+' oz × 1,000 ÷ ('+grp(n)+' × 16)':dec4str(w)+' lb × 1,000 ÷ '+grp(n));
+  var h='<div class="scroll"><table><tbody><tr><th>Step</th><th>Math</th><th>Result</th></tr>';
+  h+='<tr><td>Weight per cigar</td><td>'+dec4str(w)+' '+un+' ÷ '+grp(n)+'</td><td>'+fix(r.gnum,r.gden,6)+' g</td></tr>';
+  h+='<tr><td>Pounds per thousand</td><td>'+conv+'</td><td>'+fix(r.num,r.den,8)+' lb</td></tr>';
+  h+='<tr><td>Weight class</td><td>'+(r.small?'Not more than 3 lb per thousand':'More than 3 lb per thousand')+'</td><td class="'+(r.small?'ok':'warn')+'">'+(r.small?'Small cigar':'Large cigar')+'</td></tr>';
+  if(r.small){
+    h+='<tr><td>Tax per cigar</td><td>$50.33 ÷ 1,000</td><td>$0.05033</td></tr>';
+    if(q>0n)h+='<tr><td>Tax on '+grp(q)+' cigars</td><td>'+grp(q)+' × $50.33 / 1,000 = '+exact(r.tax)+'</td><td><b>'+cent(r.tax)+'</b></td></tr>';
+  }else if(r.per!==null){
+    var pd=exact(p*10000n);
+    h+='<tr><td>Tax per cigar</td><td>'+(r.capped?'52.75% × '+pd+' = '+exact(p*PCT)+', above the cap, so $0.4026':'52.75% × '+pd+' = '+exact(r.per)+', under the $0.4026 cap')+'</td><td>'+exact(r.per)+'</td></tr>';
+    if(q>0n)h+='<tr><td>Tax on '+grp(q)+' cigars</td><td>'+grp(q)+' × '+exact(r.per)+' = '+exact(r.tax)+'</td><td><b>'+cent(r.tax)+'</b></td></tr>';
+  }
+  h+='</tbody></table></div>';
+  if(!r.small&&r.per===null)h+='<p>Large cigars are taxed at 52.75% of the sale price, capped at $0.4026 a cigar. Enter the sale price to see the tax. The cap is reached at $763.222 per thousand.</p>';
+  if(r.atLine)h+='<p class="warn">This sample is exactly 3 pounds per thousand, which is small (&#8220;not more than&#8221;). Any extra weight would make it large. Settle the class with TTB.</p>';
+  else if(r.near)h+='<p class="warn">This sample is within 2% of the 3 pound line. Scale error, moisture or what was left on the cigar could change the class. Weigh more cigars and settle the class with TTB.</p>';
+  h+='<p><small>Line from 26 U.S.C. 5701(a) and 27 CFR 40.11 / 41.11; rates from 27 CFR 40.21 / 41.31. Tax totals are rounded to the cent here; follow the return instructions for rounding. An estimate, not legal or tax advice.</small></p>';
+  out.innerHTML=h;
+  if(!sent){sent=true;try{document.dispatchEvent(new Event('ppg-tool-result'))}catch(e){}}
+});
+})();
+</script>
+<footer class="wrap footer" style="flex-wrap:wrap"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">L</span><span class="brand-wordmark"><span>LeafLedger</span><small>A PROFITPIN GROUP PRODUCT</small></span></a><nav style="display:flex;flex-wrap:wrap;gap:14px"><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="mailto:support@getleafledger.com">Contact</a></nav></footer>
+<script src="/lead-source.js" defer></script><div id="ppg-trial-bar" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:760px;margin:0 auto;background:#1d3b2a;color:#fff;border-radius:12px;padding:14px 44px 14px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font:15px/1.45 system-ui,sans-serif">
+<button type="button" aria-label="Close" onclick="this.parentNode.hidden=true;try{sessionStorage.setItem('ppgbar','x')}catch(e){}" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#fff;font-size:22px;cursor:pointer">&times;</button>
+<strong>Draft your monthly TTB and FDA tobacco reports from your own records.</strong> No card needed.
+<span style="display:inline-flex;flex-wrap:wrap;gap:10px;margin-top:8px;align-items:center"><a href="https://license.getleafledger.com/trial" style="background:#fff;color:#1d3b2a;padding:8px 14px;border-radius:8px;font-weight:700;text-decoration:none">Start the free 30-day trial</a>
+<a href="https://apps.microsoft.com/detail/9NJJJJMSLD2W?mode=direct&cid=ll-tool-bar" style="color:#fff">or get LeafLedger from the Microsoft Store</a></span></div>
+<script>(function(){var b=document.getElementById('ppg-trial-bar');if(!b)return;var done=false;function used(){try{var k='pp_used_'+location.pathname;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1');if(/^(localhost|127\.)/.test(location.hostname))return;var u='',c='';try{var L=JSON.parse(localStorage.getItem('profitpin_lead')||'null')||{};u=L.utm_source||'';c=/^e-[a-z0-9-]{3,60}$/.test(L.ref||'')?L.ref:''}catch(e){}var p='/tool-used'+location.pathname.replace(/\.html$/,''),h=function(x){return 'https://license.getsaleledger.com/growth/hit?'+new URLSearchParams({s:location.hostname,p:x,f:'0',r:'',u:u,t:String(Date.now())})};new Image().src=h(p);if(c)new Image().src=h('/@co/'+c+p)}catch(e){}}document.addEventListener('ppg-tool-result',used);function show(){if(done)return;done=true;try{if(sessionStorage.getItem('ppgbar'))return}catch(e){}setTimeout(function(){b.hidden=false},2500)}var m=document.querySelector('main')||document.body;var n=0;m.addEventListener('change',function(){if(++n>=4)show()});m.addEventListener('click',function(e){if(e.target.closest('button'))show()});})();</script>
+</body>
+</html>
